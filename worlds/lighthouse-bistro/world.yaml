@@ -1,17 +1,18 @@
-schema_version: "0.2"
+schema_version: "0.3"
 id: "lighthouse-bistro"
 name: "雾港7号灯塔餐吧"
 license: "CC-BY-4.0"
-logline: "一座半淹没奇幻海港边的破旧灯塔小餐吧里，死要面子又抠门的前船长、暴躁完美主义主厨与热心改装狂水獭学徒，每天把日常经营折腾成鸡飞狗跳的灾难喜剧。"
+logline: "一座半淹没奇幻海港边的破旧灯塔小餐吧里，死要面子又抠门的前船长、暴躁完美主义主厨与热心改装狂水獭学徒，在吃瓜食客的旁观仰视下，每天把日常经营折腾成『后台鸡飞狗跳、前台高深莫测』的多视角反差喜剧。"
 
 tone:
   genre:
     - "单元剧情景喜剧"
+    - "多视角反差爽剧 / 迪化喜剧"
     - "奇幻蒸汽海港日常"
-    - "错位误会与物理反噬喜剧"
   comedy_pillars:
+    - "前后台视角反差：主角团在后台手忙脚乱捂窟窿，前厅旁观者由于视野受限将其脑补为宗师级绝活"
     - "信息差雪球：每个人都想瞒住自己捅的小篓子，结果拼在一起炸成惊天大篓子"
-    - "省钱与装腔反噬：越想用土办法省五枚铜币、越想在贵客面前装米其林，机关越会在最要命的一秒当众崩盘"
+    - "省钱与装腔反噬：越想用土办法省五枚铜币、越想装米其林名店，机关越会在最关键的一秒崩盘"
     - "单元剧弹性复位：单集里浓汤糊满天花板也只是全员烟熏爆炸头，下集开场照常擦桌子迎客"
   dialogue_style: "短促有动作画面感、各自口癖鲜明、潜台词与表面台词反差强烈，严禁温吞寒暄与说教总结"
 
@@ -27,13 +28,13 @@ visual_style:
 locations:
   - id: "bistro_hall"
     name: "一楼灯塔餐吧大厅"
-    description: "八角形橡木老吧台、一拍才响的发条点唱机、四张垫着贝壳防晃的圆桌；立柱旁有一根直通塔顶灯室的黄铜传声管，侧面双向弹簧门通往后厨。"
+    description: "八角形橡木老吧台、发条点唱机、四张垫着贝壳防晃的圆桌；立柱旁有直通塔顶并与墙内蒸汽暗管伴行的黄铜传声管，侧面厚木双向弹簧门通往后厨（门闭合时大厅无法看见后厨内部）。"
     connected_to: ["galley_kitchen", "lantern_deck"]
-    visual_anchor: "Octagonal cozy wooden tavern inside vintage lighthouse ground floor, brass speaking tube horn on wooden pillar, warm Edison bulbs, rainy round portholes, swinging galley doors"
+    visual_anchor: "Octagonal cozy wooden tavern inside vintage lighthouse ground floor, brass speaking tube horn on wooden pillar, warm Edison bulbs, rainy round portholes, solid swinging galley doors"
 
   - id: "galley_kitchen"
     name: "半地下蒸汽后厨"
-    description: "布满铜管的紧凑船舱式厨房，正中央蹲着一台脾气暴躁的铆钉高压浓汤锅炉，头顶挂满随海浪叮当摇晃的铸铁平底锅，角落锁着林大厨的香料秘柜。"
+    description: "布满铜管的隔音船舱式厨房，正中央蹲着一台脾气暴躁的铆钉高压浓汤锅炉，头顶挂满铸铁平底锅，双向弹簧门通往一楼大厅。"
     connected_to: ["bistro_hall"]
     visual_anchor: "Compact steampunk ship-galley kitchen, oversized riveted brass soup boiler with trembling pressure gauge, hanging cast-iron pans, clouds of savory steam"
 
@@ -47,19 +48,19 @@ rules:
   - id: "rule_boiler_temper"
     name: "高压锅炉暴脾气定律"
     trigger_hint: "当有人用非正规手段敲击、强塞异物堵阀或用土制工具给蒸汽锅炉强行打气增压时"
-    consequence: "必定触发 backfire（喜剧反噬）：锅炉绝不会正常升温，而是从薄弱管道喷射浓汤泡沫或把锅盖像飞碟一样顶飞。"
+    consequence: "必定触发 backfire（喜剧反噬）：后厨压力表指针假性飙回绿区，但腔内骨汤十倍起泡顺暗管倒灌喷发。"
 
   - id: "rule_speaking_tube"
-    name: "黄铜传声管断章取义定律"
-    trigger_hint: "当传声管未塞软木塞（tube_plugged == false）且一楼吧台附近有人急促争辩或发生喷发声响时"
-    consequence: "声音或泡沫会顺铜管直冲塔顶或回灌侧管，且传出去的句子必定漏掉关键主语，制造离谱误听。"
+    name: "黄铜传声管跨场喷发与断章取义定律"
+    trigger_hint: "当传声管未塞软木塞（tube_plugged == false）且发生暗管泡沫倒灌或一楼吧台急促争辩时"
+    consequence: "泡沫或失真半截话会直接从大厅/塔顶铜管喇叭口喷出；大厅在场者只见铜管喷云奇观，绝看不见后厨肇事过程。"
 
   - id: "rule_stingy_substitute"
     name: "铁公鸡平替必翻车定律"
     trigger_hint: "当采用不花钱的土法材料（胶布、脚踏打气筒、鱼骨卡扣）替代正规零件承受高压或招待贵客时"
-    consequence: "刚装上前一两回合看似凑合（partial），一到关键展示时刻必定连环散架（backfire）。"
+    consequence: "刚装上前一两回合看似凑合，一到关键展示时刻必定连环散架（backfire）。"
 
   - id: "rule_cartoon_resilience"
     name: "单元剧不死金身定律"
     trigger_hint: "任何蒸汽喷发、滑倒碰撞、辣椒烟雾或重物掉落"
-    consequence: "零真实伤亡，一律转化为滑稽视觉狼藉（爆炸头、满脸奶白汤沫、头顶海带圈），擦把脸立刻继续嘴硬。"
+    consequence: "零真实伤亡，一律转化为滑稽视觉狼藉（爆炸头、满脸奶白汤沫、头顶海带圈），擦把脸立刻继续演。"

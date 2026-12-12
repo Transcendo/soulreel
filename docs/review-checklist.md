@@ -1,52 +1,57 @@
-# M0 人工评审指南与决策确认单（Human Review Checklist）
+# M0 架构评审与跨模型复核清单（Review & Cross-Audit Checklist v0.3）
 
-> **当前阶段**：`M0 架构方案与黄金样片就绪 · 待人工评审`（尚未启动业务代码实现）
-> **评审目的**：确认核心推演机制、数据契约、技术栈默认值与首个示范世界调性，确认后即冻结 `v0.2` 基线并按序启动 `M1`（W1～W6）。
-
----
-
-## 1. 建议审阅路径（10 分钟全览）
-
-1. **看戏剧效果与颗粒度（3 分钟）**：直接打开 [`../worlds/lighthouse-bistro/episodes/ep01/golden-sample/beat-02-preview.md`](../worlds/lighthouse-bistro/episodes/ep01/golden-sample/beat-02-preview.md)
-   - 重点看：**表面台词 vs `inner_thought` 反差**、**同场 `whisper` 耳语掩码引发的林胡椒错误脑补**、以及**阿噗打气筒 `attempt_turn` → 规则裁判 `backfire` 喷泡沫**这三处是否就是你想要的单元剧喜剧味。
-2. **看全局蓝图与路线图（3 分钟）**：浏览 [`../PLAN.md`](../PLAN.md) 第 3～5 节与第 8～9 节。
-3. **看技术深水区契约（4 分钟，按需深读）**：
-   - 运行时状态机、四级视野隔离真值表、三段式 `S/H/D` 缓存前缀布局、重拍 `Take DAG`：[`architecture.md`](architecture.md)
-   - 世界 YAML/Markdown 文件结构与 `Script IR v0.2` JSON 契约：[`data-contracts.md`](data-contracts.md)
-   - Phase A 单文件静态剧场透视页与 Phase B 本地导演台边界：[`viewer-and-workbench.md`](viewer-and-workbench.md)
+> **当前版本与状态**：`Design Draft v0.3`（架构规范、数据契约与三视角同源黄金样片已就绪，待人工评审与跨模型复核后冻结进入 M1）
+> **核心升级**：将 SoulReel 正式确立为 **「叙事世界模型（Narrative World Model）+ 多机位视角投影工作台（Multi-POV Lens Workstation）」** —— 一次推演产出客观与多主体认知账本，支持自由切换**旁观者爽感视角、第一人称主观视角、限知第三人称跟拍、上帝全知与罗生门蒙太奇**。
 
 ---
 
-## 2. 本版方案重点解决的 5 个核心机制（请评审是否认同）
+## 1. 推荐审阅与复核路径
 
-| 编号 | 机制设计 | 解决的实战痛点 | 审阅状态 |
+1. **先验戏剧张力与多视角反差效果**：[`../worlds/lighthouse-bistro/episodes/ep01/golden-sample/beat-02-preview.md`](../worlds/lighthouse-bistro/episodes/ep01/golden-sample/beat-02-preview.md)
+   - 直接对比同一事件链（`seq 5..12`）切出的 **🍿 旁观者老周爽感视角** vs **👁️ 胡船长第一人称求生视角** vs **🎬 林胡椒限知跟拍悬疑视角**。
+2. **审阅宏观定位与开源生态取舍**：[`../PLAN.md`](../PLAN.md)（重点看第 1～5 节：如何吸收生成式世界模型、导演-演员混合涌现与视频制片门禁的精华，并砍掉 1v1 聊天框、单线死剧本流水线、叙事即真相穿帮等糟粕）。
+3. **复核底层状态机、认知切片算法与数据契约**：
+   - 双层内核、分场景感官隔离、主役/旁观分层与两阶段多机位引擎：[`architecture.md`](architecture.md)
+   - 世界 YAML/Markdown Schema、`LensSpec` 与 `Multi-POV Script IR v0.3`：[`data-contracts.md`](data-contracts.md)
+   - 对应的机器可校验 JSON 样片：[`../worlds/lighthouse-bistro/episodes/ep01/golden-sample/beat-02.script.ir.json`](../worlds/lighthouse-bistro/episodes/ep01/golden-sample/beat-02.script.ir.json)
+   - 多视角剧场工作站与「后台真相 vs 旁观爽感」双栏对照 UI：[`viewer-and-workbench.md`](viewer-and-workbench.md)
+
+---
+
+## 2. 跨模型架构复核：8 条硬性不变量自检表（Architectural Invariants）
+
+供复核模型或架构评审者逐条挑刺检验本方案是否存在逻辑闭环缺口：
+
+| 编号 | 架构不变量（Invariant） | 本方案的机制保障 | 样片 / 契约落点 |
 | --- | --- | --- | --- |
-| **M-1** | **微拍队列（1..3步）+ 尝试与裁决分离** | 避免每句拌嘴都串行调 3 次大模型；根治“角色台词里先写抢宝成功、下一步裁判却判失败”的时序穿帮悖论 | `[ ] 待确认` |
-| **M-2** | **四级可见度（含同场 `whisper` 动作掩码）** | 不仅防跨场透视与内心 OS 泄露，还让同场未参与耳语的角色只看到 `public_mask`，自然催生偷听与误会笑点 | `[ ] 待确认` |
-| **M-3** | **导演暗递耳语（`director_cue`）+ 节拍禁令** | 防止多 Agent 角色变成“礼貌开会、三句话握手言和”，由总导演暗中维持错位张力与喜剧节奏 | `[ ] 待确认` |
-| **M-4** | **三段式上下文栈（`S` 静态 → `H` 单调亲历 → `D` 瞬态尾部）** | 动态触发的世界书与当前 `WorldState` 全部放 `D` 区尾部，确保同一角色整集 `S + H` 最大化命中 Prompt Cache | `[ ] 待确认` |
-| **M-5** | **编剧源码只读 + `runs/` 追加账本与单元剧弹性复位** | 推演与重拍（`Take DAG`）零污染 Git 角色卡；每步内联轻量 `WorldState` 快照实现 `O(1)` 任意回合分叉重拍与状态回放 | `[ ] 待确认` |
+| **I-1** | **世界即权威（无未裁决篡改）** | 常规连通移动由内核确定性拓扑校验（`move_to`）；涉险/夺物/违规操作机关必须填 `intent`，角色 `action` 仅限写「尝试过程」，由 `RuleArbiter` 裁决生成 `WorldStatePatch` | `architecture.md` §4.1<br>`beat-02.script.ir.json` (`seq 10 -> 11`) |
+| **I-2** | **零跨房间病因泄露（分场景感官隔离）** | 跨场波及事件强制输出 `sensory_by_location`：大厅观察者只收到大厅侧铜管喷云表象，绝不夹带未目击的后厨打气筒病因 | `architecture.md` §4.2<br>`data-contracts.md` §2.4 |
+| **I-3** | **同场耳语与隐蔽动作零台词泄密** | `whisper` 显式携带 `targets` 与 `public_mask`；同场非目标角色（含旁观者）在 `PerspectiveFilter` 与 `EpistemicSlicer` 中物理删除 `dialogue`，仅见 `public_mask` | `architecture.md` §6.1<br>`beat-02.script.ir.json` (`seq 8, 10`) |
+| **I-4** | **先纯代码认知切片，后视角重述（防幻觉泄密）** | 切视角严禁把全知账本直接塞给 LLM“装不知道”；必须先经纯代码 `EpistemicSlicer` 剥离不可见字段，Stage 2 重述块强制绑定 `source_seq_refs[]` 溯源 | `architecture.md` §6.1–6.2<br>`data-contracts.md` §3.2 |
+| **I-5** | **旁观者烘托高爽感且低 Token 开销** | 区分 `tier: "core"`（主循环行动）与 `tier: "foil"`（默认 0 Token 静默在场，仅高潮按需脉冲 1 句反应）+ 事后 0 模拟成本的 `spatial_camera` 虚拟路人机位 | `architecture.md` §5<br>`cast/old_zhou.soul.md` |
+| **I-6** | **三段式缓存前缀字节级恒定** | 提示词强制按 `Zone S`（协议+常驻设定+完整 `SOUL.md`）→ `Zone H`（单调追加亲历流）→ `Zone D`（瞬态状态+动态世界书+导演耳语）排列，记录分段哈希 | `architecture.md` §7 |
+| **I-7** | **编剧源码只读与 `O(1)` 非破坏性重拍** | `worlds/<id>/` 运行期严格只读；`runs/<run-id>/ledger.jsonl` 每步内联 `< 1KB` 状态快照，`Take DAG` 任意 `seq` 分叉零拷贝、零重放漂移 | `AGENTS.md` §1<br>`architecture.md` §8 |
+| **I-8** | **密钥零落盘与通道强隔离** | 模型按 `provider × channel × protocol × model` 显式路由，禁止跨通道暗自转发密钥；导出 IR 与静态 HTML 采用白名单投影 | `AGENTS.md` §4 |
 
 ---
 
-## 3. 四项拍板决策确认表（可直接回复“全部按默认值”或逐项微调）
+## 3. 待人工最终确认的 4 项工程拍板（可直接确认默认值或微调）
 
-| 决策项 | 方案推荐默认值 | 备选 / 可调整说明 | 人工拍板意见 |
+| 决策项 | 推荐默认值 | 说明与可调空间 | 评审确认 |
 | --- | --- | --- | --- |
-| **D-1 主开发语言与工程栈** | **TypeScript (`strict`, ESM) + Node.js 24 LTS + `pnpm` workspace + `zod`** | 备选：Python (`uv` + `Pydantic`)。推荐 TS 是因为与现有 `world-in-box` 同栈，且内核到静态剧场 HTML / M3 Web 导演台零跨语言类型胶水成本；M4 视频工具通过 `Script IR / Storyboard JSON` 文件解耦不受影响 | `[ ] 默认 TS` / `[ ] 改选：___` |
-| **D-2 首个示范世界（Pilot World）** | **《雾港7号灯塔餐吧》（`lighthouse-bistro`）**（3 场景 + 老胡/林胡椒/阿噗铁三角 + `ep01` 金船锚暗访日） | 已在 `worlds/lighthouse-bistro/` 完成全套设定与黄金样片草案；你可直接采用、微调人物口癖，或指定另一个你更想先拍的原创题材 | `[ ] 采用灯塔餐吧` / `[ ] 微调或换题材：___` |
-| **D-3 首批联调真实模型通道** | **M1 离线基线：`ScriptedMockProvider`**<br>**首批真实通道：`StepFun Step Plan 专属通道` + `通用 OpenAI-Compatible 通道`** | 按 `provider × channel × protocol × model` 严格隔离端点与环境变量（如 `STEPFUN_API_KEY` 仅走已确认的 Step Plan 端点，绝不乱发其他通道）；也可优先加 DeepSeek / Gemini / Anthropic / Ollama | `[ ] 默认通道` / `[ ] 指定优先模型：___` |
-| **D-4 开源协议** | **框架与引擎代码：`MIT`**<br>**原创示范世界与剧本资产：`CC-BY-4.0`** | 代码最大自由度开源，原创角色与世界观保留署名要求（也可统一使用 MIT） | `[ ] MIT + CC-BY-4.0` / `[ ] 统一 MIT` |
+| **D-1 主开发语言与工具链** | **TypeScript (`strict`, ESM) + Node.js 24 LTS + `pnpm` workspace + `zod`** | 内核、CLI、单文件多视角剧场 HTML 编译器与本地 Web 工作台 100% 共享复杂认知切片与 `Script IR` 静态类型；下游视频工具通过标准 JSON 文件解耦 | `[ ] 确认默认` / `[ ] 调整` |
+| **D-2 首个示范世界与角色配置** | **《雾港7号灯塔餐吧》**（老胡/林胡椒/阿噗 3 主役 + 4号桌老周 1 旁观席 + `ep01` 五拍蓝图） | 双隔音房间 + 传声铜管的设计天然放大“后台鸡飞狗跳 vs 前厅旁观者眼里宗师气派”的多视角反差；可微调或更换其他原创题材 | `[ ] 确认默认` / `[ ] 调整` |
+| **D-3 首批模型通道优先级** | **离线确定性 `ScriptedMock` + `OpenAI-Compatible` + 常用主力云端/本地模型通道** | 按职责槽位（`director` / `arbiter` / `character:*` / `foil` / `lens_narrator`）配置即可切换，零代码改动 | `[ ] 确认默认` / `[ ] 指定优先通道` |
+| **D-4 开源协议** | **框架与引擎代码 `MIT` + 原创示范世界资产 `CC-BY-4.0`** | 最大化开源框架传播友好度，同时保留示范作品署名权 | `[ ] 确认默认` / `[ ] 统一 MIT` |
 
 ---
 
-## 4. 评审通过后的 M1 执行顺序（无需再次拆计划，直接按包推进）
+## 4. 复核通过后的 M1 实施路径（W1 → W6）
 
-一旦你确认上述清单，我们将冻结 `v0.2` 设计文档并严格按 [`architecture.md` 第 9 节](architecture.md#9-m1-内核实施工作包拆解待-m0-评审通过后按序执行) 推进：
-
-1. **W1**：初始化 `pnpm` Monorepo 脚手架与 `packages/core` Zod 契约，跑通 `lighthouse-bistro` 全套资产与 `golden-sample` 自动校验；
-2. **W2**：实现 `packages/storage-fs` 只读世界加载器、单写锁、`ledger.jsonl` 与 `Take DAG` 分叉读取；
-3. **W3**：实现四级 `PerspectiveFilter`、`LorebookEngine` 与三段式 `PromptCompiler`，落地**零私密泄露断言**与**静态前缀哈希恒定测试**；
-4. **W4**：实现 `EpisodeRuntime`（微拍队列 + 两阶段 `RuleArbiter`）与 `ScriptedMockProvider`，离线 100% 确定性跑通 `ep01` 并生成 `Script IR`；
-5. **W5**：实现 `packages/exporters`（Markdown 剧本 + **Phase A 单文件静态剧场透视 HTML**）与 `apps/cli`；
-6. **W6**：接入你确认的首批真实模型通道，在预算护栏保护下跑出第一版真实大模型演绎的 `ep01` 剧场页交你审片。
+确认冻结 `v0.3` 后，按 [`architecture.md` 第 9 节](architecture.md#9-m1m2-核心工程工作包拆解按依赖顺序推进) 串行交付：
+1. **W1**：Monorepo 脚手架与 `packages/core/domain` Zod 契约（100% 校验通过 `lighthouse-bistro` 与 `v0.3` 多视角黄金样片）；
+2. **W2**：`packages/storage-fs` 只读世界加载、进程单写锁、`ledger.jsonl` 与 `Take DAG` 分叉读取；
+3. **W3**：分场景 `PerspectiveFilter`、**五大机位纯代码 `EpistemicSlicer`**、`LorebookEngine` 与 `S/H/D` 提示词编译器（落地**零跨房/跨视角泄密不变量测试**）；
+4. **W4**：`EpisodeRuntime`（微拍队列 + 确定性移动 + 两阶段 `RuleArbiter` + `Foil` 旁观脉冲）与 `ScriptedMockProvider` 离线全链路贯通；
+5. **W5**：`packages/exporters`（**支持秒切任意视角与双栏反差对照的单文件 `theater.html`** + 多视角 Markdown）与 `apps/cli`；
+6. **W6**：接入真实模型通道与 `LensRenderer` 溯源重述器，跑出 `ep01` 多视角成稿剧场。

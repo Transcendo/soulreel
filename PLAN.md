@@ -1,192 +1,208 @@
 # SoulReel 架构与实施计划（PLAN）
 
 > **仓库**：`git@github.com:Transcendo/soulreel.git`
-> **版本与状态**：`Draft v0.2`（M0 完整架构、数据契约与试播集黄金样片已就绪，**待人工评审确认后冻结并启动 M1 代码实现**）
-> **定位**：开源、模型无关的叙事世界模拟器（World Creator）与单元剧剧本制片工作台
-> **人工评审入口**：先看本文全局蓝图，再按 [`docs/review-checklist.md`](docs/review-checklist.md) 逐项确认即可进入 M1
+> **版本与状态**：`Draft v0.3`（升级「叙事世界模型 + 多机位视角自由投影」核心架构，待人工评审与交叉复核后冻结启动 M1）
+> **定位**：开源、模型无关的 **叙事世界模型（Narrative World Model）与多视角单元剧制片工作台**
+> **核心理念**：**One World Truth, Arbitrary Narrative Lenses** —— 一次盒中世界推演，自由切换上帝全知、第一人称、限知跟拍与**旁观者爽感视角**
+> **评审与复核入口**：[`docs/review-checklist.md`](docs/review-checklist.md)
 
 ---
 
-## 1. 愿景与定位
+## 1. 愿景与核心洞察
 
-**SoulReel** 试图回答一个创作与工程交叉的核心问题：
+**SoulReel** 试图从底层解决 AI 故事创作与短剧/漫剧制片中的一个根本矛盾：
 
-> 如何搭建一个可复用的「盒中世界工作台」，让创作者定义好世界铁律、角色灵魂（Soul）与单集关卡，放进任意大模型，由 **Master 导演** 与 **独立角色 Subagent** 共同推演，稳定产出**有灵魂、有戏剧反差、可随时喊卡重拍、可无缝对接 AI 视频制作的高质量单元剧剧本**？
+> **同一个故事，用不同视角讲出来，戏剧张力天差地别。**
+> 为什么很多高赞爽剧、反差喜剧和悬疑短片，从**旁观者/路人视角（Bystander POV）**看比从主角第一人称看更震撼、更 awesome？因为主角视角看到的是后台的日常或狼狈算计，而旁观者只看到极具冲击力的外部结果与脑补反差！
 
-### 核心驱动力
-1. **服务原创故事创作（从单元剧切入收敛状态空间）**：
-   放弃极易失控的超长篇网文连载，从结构清晰、角色张力极强的**单元剧**（如《海绵宝宝》《熊出没》《猫和老鼠》式的「稳固盒中世界 + 鲜明性格缺陷铁三角 + 单集事件关卡 + 集末弹性复位」）切入，让角色在信息不对称与性格执念的碰撞中自己长出戏、撞出冲突与笑点。
-2. **面向 AI 视频时代的展示与生产闭环**：
-   单元剧单集短小自洽（3～6 分钟体量）、2～4 个常驻场景与核心角色外观高度固定，天然契合 AI 视频与代码化视频（Vibe Coding Video / 动态漫）的视觉一致性锚点。V1 先死磕**把戏演活、把剧本磨成精品**，再通过标准中间表示（`Script IR`）流向静态剧场透视页、分镜生产包、配音与视频渲染管线。
-3. **开源引擎框架 + 开源示范世界分层沉淀**：
-   引擎内核与世界资产彻底解耦。社区既可以在浏览器里直接审阅和 Fork 示范单元剧（如首个试播世界 [`worlds/lighthouse-bistro/`](worlds/lighthouse-bistro/)），也可以将 SoulReel 作为通用世界创造器接入自己的原创世界与模型通道。
+然而，现有绝大多数 AI 写剧本或 AI 短剧工具都是**“单线文本流水线”**——让一个编剧 Agent 从头到尾吐出一份死剧本，既没有底层的**客观世界状态与多主体认知差**，也无法在故事发生后自由切换任何人的视角去观察和重述。
+
+### SoulReel 的破局思路：像构建「世界模型」一样构建叙事工作站
+
+1. **底层是「盒中世界模型（World & Epistemic Model）」，而非一次性剧本生成器**：
+   从结构扎实、极易控制一致性且张力极强的**单元剧**（固定 2～4 个常驻地标 + 鲜明性格缺陷主役 + 在场旁观烘托席 + 单集事件关卡 + 集末弹性复位）切入。引擎推演产出的是**客观世界事实 + 每个在场个体（含主役与旁观者）的感官切片与认知状态账本（`Epistemic World Ledger`）**。
+2. **上层是「多机位叙事摄影机（Multi-POV Narrative Lens Engine）」**：
+   世界推演落盘后，工作站就像拥有一台可自由附着在任何人身上的虚拟摄影机——创作者可以**零成本随时切换到任意主役、对手、甚至角落吃瓜旁观者的视角**，查看他当时当地真正看到、听到、误解了什么，并一键将该视角编译为**旁观者爽剧版、第一人称独白版、限知第三人称电影版、上帝全知群像版或罗生门反转剪辑版**剧本与分镜。
+3. **面向 AI 视频与代码化视频生产的一致性中间层**：
+   先在世界模型与多视角工作台上把“戏核、信息差与最佳叙事机位”打磨到极致，再通过带机位元数据的标准 **`Script IR`** 流向单文件剧场透视页、分镜生产包（含主观/过肩/旁观仰视景别锚点）、配音与视频渲染工具链。
 
 ---
 
-## 2. 参考生态与差异化演进
+## 2. 开源生态精华吸收与反模式摒弃（取其精华、去其糟粕）
 
-SoulReel 吸收成熟开源实践的工程精华，并针对“多角色戏剧冲突与剧本生产”做出关键演进：
+SoulReel 不依附于任何既有工具的历史架构，而是广泛吸收 GitHub 前沿开源探索的工程精华，同时坚决砍掉各自场景下的历史糟粕：
 
-| 参考来源 | 吸收的核心设计 | SoulReel 的演进与差异 |
+| 开源领域与代表探索 | 吸收的核心精华（What We Absorb） | 摒弃的历史糟粕（What We Reject） |
 | --- | --- | --- |
-| **Hermes Agent** | 窄腰内核与边缘扩展；多模型无锁定插拔；`SOUL.md` 人格基底；隔离 Subagent 委派；Prompt Cache 友好前缀与配置/密钥分离 | 将通用个人助理范式转化为**总导演微拍调度 + 独立角色 Subagent 剧场推演**，引入导演耳语（`director_cue`）与戏剧护栏 |
-| **SillyTavern** | 角色卡（Character Card）资产心智；按需触发的世界书（Lorebook）；多候选重生成（Swipe/Branching） | 从“人机单线聊天框”转向“多角色剧场与导演审片台”；以 Clean-Room 边缘适配器单向导入 ST 资产并生成差异报告，不耦合旧前端与 DOM 插件 |
-| **World in Box（WIB）** | Hexagonal Core/Ports 边界；公私记录严格分离；确定性账本与非破坏性分支；Fake Provider 离线闭环先行；通道安全与密钥零落盘 | 从“用户参与式长对话”转向“节拍驱动的单元剧编导引擎”，引入**尝试与裁决分离的 Rule Arbiter**、**四级视野隔离**与面向视频的 **`Script IR`** |
+| **生成式多智能体世界模型**<br>*(DeepMind Concordia / AllTheWorldAPlay / Generative Agents)* | **World-as-Authority（世界即权威）**：角色意图须先经世界规则结算再成为事实；**客观发生（Ground Truth）与主体感知（Observation）严格解耦**；可组合的角色/环境实体设计 | 摒弃无戏剧节拍约束的“开放沙盒漫无目的闲聊”（聊上百轮无核心冲突），以及每回合全员轮询带来的高昂 Token 浪费 |
+| **导演-演员协同与叙事分层研究**<br>*(CoDi / StoryBox / FicWorld)* | **Top-Down 导演节拍控制 + Bottom-Up 角色性格涌现**；吸收经典叙事学 **`Fabula`（底层世界事实推演）与 `Syuzhet`（表层多视角叙事重述）两层分离**思想 | 摒弃每步串行调用 4～6 次大模型（反思→规划→动作→结算→叙事）的沉重延迟链；改用**微拍队列 + 按需中断裁决** |
+| **AI 漫剧与多智能体视频管线**<br>*(ViMax / VideoAgents / Kineo)* | **人工签收门禁（Human Sign-off Gates）**（未确认剧本绝不盲跑昂贵下游生成）；跨镜头角色与场景固定视觉锚点（`visual_anchor`）；结构化分镜与机位交接契约 | 摒弃“一句话直出单线死剧本”的伪多智能体流水线与动辄几十上百个专职 Agent 的部门膨胀（无底层世界模型、无真实信息差） |
+| **动态世界书与角色资产心智**<br>*(社区 Lorebook / Fountain 开放剧本生态)* | 纯文本可读资产（YAML / Markdown / Fountain）；按场景、关键词与状态标签动态激活并受显式 Token 预算约束的 **Lorebook** 机制 | **彻底摒弃 1v1 人机聊天框心智**、脆弱的正则/宏字符串拼贴（Prompt Soup）与前端 DOM 脚本耦合 |
 
 ---
 
-## 3. 六条核心架构准则（v0.2 强化版）
+## 3. 七条核心架构准则（v0.3）
 
 1. **窄腰内核，能力放边缘（Narrow Waist Core, Capability at the Edges）**
-   - `packages/core` 只承担核心推演职责：领域契约、`WorldState`、总导演与微拍调度（`Director & Micro-Beat Loop`）、四级视野过滤器（`Perspective Filter`）、规则裁判契约（`Rule Arbiter`）、三段式提示词编译器（`Prompt Compiler`）与 `Script IR` 编译器。
-   - 内核零 UI、零 HTTP、零厂商 SDK 依赖；模型通道、文件系统持久化、ST 导入、静态剧场 HTML、分镜/配音/视频导出全部通过边缘适配器实现。
+   - `packages/core` 严格保持零 UI、零 HTTP、零文件系统 I/O、零特定大模型 SDK 依赖。
+   - 内核只聚焦五件事：`WorldState & RuleArbiter`、`Director & Micro-Beat Runtime`、`Epistemic Perspective Slicer`、`Deterministic Prompt Compiler`、`Narrative Lens & Script IR Compiler`。所有模型通道、持久化、静态剧场页与下游视频对接均置于边缘适配器。
 
-2. **模型无关，按职责/角色细粒度路由与通道隔离（Model-Agnostic & Channel-Safe Routing）**
-   - 通过统一 `ProviderPort` 兼容主流云端 API（StepFun / DeepSeek / OpenAI / Anthropic / Gemini / OpenRouter 等）及本地模型（Ollama / vLLM），内置零成本确定性 `Fake / Scripted Mock Provider`。
-   - 支持按职责槽位路由：`director`、`arbiter`、`character:<id>`、`storyboard` 可分别绑定最契合的模型；切换模型只改配置，不改代码。
-   - **密钥零落盘与通道强隔离**：模型能力按 `provider × channel × protocol × model` 显式建模，禁止未经授权跨通道转发凭据；API Key 仅从环境变量或安全存储读取，永不进入任何账本、IR 或导出 HTML。
+2. **世界事实与叙事视角彻底解耦（One World Truth, N Narrative Lenses）**
+   - 推演引擎记录的是**多维世界认知账本（`Epistemic World Ledger`）**：同时保存客观因果、**分场景感官投射（`sensory_by_location`）**、四级可见度边界与各主体的私有心理。
+   - **先确定性切片，后视角重述（Slice Before Re-Narration）**：切换任意角色或旁观者视角时，必须先由纯代码确定性剥离该视角不可见的一切后厨病因、他人内心 OS 与耳语明文，从信息论根源杜绝大模型重述时的“全知泄密”。
 
-3. **世界即文件，源码与运行态分离，剧本即一等公民（World-as-Files & Script-First）**
-   - 每个世界是一个人类可读、可用 Git 协作的纯文本目录（YAML + Markdown）。**静态编剧源码在运行期严格只读**；每次推演与重拍分支独立写入 `episodes/epXX/runs/<run-id>/`。
-   - 守护**单元剧弹性复位（Elastic Status Quo）**：单集内可以把餐馆折腾得鸡飞狗跳，下集默认按 `world.yaml` 干净复位；跨集彩蛋与关系余温通过可选的 `memories/*.recap.yaml` 显式挂载，绝不污染 `SOUL.md`。
-   - 所有下游展示、分镜与视频工具统一消费标准化的 `Script IR`。
+3. **主役驱动 + 旁观烘托分层角色生态（Core Cast & Foil/Witness Tiering）**
+   - 将世界中的人物分为 **`Core Cast`（核心主役，2～4 人，主动推进剧情与冲突）** 与 **`Foil / Witness`（在场旁观者/烘托席，0～N 人，拥有真实空间位置与认知偏见滤镜，仅在关键高潮触发轻量反应脉冲或提供旁观视角机位）**，同时支持事后在任意场景放置**零模拟成本的虚拟空间旁观机位（`Virtual Spatial Bystander`）**。
+   - 既保留了爽剧/反差喜剧中至关重要的“路人震惊烘托感”，又绝不让路人抢走主线方向盘或烧穿 Token 预算。
 
-4. **角色自主涌现 + 四级视野隔离 + 导演暗递潜台词（Soul Subagents, 4-Tier Fog of War & Director Cues）**
-   - 核心角色由独立 Subagent 驱动，装载各自的 `SOUL.md`（欲望、性格缺陷、口癖习惯、底线秘密、Few-shot 语感锚点），杜绝单模型“一人分饰多角”带来的全知接话与声线同质化。
-   - **四级可见度过滤（`scene` / `whisper` / `soliloquy` / `private`）**：不仅严格隔离跨场景事件与角色私有 `inner_thought`，还原生支持**同场景角落耳语（`whisper`）**——非参与者在场仅能看到“某两人在角落嘀咕”的动作掩码（`public_mask`）而听不到台词，直接催生偷听、脑补与误会等高能喜剧戏码。
-   - **导演耳语（`director_cue`）与节拍禁令（`dramatic_guardrails`）**：总导演可在唤醒角色时暗递仅该角色本回合可见的潜台词纸条，并禁止角色在冲突铺垫期过早和解或破梗，解决多 Agent“礼貌开会没戏味”的通病。
+4. **微拍队列托管 + 尝试与裁决两阶段分离（Micro-Beat Queue & Two-Phase Verdict）**
+   - **微拍免调轮转 + 确定性常规移动**：总导演一次下发 `1..3` 步微拍队列（含私密 `director_cue`）；纯对话拌嘴与未上锁相邻房间移动由内核零裁判调用直接流转，串行调用立减 40%～50%。
+   - **涉险意图先尝试、后裁决**：凡涉及撬锁、夺宝、违规操作机关等改变世界规则状态的 `intent`，角色只准输出**尝试动作**，随即中断队列唤醒 `RuleArbiter` 依据世界铁律裁决 `success / partial / backfire（喜剧反噬） / blocked`，彻底根治“动作先写成功、裁判后判失败”的穿帮。
 
-5. **尝试与裁决分离 + 微拍托管（Two-Phase Attempt/Verdict & Micro-Beat Delegation）**
-   - **解决串行延迟**：总导演一次可下发 `1..3` 步的微拍对话队列（Micro-Beat Queue），纯对话拌嘴回合（`intent: null`）直接在角色间顺畅轮转，无需每句话都调一次总导演与裁判，LLM 调用次数降低约 40%～50%。
-   - **解决“动作先演完、裁决后判败”的穿帮悖论**：当角色试图改变世界物理/规则状态（`intent != null`）时，其 `action` 严格限定为**尝试动作**（如“伸手去撬锁”），随即中断微拍队列唤醒 **Rule Arbiter**，结合世界铁律裁决出 `success | partial | backfire（喜剧反噬） | blocked` 及公开结果描写，并原子更新 `WorldState`。
+5. **世界即文件，源码与运行态物理隔离（World-as-Files & Elastic Reset）**
+   - `worlds/<id>/` 下的 YAML + Markdown 设定在运行期严格只读，Git Diff 干净可协作；运行账本与重拍分支树（`Take DAG`）独立落入 `episodes/epXX/runs/<run-id>/`。
+   - 守护**单元剧弹性复位**：单集内可以把世界折腾得天翻地覆，下集默认按 `world.yaml` 干净复位，跨集余温通过可选 `memories/*.recap.yaml` 显式挂载。
 
-6. **总编剧主权、非破坏性重拍（Take DAG）、三段式缓存友好与预算护栏**
-   - 推演全过程写入追加式 `Event Ledger（ledger.jsonl）`。创作者随时可喊 **“卡（Cut）”**，注入导演批注并从任意事件序号 `fork` 出新重拍分支（`Take A` vs `Take B`），共享祖先历史与稳定 `entry_id`，不覆盖旧稿。
-   - **三段式上下文栈（`S` 静态前缀 → `H` 角色单调亲历历史 → `D` 尾部瞬态世界书/状态/导演耳语）**，确保同一角色在整集推演中 `S + H` 前缀最大化命中 Prompt Cache。
-   - 强制执行 Episode 与 Beat 双层回合数、请求次数与 Token 预算熔断护栏。
+6. **模型无关、细粒度槽位路由与通道强隔离（Model-Agnostic & Channel-Safe）**
+   - `director`、`arbiter`、`character:<id>`、`foil:default`、`lens_narrator` 可按职责分别绑定最擅长的云端或本地模型，内置离线确定性 `ScriptedMockProvider`。
+   - 严格按 `provider × channel × protocol × model` 隔离通道能力与环境变量密钥，**API Key 零落盘、零入账、零导出**。
+
+7. **总编剧主权、非破坏性重拍、三段式缓存前缀与双层预算护栏**
+   - 任意回合可喊“卡（Cut）”注入批注并 `O(1)` 分叉出 `Take A / Take B` 对照审片。
+   - 严格执行 **`S`（整集恒定静态前缀）→ `H`（单调追加亲历历史）→ `D`（尾部瞬态世界书/状态/导演耳语）** 三段式编译，最大化命中 Prefix Prompt Cache；受单拍与全集双层 Token/回合熔断保护。
 
 ---
 
-## 4. 总体分层架构图
+## 4. 总体分层架构图（World Model + Multi-POV Lens Workstation）
 
 ```mermaid
 flowchart TB
-    subgraph L1["1. 创作与导演工作台 (Apps Layer)"]
-        CLI["apps/cli<br/>validate / run / step / cut / retake / export"]
-        SRV["apps/server + apps/web (Phase B)<br/>本地单写锁服务 · 交互审片 · Take 对比"]
+    subgraph L1["1. 多视角剧场与导演工作站 (Workstation & Apps Layer)"]
+        CLI["apps/cli<br/>validate / simulate / cut / retake / lens / export"]
+        WB["工作台视图 (Phase A: 单文件剧场 HTML | Phase B: 本地交互导演台)<br/>🎥 任意视角秒切 · 左右双视角对照 (如 后台真相 vs 旁观者爽感) · Take 对比"]
     end
 
-    subgraph L2["2. 世界资产与运行存储层 (World-as-Files & Run Storage)"]
-        SRC["静态编剧源码 (只读)<br/>world.yaml · lorebook/*.yaml<br/>cast/*.soul.md · episode.yaml · memories/"]
-        RUNS["演播运行目录 (episodes/epXX/runs/run-id/)<br/>run.manifest.json · ledger.jsonl (Take DAG)<br/>exports/take-id/"]
-        ST["packages/compat-st (M3)<br/>SillyTavern 角色卡/世界书单向导入 + 差异报告"]
-        ST -.规范化转换.-> SRC
+    subgraph L2["2. 世界资产与认知账本存储层 (World-as-Files & Epistemic Storage)"]
+        SRC["静态世界资产 (运行期只读)<br/>world.yaml (拓扑+铁律) · lorebook/*.yaml<br/>cast/*.soul.md (Core 主役 + Foil 旁观席) · episode.yaml"]
+        LEDGER[("Epistemic World Ledger (runs/run-id/ledger.jsonl)<br/>客观因果事实 + 分场景感官面 (sensory_by_location)<br/>+ 四级可见度掩码 + 各主体私有内心 OS + Take DAG")]
     end
 
-    subgraph L3["3. 窄腰推演内核 (packages/core · 零 SDK/UI 依赖)"]
-        DIR["Master Director & Micro-Beat Scheduler<br/>节拍掌控 · 微拍队列(1..3步) · 抛变数 · 递耳语(director_cue)"]
-        TRIG["Lorebook Engine<br/>常驻(S区) vs 动态触发(D区) · 逻辑回合 sticky/cooldown"]
-        FOG["4-Tier Perspective Filter<br/>scene / whisper(含掩码) / soliloquy / private"]
-        COMP["Deterministic Prompt Compiler<br/>S(静态前缀) -> H(单调亲历) -> D(尾部瞬态)"]
-        SUB["Character Subagent Runner<br/>输出 inner_thought / action / dialogue / visibility / intent"]
-        ARB["Two-Phase Rule Arbiter & WorldState<br/>仅在 intent!=null 时触发 · success/partial/backfire/blocked"]
-        IRC["Script IR Compiler<br/>稳定层级 ID · 公私双轨索引"]
+    subgraph L3A["3A. 窄腰推演内核：世界事实生成 (packages/core/simulation)"]
+        DIR["Master Director & Micro-Beat Scheduler<br/>节拍掌控 · 微拍队列(1..3步) · 暗递潜台词(director_cue)"]
+        TRIG["Lorebook Engine<br/>常驻(S区) vs 动态触发(D区) · 逻辑回合时钟"]
+        FOG["Spatial & 4-Tier Perspective Filter<br/>按在场时空裁剪 scene / whisper(掩码) / soliloquy / private"]
+        COMP["S / H / D Prompt Compiler<br/>静态前缀恒定 · 缓存友好"]
+        ACT["Actor & Foil Runner<br/>主役表演输出 + 关键高潮旁观者轻量反应脉冲"]
+        ARB["Rule Arbiter & WorldState Authority<br/>常规移动确定性校验 · 涉险意图裁决(含 backfire) + 分场景感官投射"]
 
         DIR --> TRIG
         DIR --> FOG
         TRIG --> COMP
         FOG --> COMP
-        COMP --> SUB
-        SUB -->|"intent == null: 直接落账并继续微拍"| RUNS
-        SUB -->|"intent != null: 挂起尝试并中断微拍"| ARB
-        ARB -->|"裁决结果 + WorldState Patch"| RUNS
-        RUNS -->|"快照与可见历史"| DIR
-        RUNS -->|"按角色裁剪历史"| FOG
-        RUNS --> IRC
+        COMP --> ACT
+        ACT -->|"纯对话 / 常规相邻移动"| LEDGER
+        ACT -->|"intent != null (挂起尝试并中断微拍)"| ARB
+        ARB -->|"客观状态变更 + 分房间感官结果"| LEDGER
+        LEDGER -->|"全局快照"| DIR
+        LEDGER -->|"局内历史"| FOG
+    end
+
+    subgraph L3B["3B. 多机位视角投影内核：同一故事 N 种讲法 (packages/core/lenses)"]
+        SLICE["Stage 1: Epistemic Slicer (纯代码零 LLM · 绝对防泄密)<br/>按目标机位剥离未目击病因、他人 OS 与后台秘密"]
+        LENS["Stage 2: Narrative Lens & Camera Compiler<br/>① Instant Viewport (0 Token 即时认知透视)<br/>② Grounded Re-Narrator (带溯源校验的机位重述与景别编排)"]
+        L1_MODES["五大标准机位 (Lens Modes)<br/>🌐 上帝全知 (Omniscient) | 🍿 旁观者爽感 (Bystander Witness)<br/>👁️ 第一人称 (1st-Person) | 🎬 限知跟拍 (3rd-Limited) | 🔀 罗生门蒙太奇"]
+
+        LEDGER --> SLICE
+        L1_MODES --> SLICE
+        SLICE --> LENS
     end
 
     subgraph L4["4. 模型路由与通道适配层 (packages/provider)"]
-        ROUTER["Model Router & Budget Guard<br/>按槽位路由 · provider×channel×protocol×model 隔离"]
-        P_MOCK["Fake / Scripted Mock Provider (离线确定性基准)"]
-        P_CLOUD["OpenAI-Compat / StepFun Step Plan / DeepSeek / Anthropic / Gemini"]
-        P_LOCAL["Local Ollama / vLLM"]
-        ROUTER --- P_MOCK
-        ROUTER --- P_CLOUD
-        ROUTER --- P_LOCAL
+        ROUTER["Slot Model Router & Budget Guard<br/>director / arbiter / character:* / foil / lens_narrator"]
+        PROVIDERS["ScriptedMock | StepFun | DeepSeek | OpenAI | Anthropic | Gemini | Local Ollama/vLLM"]
+        ROUTER --- PROVIDERS
     end
 
-    subgraph L5["5. 标准产物与边缘导出层 (packages/exporters)"]
-        IR["Script IR (script.ir.json)<br/>scenes -> beats -> entries (含可见度、状态快照与 X-Ray 调试引用)"]
-        OUT_MD["可读剧本 (Markdown / Fountain)"]
-        OUT_HTML["单文件静态剧场透视页 (Phase A · theater.html)<br/>剧本舞台 + 一键透视内心 OS/导演耳语 + WorldState 联动面板"]
-        OUT_SB["分镜生产包 (M4 · storyboard.json)<br/>镜头卡 · 角色视觉锚点 · 配音情绪表 -> 对接代码化/AI 视频"]
-        IRC --> IR
-        IR --> OUT_MD
-        IR --> OUT_HTML
-        IR --> OUT_SB
+    subgraph L5["5. 多视角标准产物与边缘导出层 (packages/exporters)"]
+        IR["Multi-POV Script IR v0.3 (script.ir.json)<br/>承载基准事件流 + 多视角投影变体 + 镜头机位锚点 (camera_pov)"]
+        OUT1["多视角剧本导出 (Markdown / Fountain)<br/>同一集可分别导出：群像舞台版 / 旁观者爽剧版 / 主角独白版"]
+        OUT2["单文件多视角剧场工作台 (theater.html)<br/>离线秒切任意角色与旁观者视野 + 双栏反差对照 + WorldState 联动"]
+        OUT3["分镜与 AI 视频生产包 (M4 · storyboard.json)<br/>绑定主观/过肩/旁观仰视机位 Prompt + 角色视觉一致性锚点"]
+
+        LENS --> IR
+        IR --> OUT1
+        IR --> OUT2
+        IR --> OUT3
     end
 
-    CLI <--> L3
-    SRV <--> L3
-    SRC --> L3
-    DIR <--> ROUTER
-    SUB <--> ROUTER
-    ARB <--> ROUTER
+    CLI <--> L3A
+    CLI <--> L3B
+    WB <--> L3B
+    WB -.Phase B 交互重拍.-> L3A
+    SRC --> L3A
+    L3A <--> ROUTER
+    L3B <--> ROUTER
 ```
 
 ---
 
-## 5. 核心推演闭环（微拍托管 + 尝试与裁决分离）
-
-每一集围绕 4～6 个戏剧节拍（`Beat`）循环推进。相比“每句话调三次大模型”的朴素串行做法，v0.2 采用**微拍队列 + 按需中断裁决**机制：
+## 5. 双闭环工作流：「一次盒中世界推演」+「任意机位视角投影」
 
 ```mermaid
 sequenceDiagram
-    participant H as 创作者 (总编剧)
-    participant D as Master Director
-    participant S as Micro-Beat Scheduler
-    participant F as Perspective Filter & Compiler
-    participant C as Character Subagent
-    participant A as Rule Arbiter & WorldState
-    participant L as Event Ledger (Take DAG)
+    participant U as 创作者 (总导演)
+    participant D as Director & Micro-Beat
+    participant A as Core Cast & Foil Witnesses
+    participant R as Rule Arbiter & WorldState
+    participant W as Epistemic World Ledger
+    participant S as Epistemic Slicer (零 LLM)
+    participant N as Lens Compiler & Viewer
 
-    H->>D: 加载只读世界资产 + episode.yaml（初始化 run-id / take-root）
-    loop 按 Beat 推进（受 Beat 与 Episode 双层预算护栏约束）
-        D->>L: 读取当前 WorldState 与本拍进度
-        D->>S: 下发场景/环境事件 + 微拍队列(1..3步，含各步专属 director_cue)
-        loop 微拍队列消费（未超拍上限且无中断）
-            S->>F: 选中当前行动角色 + 注入本步 director_cue
-            F->>C: 编译三段式 Prompt [S 静态前缀 | H 亲历历史 | D 瞬态状态+世界书+耳语]
-            C-->>S: 返回 {inner_thought, emotion, action, dialogue, visibility, intent}
-            alt intent == null（纯对话 / 神态反应 / 同场耳语）
-                S->>L: 立即提交演出事件（whisper 自动生成旁人掩码；private 仅本人可见）
-            else intent != null（试图移动 / 抢夺 / 操作机关 / 触发铁律）
-                S->>L: 记录角色「尝试动作（Attempt）」并中断剩余微拍队列
-                S->>A: 提交 intent + WorldState + 世界铁律裁决
-                A-->>L: 写入裁决事件（success / partial / backfire / blocked）并原子更新 WorldState
-                A-->>D: 唤醒总导演基于新状态重新调度下一微拍
-            end
-            opt 创作者随时喊“卡 (Cut)”
-                H->>D: 暂停 / 注入导演批注 / 从指定序号 Fork 新分支 (take-02) 重拍对比
+    rect rgb(245, 248, 252)
+    Note over U,W: 阶段一：盒中世界推演闭环（产出唯一客观与认知真源）
+    U->>D: 加载世界资产 + episode.yaml（启动 run-id / take-root）
+    loop 按戏剧节拍 Beat 推进（双层预算护栏）
+        D->>A: 下发微拍队列(1..3步) + 角色专属私密 director_cue (S+H+D 缓存前缀)
+        A-->>D: 输出 {inner_thought, action, dialogue, visibility, move_to?, intent?}
+        alt 纯对话 / 耳语 / 常规相邻房间移动 (intent == null)
+            D->>W: 校验移动并直接落账（whisper 自动为同场他人生成动作掩码）
+        else 涉险或改变世界规则状态 (intent != null)
+            D->>R: 记录「尝试动作」，中断微拍队列提交裁决
+            R-->>W: 裁决 success/partial/backfire/blocked + 更新 WorldState + 分房间写入 sensory_by_location
+            opt 高潮事件触发在场旁观席 (Foil Pulse)
+                D->>A: 唤醒同场 Foil 旁观角色输出 1 句外部震惊/脑补反应写入账本
             end
         end
+        opt 创作者随时喊“卡 (Cut)”
+            U->>D: 注入导演批注，从任意 seq O(1) 分叉新分支 (take-02) 重拍
+        end
     end
-    L->>H: 编译输出 Script IR -> Markdown 剧本 / 单文件静态剧场 HTML / 分镜包
+    end
+
+    rect rgb(253, 248, 242)
+    Note over U,N: 阶段二：多机位视角自由切镜闭环（无需重跑世界物理推演！）
+    U->>S: 选择任意观察机位（如：🍿 旁观者4号桌老水手 / 👁️ 胡船长第一人称 / 🔀 罗生门反转）
+    S->>W: 确定性剥离该机位未目击的后厨病因、他人内心 OS 与非本人耳语
+    S->>N: 输出绝对无泄密的认知事实切片 (EpistemicSlice)
+    alt 即时工作台审阅 (Instant Viewport · 0 Token)
+        N-->>U: 毫秒级切换该人物眼中的事件流、误解链与双栏真相反差对照
+    else 导出特定视角定稿剧本 / 分镜 (Grounded Lens Compilation)
+        N-->>U: 编译输出对应人称与机位景别的 Script IR / 爽剧剧本 / Storyboard JSON
+    end
+    end
 ```
 
 ---
 
-## 6. 配套详细设计文档索引
+## 6. 配套详细设计文档与多视角黄金样片索引
 
-为便于分模块评审与后续按契约实施，详细技术方案拆分为以下规范文档与黄金样片：
-
-| 文档 / 资产路径 | 解决的核心问题 |
+| 文档 / 资产路径 | 核心内容 |
 | --- | --- |
-| [`docs/review-checklist.md`](docs/review-checklist.md) | **【人工评审主入口】** 核心设计取舍摘要、4 项待拍板决策默认值确认单、M1 启动准入条件 |
-| [`docs/architecture.md`](docs/architecture.md) | Monorepo 包依赖边界、组件职责矩阵、状态机、四级视野过滤算法、三段式缓存布局、Take 分支存储与通道安全规范 |
-| [`docs/data-contracts.md`](docs/data-contracts.md) | `world.yaml`、`*.soul.md`、`lorebook/*.yaml`、`episode.yaml`、运行时 LLM 结构化输出、`ledger.jsonl` 与 `Script IR v0.1` 完整契约 |
-| [`docs/viewer-and-workbench.md`](docs/viewer-and-workbench.md) | Phase A 单文件静态剧场透视页（X-Ray 模式 + WorldState 联动）与 Phase B 本地导演工作台 UX 及技术方案 |
-| [`worlds/lighthouse-bistro/`](worlds/lighthouse-bistro/) | **【原创试播世界提案】** 《雾港7号灯塔餐吧》完整设定、3 位核心角色 `SOUL.md`、世界书、`ep01` 五拍蓝图，以及 **`golden-sample/` 黄金样片（含 `Script IR` 实例与可读舞台剧本对照）** |
+| [`docs/review-checklist.md`](docs/review-checklist.md) | **【人工评审与交叉复核清单】** 核心架构不变量自检表、设计取舍、4 项拍板默认值与 M1 工作包 |
+| [`docs/architecture.md`](docs/architecture.md) | Hexagonal 依赖边界、微拍与两阶段裁决状态机、分场景感官投射、主役/旁观分层调度、**两阶段多机位视角引擎（`EpistemicSlicer` + `LensRenderer`）**、`S/H/D` 缓存契约与 `Take DAG` |
+| [`docs/data-contracts.md`](docs/data-contracts.md) | `world.yaml`、`*.soul.md`（含 `core / foil` 分层）、`lorebook/*.yaml`、`episode.yaml`、运行时 I/O、认知账本与 **`Multi-POV Script IR v0.3`（含 `LensSpec` 与机位景别契约）** |
+| [`docs/viewer-and-workbench.md`](docs/viewer-and-workbench.md) | **多视角剧场工作站设计**：视角机位切换器、**「后台狼狈真相 vs 旁观者爽感画面」双栏同步对照视图**、单文件离线剧场 HTML（Phase A）与本地交互导演台（Phase B） |
+| [`worlds/lighthouse-bistro/`](worlds/lighthouse-bistro/) | **【原创试播世界 + 多视角黄金样片】** 《雾港7号灯塔餐吧》（3 主役 + 1 在场旁观老水手 `old_zhou`），`golden-sample/` 直接提供同一幕戏在**上帝全知 / 胡船长第一人称 / 旁观者爽感视角**下的三版同源对照！ |
 
 ---
 
@@ -194,60 +210,59 @@ sequenceDiagram
 
 ```text
 soulreel/
-├── PLAN.md                         # 总体愿景、架构准则与分阶段路线图（本文档）
-├── README.md                       # 开源项目主页、架构速览与试播集入口
-├── AGENTS.md                       # 工程红线、窄腰边界、密钥通道安全与验证纪律
-├── LICENSE                         # 代码开源协议（默认 MIT）
+├── PLAN.md                         # 总体愿景、架构准则与路线图（本文档）
+├── README.md                       # 开源项目主页、核心理念与快速导航
+├── AGENTS.md                       # 工程红线、认知隔离不变量、密钥安全与验证纪律
+├── LICENSE                         # 引擎代码开源协议（MIT）
 ├── docs/
-│   ├── review-checklist.md         # M0 人工评审清单与决策确认表
-│   ├── architecture.md             # 内核运行时架构、视野隔离、缓存与重拍分支规范
-│   ├── data-contracts.md           # 世界文件 Schema、I/O 契约与 Script IR v0.1 规范
-│   └── viewer-and-workbench.md     # 静态剧场透视页（Phase A）与本地导演台（Phase B）方案
+│   ├── review-checklist.md         # 人工评审与跨模型架构复核清单
+│   ├── architecture.md             # 世界推演内核 + 多机位视角投影引擎技术规范
+│   ├── data-contracts.md           # 领域文件 Schema、认知账本与 Multi-POV Script IR v0.3
+│   └── viewer-and-workbench.md     # 多视角剧场透视工作台（Phase A 静态页 + Phase B 交互台）
 ├── packages/                       # [M1 启动脚手架]
-│   ├── core/                       # 纯净推演内核（Domain / Ports / Director / Filter / Arbiter / Compiler / IR）
-│   ├── provider/                   # 模型路由、通道能力、预算护栏、Fake/Mock 与真实模型适配器
-│   ├── storage-fs/                 # 只读世界资产加载、JSONL 事件账本、Take DAG 与原子快照
-│   ├── exporters/                  # Script IR -> Markdown/Fountain、单文件静态剧场 HTML、Storyboard JSON
-│   └── compat-st/                  # [M3] SillyTavern 角色卡 (JSON/PNG) & 世界书单向导入与差异报告
+│   ├── core/                       # 零外部 I/O 与 SDK 依赖：
+│   │   ├── domain/                 #   Zod 数据契约、WorldState、LensSpec、ScriptIR
+│   │   ├── simulation/             #   Director、MicroBeat、PerspectiveFilter、Arbiter、Lorebook、PromptCompiler
+│   │   └── lenses/                 #   EpistemicSlicer (确定性视角切片) & NarrativeLensCompiler (多视角投影)
+│   ├── provider/                   # 槽位模型路由、通道能力矩阵、预算护栏、ScriptedMock 与各模型适配器
+│   ├── storage-fs/                 # 只读世界资产加载、Epistemic Ledger (JSONL)、Take DAG 与进程单写锁
+│   ├── exporters/                  # Script IR -> 多视角 Markdown/Fountain、单文件多视角剧场 HTML、Storyboard JSON
+│   └── importers/                  # [M3 可选边缘] 外部角色卡/剧本格式单向规范化导入与差异报告
 ├── apps/                           # [M1~M3 分阶段交付]
-│   ├── cli/                        # [M1] 命令行工作台（validate / run / step / cut / retake / export）
-│   ├── server/                     # [M3] 本地 HTTP/SSE 宿主服务（单目录写锁，与 CLI 共核）
-│   └── web/                        # [M3] 本地交互式导演审片与重拍工作台
+│   ├── cli/                        # [M1] soulreel validate / simulate / cut / retake / lens / export
+│   ├── server/                     # [M3] 本地 HTTP/SSE 工作台宿主服务（与 CLI 共核）
+│   └── web/                        # [M3] 本地交互式世界模型与多视角导演工作台
 ├── worlds/
 │   └── lighthouse-bistro/          # M0 原创示范世界：《雾港7号灯塔餐吧》
-│       ├── world.yaml              # 世界圣经、3 个常驻场景与 4 条喜剧铁律
+│       ├── world.yaml              # 世界拓扑、画风锚点与 4 条物理/喜剧铁律
 │       ├── lorebook/               # 常驻与条件触发世界书
-│       ├── cast/                   # 3 位核心角色灵魂（captain_hu / chef_lin / apu）
+│       ├── cast/                   # 3 位 Core 主役 + 1 位 Foil 在场旁观食客（old_zhou）
 │       └── episodes/
 │           └── ep01/
-│               ├── episode.yaml    # 第 1 集《金船锚神秘暗访日》五拍蓝图
-│               └── golden-sample/  # 手工精校的 Beat 2 Script IR 黄金样片与舞台预览
-└── tests/                          # [M1] Fake Provider 全链路确定性测试、零私密泄露断言与契约回归套件
+│               ├── episode.yaml    # 试播集《金船锚神秘暗访日》五拍蓝图
+│               └── golden-sample/  # Beat 2 世界认知切片 + 三种叙事机位同源对照样片
+└── tests/                          # [M1] Mock 全链路确定性测试、零跨房/跨视角泄密不变量测试套件
 ```
 
 ---
 
-## 8. 推荐工程默认值 vs 待人工评审确认项
+## 8. 推荐工程默认值（与人工拍板项分离）
 
-为保证方案完整闭环、可立即进入工程实施，本方案已按最佳匹配设定**推荐工程默认值**；人工评审只需确认或调整下表中的关键项（详见 [`docs/review-checklist.md`](docs/review-checklist.md)）：
-
-| 决策维度 | 本方案设定的推荐默认值 | 选型依据与可调范围 |
+| 决策维度 | 推荐默认值 | 独立工程依据 |
 | --- | --- | --- |
-| **1. 主开发语言与工具链** | **TypeScript (`strict`, ESM) + Node.js 24 LTS + `pnpm` workspace + `zod`** | 与现有 `world-in-box` 同栈；`WorldState` 与 `Script IR` 类型可从内核零胶水直通静态剧场 HTML 生成器与 M3 Web 导演台；M4 边缘视频工具通过标准 JSON 文件解耦，不受内核语言限制 |
-| **2. 首个示范世界（Pilot World）** | **《雾港7号灯塔餐吧》（`lighthouse-bistro`）** | 100% 原创无版权包袱；3 固定场景 + 3 互补缺陷主角 + 蒸汽锅炉/传声铜管物理喜剧铁律，完美契合单元剧推演与后续视觉化展示（已在 `worlds/lighthouse-bistro/` 提供完整草案与样片，支持替换为你的其他原创构想） |
-| **3. 首批模型通道优先级** | **`Scripted Mock`（M1 基线）+ `OpenAI-Compatible 通用通道` + `StepFun Step Plan 专属通道`** | 离线测试 100% 用 Mock；真实试戏优先打通你手头现成可用的通道（按 `provider × channel × protocol × model` 严格隔离配置，后续按需扩展 Anthropic / Gemini / Ollama） |
-| **4. 开源协议组合** | **引擎代码 `MIT` + 原创示范世界资产 `CC-BY-4.0`** | 最大化开源框架传播友好度，同时保护原创示范世界与角色设定的署名权 |
+| **1. 主开发语言与工具链** | **TypeScript (`strict`, ESM) + Node.js 24 LTS + `pnpm` workspace + `zod`** | `WorldState`、`EpistemicSlice`、`LensSpec` 与 `Script IR` 的复杂嵌套契约可在内核、CLI、单文件多视角剧场 HTML 编译器与本地 Web 工作台之间 100% 共享静态类型与运行时校验，零跨语言同步损耗；下游 Python/第三方视频渲染器通过标准 JSON 文件消费产物，完全解耦 |
+| **2. 首个示范世界** | **《雾港7号灯塔餐吧》（`lighthouse-bistro`）** | 原创零版权包袱；具备清晰的双房间隔音/传声管跨场因果结构（后厨操作 vs 大厅呈现）与在场食客旁观席，能最直观地验证“后台手忙脚乱 vs 旁观者眼里高深莫测”的多视角戏剧反差 |
+| **3. 首批模型通道策略** | **`ScriptedMock`（离线确定性基线）+ `OpenAI-Compatible` + 常用国产/海外主力模型通道（StepFun / DeepSeek / Anthropic / Gemini / Ollama）** | 按 `provider × channel × protocol × model` 声明式接入，离线 CI 零成本 100% 可复现，真实创作可按“导演 / 裁判 / 主役 / 视角重述器”自由混搭最佳模型 |
+| **4. 开源协议** | **引擎框架代码 `MIT` + 原创示范世界资产 `CC-BY-4.0`** | 兼顾开源软件最大自由度与原创世界观署名保护 |
 
 ---
 
 ## 9. 分阶段路线图与硬性验收出口（Exit Criteria）
 
-严格区分「设计就绪」「代码实现」「Mock 离线验证通过」「真实模型联调通过」四种状态：
-
 | 阶段 | 核心目标 | 关键交付物 | 硬性验收出口（Exit Criteria） |
 | --- | --- | --- | --- |
-| **M0：架构冻结与试播世界定稿**（当前待评审） | 锁定核心契约、技术栈与试播世界黄金样片 | `PLAN.md` v0.2、`docs/*` 三份详设规范、`worlds/lighthouse-bistro/` 完整设定与 `golden-sample/`、`review-checklist.md` | 人工评审确认架构契约与黄金样片戏味，冻结 v0.2 基线 |
-| **M1：窄腰内核 MVP + Phase A 剧场初版** | 跑通端到端推演闭环并可视化审片 | Workspace 脚手架、`zod` 契约校验、`Fake/Mock` + 首个真实通道、`Director + Micro-Beat + Filter + Arbiter + Ledger`、CLI、Markdown 与基础静态剧场 HTML 导出 | ① `Fake Provider` 离线 100% 确定性跑通全集；② 自动化测试断言**零内心 OS / 耳语跨角色泄露**及 **`S` 区前缀字节级不变**；③ 真实模型完整演完 `ep01` 并导出可浏览器打开的剧场页 |
-| **M2：剧本精磨闭环（重拍、世界书、多模型对戏）** | 把 `ep01` 打磨成可公开发布的高水准单元剧 | 按角色槽位多模型路由、Lorebook 逻辑回合 `sticky/cooldown` 触发、CLI 喊卡批注与 `Take DAG` 分幕重拍对比、完整版三栏静态剧场透视页（含 Take 切换与 WorldState 联动） | 使用真实模型通过重拍迭代产出创作者满意的 `ep01` 定稿剧本，静态剧场 HTML 可零依赖直接部署 GitHub Pages 展示 |
-| **M3：本地 Web 导演台 & ST 生态导入** | 提升持续编导效率并打通存量角色卡生态 | `apps/server`（单写锁 + SSE）+ `apps/web` 本地导演台、`packages/compat-st` 单向导入器与差异报告、集末可选记忆胶囊 `memories/*.recap.yaml` | Web 与 CLI 共核操作一致；能在网页端暂停、批注、左右对比 Take A/B 并择优；导入 ST 角色卡/世界书并跑通 `ep02` |
-| **M4：分镜与代码化/AI 视频生产桥接** | 打通“定稿剧本 → 视觉样片”边缘管线 | `Script IR -> Storyboard JSON` 生产包导出器（镜头景别提示、固定角色/场景视觉锚点、台词情绪与时长估算）+ 下游视频渲染/配音对接示例 | 基于 `ep01` 定稿 `Script IR` 一键生成完整分镜生产包，并跑通至少 1 支可展示的单元剧片段/动态样片 |
+| **M0：架构冻结与多视角样片定稿**（当前） | 锁定「世界模型 + 多视角投影」架构契约与试播集黄金样片 | `PLAN.md` v0.3、`docs/*` 详设文档、`worlds/lighthouse-bistro/`（含旁观席与三视角黄金样片）、`review-checklist.md` | 通过跨模型架构复核与人工评审，确认无逻辑漏洞且多视角样片戏剧张力达标 |
+| **M1：世界推演内核 + 确定性多视角剧场 MVP** | 跑通「一次世界推演 → 零成本切换任意人/旁观者认知视角」闭环 | Monorepo 脚手架、Zod 契约、微拍+两阶段裁判内核、分场景感官隔离、`EpistemicSlicer`（五大机位确定性切片）、CLI、**单文件多视角静态剧场 `theater.html`（支持秒切上帝/第一人称/旁观者视野与双栏反差对照）** | ① `ScriptedMock` 100% 确定性跑通全集；② 自动化不变量测试证明**跨房间未目击病因、内心 OS、耳语在旁观者与非目标视角下 0% 泄露**，且 `Zone S` 缓存前缀哈希 100% 恒定；③ 真实模型跑完 `ep01` 并可在导出的 `theater.html` 中自由切换各角色与旁观者视野 |
+| **M2：机位文风重述器 + 分幕重拍精磨闭环** | 把同一份世界事实一键编译出不同人称的高质量成稿剧本 | `LensRenderer`（带 `source_seq_refs` 溯源防幻觉的第一人称/限知跟拍/旁观者爽剧版/罗生门剪辑重述器）、按角色多模型路由、Lorebook `sticky/cooldown`、CLI 喊卡批注与 `Take DAG` 重拍对比 | 同一份 `ep01` 推演账本可一键产出「群像舞台版」与「旁观者爽剧版」两套截然不同但事实 100% 自洽的定稿剧本，静态剧场工作台可直接发布展示 |
+| **M3：本地交互式世界与多视角导演工作台** | 提升实时审片、多视角对比重拍与多集连续创作效率 | `apps/server` + `apps/web` 本地导演台（实时 SSE 观演、随时喊卡、左右双机位/双 Take 并排对照）、集末可选记忆胶囊 `memories/*.recap.yaml`、可选外部资产导入器 | Web 与 CLI 共核一致；创作者可在网页上一边对照“旁观者视角爽度”一边微调导演批注重拍单拍，并无缝续演 `ep02` |
+| **M4：带机位锚点的分镜与 AI 视频生产桥接** | 打通“选定最佳叙事视角 → 分镜景别 → 视频样片”管线 | `Multi-POV Script IR -> Storyboard JSON` 编译器（将所选叙事视角自动映射为主观镜头/过肩跟拍/旁观餐桌低机位仰拍等 `camera_pov` 指令 + 固定角色/场景视觉锚点）及下游视频工具对接示例 | 基于 `ep01` 的「旁观者爽感视角」与「上帝全知视角」分别导出差异化分镜生产包，并跑通至少 1 支视觉样片 |
