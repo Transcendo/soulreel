@@ -1,0 +1,109 @@
+schema_version: "0.2"
+id: "ep01"
+world_id: "lighthouse-bistro"
+title: "金船锚神秘暗访日"
+premise: "传闻《雾港美食指南》毒舌评审今日冒雨暗访，偏偏后厨蒸汽锅炉减压阀断成两截、招牌浓汤只剩最后一份底料；老胡抠门拒请铜匠让阿噗土法打气顶替，林胡椒却把走错门躲雨的海事保险推销员错捧成了微服大评审。"
+
+cast:
+  - "captain_hu"
+  - "chef_lin"
+  - "apu"
+
+inherit_memories: []
+
+initial_state:
+  time_of_day: "傍晚暴雨将至"
+  weather: "浓雾夹杂急阵雨"
+  tags:
+    - "inspector_rumor_active"
+    - "boiler_valve_cracked"
+  cast_locations:
+    captain_hu: "bistro_hall"
+    apu: "bistro_hall"
+    chef_lin: "galley_kitchen"
+  props:
+    steam_boiler:
+      name: "怒海二号高压浓汤锅炉"
+      location: "galley_kitchen"
+      holder: null
+      state: "主减压阀裂开漏气，气压跌至红线以下"
+    broken_valve_half:
+      name: "断成半截的黄铜减压阀帽"
+      location: "bistro_hall"
+      holder: "apu"
+      state: "滚烫，被阿噗藏在围裙兜里"
+    signature_soup_base:
+      name: "秘制海皇浓汤底膏"
+      location: "galley_kitchen"
+      holder: "chef_lin"
+      state: "罐底朝天，仅剩最后一人份"
+    speaking_tube_plug:
+      name: "传声铜管软木塞"
+      location: "bistro_hall"
+      holder: null
+      state: "滚落在吧台脚垫下（tube_plugged=false）"
+    foot_air_pump:
+      name: "阿噗改装的双筒脚踏风琴打气筒"
+      location: "bistro_hall"
+      holder: "apu"
+      state: "缠满强力弹簧与自行车内胎，跃跃欲试"
+
+beats:
+  - id: "beat_01"
+    title: "暴风雨前的金船锚传闻"
+    location: "bistro_hall"
+    goal: "林胡椒冲出后厨宣布收到金船锚评审今日暗访的风声，三人各自怀揣不能说的秘密（老胡没钱、林姐没备用汤底、阿噗刚拧裂了阀门）表面打鸡血立军令状。"
+    dramatic_guardrails:
+      - "三人本拍内均不得坦白各自的秘密隐患"
+      - "神秘客人尚未进店"
+    min_turns: 3
+    max_turns: 5
+
+  - id: "beat_02"
+    title: "断阀告急与吧台角落密谋"
+    location: "bistro_hall"
+    goal: "阿噗趁林胡椒端盘子进大厅巡视时，偷偷向老胡展示掰断的阀门；老胡死活不肯花12银币请铜匠，拉阿噗在角落耳语用双筒打气筒土法增压，林胡椒看到两人嘀咕产生错误脑补，阿噗溜进后厨实操引发第一次泡沫反噬预警。"
+    injected_event: "后厨传来锅炉气压骤降的凄厉口哨声，林胡椒提着汤勺推开弹簧门冲进大厅质问，阿噗手忙脚乱把滚烫的半截断阀塞进老胡手心里。"
+    dramatic_guardrails:
+      - "老胡严禁同意花钱维修，必须用船长歪理把土法补救包装成光荣使命"
+      - "老胡与阿噗的角落密谋必须使用 whisper，林胡椒只见掩码动作，误以为老胡在教阿噗怎么克扣评审小费"
+      - "阿噗对锅炉使用打气筒必须走 intent 交由 RuleArbiter 裁决"
+    min_turns: 5
+    max_turns: 7
+
+  - id: "beat_03"
+    title: "走错门的灰雨衣『大评审』"
+    location: "bistro_hall"
+    goal: "穿深灰长雨衣、提公文包拿银怀表计时的海事锅炉保险推销员推门躲雨（并顺便来查违规二手锅炉），林胡椒与老胡根据世界书传闻特征100%确信他就是金船锚匿名大评审，展开令人窒息的过度殷勤招待。"
+    injected_event: "大门风铃炸响，浑身滴水的灰雨衣男人拎着公文包走进来，掏出银壳怀表看了一眼，皱眉敲了敲摇晃的圆桌。"
+    dramatic_guardrails:
+      - "全员不得点破客人真实身份，必须把推销员说的每一句『风险评估/承保赔付』曲解为美食黑话"
+    min_turns: 4
+    max_turns: 7
+
+  - id: "beat_04"
+    title: "怒海二号浓汤泡沫大喷发"
+    location: "bistro_hall"
+    goal: "为了给『大评审』端出沸腾浓汤，阿噗在后厨疯狂猛踩打气筒，触发锅炉铁律总反噬——浓汤泡沫顺着没塞塞子的黄铜传声管像香槟喷泉一样在大厅吧台炸开，把正在签保单的推销员浇成雪人。"
+    injected_event: "后厨地板剧烈震颤，一楼吧台旁的黄铜传声管喇叭口开始发出鲸鱼喷水般的咕噜声。"
+    dramatic_guardrails:
+      - "必须完整触发 rule_boiler_temper + rule_speaking_tube + rule_cartoon_resilience 连环喜剧效果"
+    min_turns: 4
+    max_turns: 6
+
+  - id: "beat_05"
+    title: "阴差阳错的免单与真评审彩蛋"
+    location: "bistro_hall"
+    goal: "推销员顶着满头鲜美海皇汤沫亮出保险罚单落荒而逃，三人以为彻底得罪了美食指南抱头哀嚎；收场时窗外真正的金船锚评审刚走到门口闻到飘出街面的绝世汤香，留下一枚预约金锚徽章，荒诞收尾。"
+    injected_event: "灰雨衣男人抹掉脸上的虾仁泡沫，从公文包里抽出一张印着港务安全局大印的《二手锅炉拒保通知书》拍在吧台上。"
+    dramatic_guardrails:
+      - "在吵闹与反转中轻快收束全集，保持单元剧弹性复位基调"
+    min_turns: 3
+    max_turns: 5
+
+budget:
+  max_total_turns: 30
+  max_llm_requests: 60
+  max_total_tokens: 150000
+  lorebook_max_tokens: 600
+  request_timeout_ms: 45000

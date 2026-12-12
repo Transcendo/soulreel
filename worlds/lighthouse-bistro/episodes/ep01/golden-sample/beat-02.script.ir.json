@@ -1,0 +1,524 @@
+{
+  "ir_version": "0.2",
+  "world": {
+    "id": "lighthouse-bistro",
+    "name": "雾港7号灯塔餐吧",
+    "visual_style": {
+      "art_direction": "温暖手绘绘本水彩肌理融合定格动画微缩模型质感（黄铜蒸汽暖琥珀灯光与窗外迷雾深海蓝高反差碰撞）",
+      "aspect_ratio": "16:9",
+      "color_palette": [
+        "黄铜暖琥珀 #D98A2B",
+        "迷雾深海蓝 #1E3A5F",
+        "海皇浓汤奶白 #F6EFE2",
+        "警戒珊瑚红 #D94E34"
+      ]
+    },
+    "locations": {
+      "bistro_hall": {
+        "id": "bistro_hall",
+        "name": "一楼灯塔餐吧大厅",
+        "visual_anchor": "Octagonal cozy wooden tavern inside vintage lighthouse ground floor, brass speaking tube horn on wooden pillar, warm Edison bulbs, rainy round portholes, swinging galley doors"
+      },
+      "galley_kitchen": {
+        "id": "galley_kitchen",
+        "name": "半地下蒸汽后厨",
+        "visual_anchor": "Compact steampunk ship-galley kitchen, oversized riveted brass soup boiler with trembling pressure gauge, hanging cast-iron pans, clouds of savory steam"
+      },
+      "lantern_deck": {
+        "id": "lantern_deck",
+        "name": "塔顶巨型透镜灯室",
+        "visual_anchor": "Top of vintage lighthouse glass lantern room at dusk, giant rotating crystal Fresnel lens casting golden beam into sea fog, brass speaking tube trumpet on wall"
+      }
+    },
+    "cast": {
+      "captain_hu": {
+        "id": "captain_hu",
+        "name": "胡铁锚（老胡）",
+        "role": "protagonist",
+        "color_theme": "#D98A2B",
+        "visual_anchor": "Stout middle-aged retired sea captain tavern owner, braided salt-and-pepper beard, patched navy captain coat with overly polished brass buttons, holding an old brass pocket watch"
+      },
+      "chef_lin": {
+        "id": "chef_lin",
+        "name": "林胡椒",
+        "role": "deuteragonist",
+        "color_theme": "#D94E34",
+        "visual_anchor": "Sharp-eyed perfectionist young female chef in crisp double-breasted white apron over rolled-up sleeves, red bandana tying up messy dark hair, holding a gleaming long brass tasting ladle"
+      },
+      "apu": {
+        "id": "apu",
+        "name": "阿噗",
+        "role": "tritagonist",
+        "color_theme": "#2B8CBE",
+        "visual_anchor": "Energetic anthropomorphic sea-otter apprentice boy wearing brass goggles on forehead, oversized canvas apron bulging with wrenches, springs, and dried scallops"
+      }
+    }
+  },
+  "episode": {
+    "id": "ep01",
+    "title": "金船锚神秘暗访日",
+    "premise": "传闻《雾港美食指南》毒舌评审今日冒雨暗访，偏偏后厨蒸汽锅炉减压阀断成两截、招牌浓汤只剩最后一份底料；老胡抠门拒请铜匠让阿噗土法打气顶替，林胡椒却把走错门躲雨的海事保险推销员错捧成了微服大评审。",
+    "run_id": "golden-sample-m0",
+    "take_id": "take-root",
+    "parent_take_id": null,
+    "fork_seq": null
+  },
+  "scenes": [
+    {
+      "scene_id": "sc_02_bistro_and_galley",
+      "scene_number": 2,
+      "location_id": "bistro_hall",
+      "location_name": "一楼灯塔餐吧大厅 / 半地下蒸汽后厨",
+      "time_of_day": "傍晚暴雨将至",
+      "beats": [
+        {
+          "beat_id": "beat_02",
+          "beat_title": "断阀告急与吧台角落密谋",
+          "goal": "老胡拒绝花12银币请铜匠，拉阿噗角落耳语用打气筒土法增压；林胡椒只见耳语掩码产生错误脑补；阿噗实操触发锅炉泡沫反噬。",
+          "entries": [
+            {
+              "entry_id": "ep01_seq005",
+              "seq": 5,
+              "kind": "ambient",
+              "location_id": "bistro_hall",
+              "present_cast": ["captain_hu", "apu", "chef_lin"],
+              "visibility": {
+                "scope": "scene"
+              },
+              "action": "后厨传来蒸汽锅炉气压跌破红线的凄厉口哨声！林胡椒提着长柄铜汤勺哗啦推开双向弹簧门冲进大厅；阿噗吓得一哆嗦，趁林胡椒擦眼镜雾气的半秒钟，把滚烫的半截黄铜断阀死死塞进了胡船长手心里。",
+              "dialogue": "",
+              "world_state": {
+                "time_of_day": "傍晚暴雨将至",
+                "weather": "浓雾夹杂急阵雨",
+                "tags": ["inspector_rumor_active", "boiler_valve_cracked"],
+                "cast_locations": {
+                  "captain_hu": "bistro_hall",
+                  "apu": "bistro_hall",
+                  "chef_lin": "bistro_hall"
+                },
+                "props": {
+                  "steam_boiler": {
+                    "name": "怒海二号高压浓汤锅炉",
+                    "location": "galley_kitchen",
+                    "holder": null,
+                    "state": "主减压阀断裂漏气，气压跌破红线"
+                  },
+                  "broken_valve_half": {
+                    "name": "断成半截的黄铜减压阀帽",
+                    "location": "bistro_hall",
+                    "holder": "captain_hu",
+                    "state": "滚烫，刚被塞进胡船长掌心"
+                  },
+                  "signature_soup_base": {
+                    "name": "秘制海皇浓汤底膏",
+                    "location": "galley_kitchen",
+                    "holder": null,
+                    "state": "罐底朝天，仅剩最后一人份"
+                  },
+                  "speaking_tube_plug": {
+                    "name": "传声铜管软木塞",
+                    "location": "bistro_hall",
+                    "holder": null,
+                    "state": "滚落在吧台脚垫下（tube_plugged=false）"
+                  },
+                  "foot_air_pump": {
+                    "name": "阿噗改装的双筒脚踏风琴打气筒",
+                    "location": "bistro_hall",
+                    "holder": "apu",
+                    "state": "缠满强力弹簧与自行车内胎"
+                  }
+                }
+              }
+            },
+            {
+              "entry_id": "ep01_seq006",
+              "seq": 6,
+              "kind": "dialogue_turn",
+              "location_id": "bistro_hall",
+              "present_cast": ["captain_hu", "apu", "chef_lin"],
+              "speaker_id": "chef_lin",
+              "emotion": "furious",
+              "visibility": {
+                "scope": "scene"
+              },
+              "action": "用铜汤勺在吧台边缘敲出杀气腾腾的“叮叮叮—铛！”，眯起眼扫视神色诡异的两人。",
+              "dialogue": "胡铁锚！后厨那台破锅炉气压掉得比你去年的股票还快！我的皇冠浓汤正卡在收汁最要命的三分钟——你们俩杵在吧台跟做贼似的捂着什么呢？",
+              "world_state": {
+                "time_of_day": "傍晚暴雨将至",
+                "weather": "浓雾夹杂急阵雨",
+                "tags": ["inspector_rumor_active", "boiler_valve_cracked"],
+                "cast_locations": {
+                  "captain_hu": "bistro_hall",
+                  "apu": "bistro_hall",
+                  "chef_lin": "bistro_hall"
+                },
+                "props": {
+                  "steam_boiler": {
+                    "name": "怒海二号高压浓汤锅炉",
+                    "location": "galley_kitchen",
+                    "holder": null,
+                    "state": "主减压阀断裂漏气，气压跌破红线"
+                  },
+                  "broken_valve_half": {
+                    "name": "断成半截的黄铜减压阀帽",
+                    "location": "bistro_hall",
+                    "holder": "captain_hu",
+                    "state": "滚烫，被胡船长死死攥在背后"
+                  },
+                  "signature_soup_base": {
+                    "name": "秘制海皇浓汤底膏",
+                    "location": "galley_kitchen",
+                    "holder": null,
+                    "state": "罐底朝天，仅剩最后一人份"
+                  },
+                  "speaking_tube_plug": {
+                    "name": "传声铜管软木塞",
+                    "location": "bistro_hall",
+                    "holder": null,
+                    "state": "滚落在吧台脚垫下（tube_plugged=false）"
+                  },
+                  "foot_air_pump": {
+                    "name": "阿噗改装的双筒脚踏风琴打气筒",
+                    "location": "bistro_hall",
+                    "holder": "apu",
+                    "state": "缠满强力弹簧与自行车内胎"
+                  }
+                }
+              },
+              "xray": {
+                "director_cue": "你满脑子都是金船锚评审随时会推门进来，绝不能容忍锅炉掉链子，但你还不知道阀门已经断了。",
+                "inner_thought": "罐子底下连半勺备用浓汤膏都没了！这一锅要是泄了气熬成洗锅水，我的金船锚梦今天就得沉进雾港海底！老胡攥着拳头直冒汗，肯定又在背着我偷藏买炭钱！",
+                "activated_lore_ids": ["lore_gold_anchor_guide", "lore_boiler_mk2"]
+              }
+            },
+            {
+              "entry_id": "ep01_seq007",
+              "seq": 7,
+              "kind": "dialogue_turn",
+              "location_id": "bistro_hall",
+              "present_cast": ["captain_hu", "apu", "chef_lin"],
+              "speaker_id": "captain_hu",
+              "emotion": "panicked",
+              "visibility": {
+                "scope": "scene"
+              },
+              "action": "被掌心的铜阀烫得嘴角直抽抽，硬是面不改色地把断阀滑进船长外套深兜，左手拇指咔哒咔哒狂弹黄铜怀表盖。",
+              "dialogue": "咳！大惊小怪！小林啊，刚才那是老船长我特意调的……呃，『风暴角间歇式呼吸火候』！金船锚大评审什么猛火急灶没吃过？咱们得靠温柔的低压慢煨直击他的灵魂！你先盯紧汤勺，我去跟阿噗核对一下迎宾礼仪！",
+              "world_state": {
+                "time_of_day": "傍晚暴雨将至",
+                "weather": "浓雾夹杂急阵雨",
+                "tags": ["inspector_rumor_active", "boiler_valve_cracked"],
+                "cast_locations": {
+                  "captain_hu": "bistro_hall",
+                  "apu": "bistro_hall",
+                  "chef_lin": "bistro_hall"
+                },
+                "props": {
+                  "steam_boiler": {
+                    "name": "怒海二号高压浓汤锅炉",
+                    "location": "galley_kitchen",
+                    "holder": null,
+                    "state": "主减压阀断裂漏气，气压跌破红线"
+                  },
+                  "broken_valve_half": {
+                    "name": "断成半截的黄铜减压阀帽",
+                    "location": "bistro_hall",
+                    "holder": "captain_hu",
+                    "state": "藏在胡船长外套口袋里"
+                  },
+                  "signature_soup_base": {
+                    "name": "秘制海皇浓汤底膏",
+                    "location": "galley_kitchen",
+                    "holder": null,
+                    "state": "罐底朝天，仅剩最后一人份"
+                  },
+                  "speaking_tube_plug": {
+                    "name": "传声铜管软木塞",
+                    "location": "bistro_hall",
+                    "holder": null,
+                    "state": "滚落在吧台脚垫下（tube_plugged=false）"
+                  },
+                  "foot_air_pump": {
+                    "name": "阿噗改装的双筒脚踏风琴打气筒",
+                    "location": "bistro_hall",
+                    "holder": "apu",
+                    "state": "缠满强力弹簧与自行车内胎"
+                  }
+                }
+              },
+              "xray": {
+                "director_cue": "手心里的断阀烫得要命，绝对不能让林胡椒看见！用航海黑话把气压不足圆过去，准备把阿噗拉到角落私聊。",
+                "inner_thought": "嘶——烫死老子了！这败家水獭怎么把主减压阀连根拧断了？！找码头王铜匠上门换阀芯得十二枚银币，把我胡子拔光也凑不出啊！先稳住这姑奶奶再说！",
+                "activated_lore_ids": ["lore_gold_anchor_guide", "lore_boiler_mk2"]
+              }
+            },
+            {
+              "entry_id": "ep01_seq008",
+              "seq": 8,
+              "kind": "dialogue_turn",
+              "location_id": "bistro_hall",
+              "present_cast": ["captain_hu", "apu", "chef_lin"],
+              "speaker_id": "captain_hu",
+              "emotion": "scheming",
+              "visibility": {
+                "scope": "whisper",
+                "targets": ["apu"],
+                "public_mask": "胡铁锚把阿噗拽到点唱机角落背对着吧台，左手咔哒咔哒弹着怀表盖，压低声音神神秘秘地比划着什么，阿噗连连点头。"
+              },
+              "action": "一把揪住阿噗的后脖领拽到发条点唱机死角，背对林胡椒压低嗓子咬牙切齿。",
+              "dialogue": "臭小子你想害死我啊！听着，请铜匠的钱一分没有！你围裙里不是成天揣着一堆增压破烂吗？给我溜进后厨，不许花一分钱、不许换零件，用你的土办法把气压给我顶满半小时！办成了封你当灯塔副轮机长！",
+              "world_state": {
+                "time_of_day": "傍晚暴雨将至",
+                "weather": "浓雾夹杂急阵雨",
+                "tags": ["inspector_rumor_active", "boiler_valve_cracked"],
+                "cast_locations": {
+                  "captain_hu": "bistro_hall",
+                  "apu": "bistro_hall",
+                  "chef_lin": "bistro_hall"
+                },
+                "props": {
+                  "steam_boiler": {
+                    "name": "怒海二号高压浓汤锅炉",
+                    "location": "galley_kitchen",
+                    "holder": null,
+                    "state": "主减压阀断裂漏气，气压跌破红线"
+                  },
+                  "broken_valve_half": {
+                    "name": "断成半截的黄铜减压阀帽",
+                    "location": "bistro_hall",
+                    "holder": "captain_hu",
+                    "state": "藏在胡船长外套口袋里"
+                  },
+                  "signature_soup_base": {
+                    "name": "秘制海皇浓汤底膏",
+                    "location": "galley_kitchen",
+                    "holder": null,
+                    "state": "罐底朝天，仅剩最后一人份"
+                  },
+                  "speaking_tube_plug": {
+                    "name": "传声铜管软木塞",
+                    "location": "bistro_hall",
+                    "holder": null,
+                    "state": "滚落在吧台脚垫下（tube_plugged=false）"
+                  },
+                  "foot_air_pump": {
+                    "name": "阿噗改装的双筒脚踏风琴打气筒",
+                    "location": "bistro_hall",
+                    "holder": "apu",
+                    "state": "缠满强力弹簧与自行车内胎"
+                  }
+                }
+              },
+              "xray": {
+                "director_cue": "用 whisper 耳语下达不花钱土法修锅炉指令，用虚头巴脑的头衔把阿噗哄上头。",
+                "inner_thought": "阿噗上次拿自行车内胎修咖啡机虽然把吧台炸黑了，但前十分钟压力确实猛啊！只要撑过评审喝完第一碗汤就行！",
+                "activated_lore_ids": ["lore_boiler_mk2"]
+              }
+            },
+            {
+              "entry_id": "ep01_seq009",
+              "seq": 9,
+              "kind": "dialogue_turn",
+              "location_id": "bistro_hall",
+              "present_cast": ["captain_hu", "apu", "chef_lin"],
+              "speaker_id": "chef_lin",
+              "emotion": "awkward",
+              "visibility": {
+                "scope": "scene"
+              },
+              "action": "狐疑地盯着点唱机角落里鬼鬼祟祟嘀咕的两人，冷哼一声拎起围裙转身推开弹簧门回后厨切香草。",
+              "dialogue": "神神秘秘嘀咕什么呢？别以为我不知道你们俩在算计怎么多收待会儿大评审的餐巾费！三分钟内气压再不上来，胡老板你就亲自跳进锅里当高汤骨头吧！",
+              "world_state": {
+                "time_of_day": "傍晚暴雨将至",
+                "weather": "浓雾夹杂急阵雨",
+                "tags": ["inspector_rumor_active", "boiler_valve_cracked"],
+                "cast_locations": {
+                  "captain_hu": "bistro_hall",
+                  "apu": "galley_kitchen",
+                  "chef_lin": "galley_kitchen"
+                },
+                "props": {
+                  "steam_boiler": {
+                    "name": "怒海二号高压浓汤锅炉",
+                    "location": "galley_kitchen",
+                    "holder": null,
+                    "state": "主减压阀断裂漏气，气压跌破红线"
+                  },
+                  "broken_valve_half": {
+                    "name": "断成半截的黄铜减压阀帽",
+                    "location": "bistro_hall",
+                    "holder": "captain_hu",
+                    "state": "藏在胡船长外套口袋里"
+                  },
+                  "signature_soup_base": {
+                    "name": "秘制海皇浓汤底膏",
+                    "location": "galley_kitchen",
+                    "holder": "chef_lin",
+                    "state": "罐底朝天，仅剩最后一人份"
+                  },
+                  "speaking_tube_plug": {
+                    "name": "传声铜管软木塞",
+                    "location": "bistro_hall",
+                    "holder": null,
+                    "state": "滚落在吧台脚垫下（tube_plugged=false）"
+                  },
+                  "foot_air_pump": {
+                    "name": "阿噗改装的双筒脚踏风琴打气筒",
+                    "location": "galley_kitchen",
+                    "holder": "apu",
+                    "state": "已被阿噗悄悄拎进后厨锅炉背面"
+                  }
+                }
+              },
+              "xray": {
+                "director_cue": "你完全没听见刚才角落的耳语内容，只看到了掩码动作；按你的多疑性格误以为老胡在算计小费，撂下狠话回后厨。",
+                "inner_thought": "看老胡弹怀表盖那副铁公鸡贼相，八成又在教阿噗怎么把柠檬水算成进口矿泉水！哼，只要别碰我的汤锅，随他们折腾去！",
+                "activated_lore_ids": []
+              }
+            },
+            {
+              "entry_id": "ep01_seq010",
+              "seq": 10,
+              "kind": "attempt_turn",
+              "location_id": "galley_kitchen",
+              "present_cast": ["chef_lin", "apu"],
+              "speaker_id": "apu",
+              "emotion": "enthusiastic",
+              "visibility": {
+                "scope": "whisper",
+                "targets": ["apu"],
+                "public_mask": "阿噗猫着腰溜到蒸汽锅炉背面死角，撅着屁股把一截橡皮管往铜管上套，紧接着双脚高高蹦起猛踩某个嘎吱作响的踏板。"
+              },
+              "action": "趁林胡椒背对锅炉切欧芹叶，啪地推正额头黄铜护目镜，掏出缠满弹簧的双筒脚踏风琴打气筒，把橡皮管死死套在锅炉副进气裂口上，双脚凌空跳起全力踩下踏板！",
+              "dialogue": "副轮机长阿噗申请出战！三号飓风增压方案——给我满上！",
+              "world_state": {
+                "time_of_day": "傍晚暴雨将至",
+                "weather": "浓雾夹杂急阵雨",
+                "tags": ["inspector_rumor_active", "boiler_valve_cracked"],
+                "cast_locations": {
+                  "captain_hu": "bistro_hall",
+                  "apu": "galley_kitchen",
+                  "chef_lin": "galley_kitchen"
+                },
+                "props": {
+                  "steam_boiler": {
+                    "name": "怒海二号高压浓汤锅炉",
+                    "location": "galley_kitchen",
+                    "holder": null,
+                    "state": "副进气口被接上双筒打气筒，正在承受冷气猛灌"
+                  },
+                  "broken_valve_half": {
+                    "name": "断成半截的黄铜减压阀帽",
+                    "location": "bistro_hall",
+                    "holder": "captain_hu",
+                    "state": "藏在胡船长外套口袋里"
+                  },
+                  "signature_soup_base": {
+                    "name": "秘制海皇浓汤底膏",
+                    "location": "galley_kitchen",
+                    "holder": "chef_lin",
+                    "state": "罐底朝天，仅剩最后一人份"
+                  },
+                  "speaking_tube_plug": {
+                    "name": "传声铜管软木塞",
+                    "location": "bistro_hall",
+                    "holder": null,
+                    "state": "滚落在吧台脚垫下（tube_plugged=false）"
+                  },
+                  "foot_air_pump": {
+                    "name": "阿噗改装的双筒脚踏风琴打气筒",
+                    "location": "galley_kitchen",
+                    "holder": "apu",
+                    "state": "软管已套接在锅炉副进气口上"
+                  }
+                }
+              },
+              "xray": {
+                "director_cue": "热血上头立刻动手！用你的双筒打气筒对 steam_boiler 发起增压尝试（注意只写踩下打气筒的尝试动作，结果交由裁判）。",
+                "inner_thought": "早上是我不小心拿大力钳把阀门拧裂的，这回一定要将功补过！只要我踩得比漏气快，四舍五入就是完美密封！",
+                "intent_summary": "trigger_mechanism(steam_boiler): 用双筒脚踏打气筒向高压浓汤锅炉裂口强行猛灌冷空气增压",
+                "activated_lore_ids": ["lore_boiler_mk2"]
+              }
+            },
+            {
+              "entry_id": "ep01_seq011",
+              "seq": 11,
+              "kind": "verdict_outcome",
+              "location_id": "bistro_hall",
+              "present_cast": ["captain_hu"],
+              "visibility": {
+                "scope": "scene"
+              },
+              "action": "双筒打气筒灌入的急促冷空气一头撞进滚烫骨汤腔体！后厨『怒海二号』锅炉发出一声打嗝般的闷响，压力表指针瞬间抡圆三圈，奶白色海鲜浓汤泡沫顺着暗管倒灌而上——只听一楼吧台旁的黄铜传声管“噗——！！”地喷出一朵半米高的蘑菇状浓汤泡沫云，不偏不倚糊了正在吧台偷听动静的胡铁锚满头满脸！",
+              "dialogue": "",
+              "verdict": {
+                "outcome": "backfire",
+                "matched_rule_ids": [
+                  "rule_boiler_temper",
+                  "rule_stingy_substitute",
+                  "rule_speaking_tube",
+                  "rule_cartoon_resilience"
+                ]
+              },
+              "world_state": {
+                "time_of_day": "傍晚暴雨将至",
+                "weather": "浓雾夹杂急阵雨",
+                "tags": [
+                  "inspector_rumor_active",
+                  "boiler_valve_cracked",
+                  "boiler_foam_hazard",
+                  "captain_covered_in_foam"
+                ],
+                "cast_locations": {
+                  "captain_hu": "bistro_hall",
+                  "apu": "galley_kitchen",
+                  "chef_lin": "galley_kitchen"
+                },
+                "props": {
+                  "steam_boiler": {
+                    "name": "怒海二号高压浓汤锅炉",
+                    "location": "galley_kitchen",
+                    "holder": null,
+                    "state": "气压表假性飙升，腔内浓汤泡沫剧烈翻涌随时二次大喷发"
+                  },
+                  "broken_valve_half": {
+                    "name": "断成半截的黄铜减压阀帽",
+                    "location": "bistro_hall",
+                    "holder": "captain_hu",
+                    "state": "藏在胡船长外套口袋里"
+                  },
+                  "signature_soup_base": {
+                    "name": "秘制海皇浓汤底膏",
+                    "location": "galley_kitchen",
+                    "holder": "chef_lin",
+                    "state": "已全部下锅，再无备份"
+                  },
+                  "speaking_tube_plug": {
+                    "name": "传声铜管软木塞",
+                    "location": "bistro_hall",
+                    "holder": null,
+                    "state": "仍滚落在吧台脚垫下，铜管口挂满浓汤白沫"
+                  },
+                  "foot_air_pump": {
+                    "name": "阿噗改装的双筒脚踏风琴打气筒",
+                    "location": "galley_kitchen",
+                    "holder": "apu",
+                    "state": "弹簧卡死在半回弹状态，软管嗡嗡震动"
+                  }
+                }
+              },
+              "xray": {
+                "arbiter_reasoning": "依据 lore_boiler_mk2（副进气口倒灌冷气遇沸腾骨汤起泡十倍）+ rule_boiler_temper + 未塞木塞的 rule_speaking_tube，裁决为 backfire（喜剧反噬）：气压假性拉高暂时瞒住后厨，但泡沫从一楼大厅传声管炸了老胡满脸白胡子，正好为下一拍灰雨衣推销员推门进店制造绝佳喜剧第一眼反差。"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "total_turns": 7,
+    "total_tokens": 9420,
+    "cache_hit_ratio": 0.89
+  }
+}
