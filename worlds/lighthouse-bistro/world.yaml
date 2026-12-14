@@ -1,13 +1,13 @@
-schema_version: "0.3"
+schema_version: "0.4"
 id: "lighthouse-bistro"
 name: "雾港7号灯塔餐吧"
 license: "CC-BY-4.0"
-logline: "一座半淹没奇幻海港边的破旧灯塔小餐吧里，死要面子又抠门的前船长、暴躁完美主义主厨与热心改装狂水獭学徒，在吃瓜食客的旁观仰视下，每天把日常经营折腾成『后台鸡飞狗跳、前台高深莫测』的多视角反差喜剧。"
+logline: "一座半淹没奇幻海港边的破旧灯塔小餐吧里，死要面子又抠门的前船长、暴躁完美主义主厨与热心改装狂水獭学徒，在吃瓜食客的旁观仰视下，每天把日常经营折腾成『后台鸡飞狗跳、前台高深莫测』的反差喜剧。"
 
 tone:
   genre:
     - "单元剧情景喜剧"
-    - "多视角反差爽剧 / 迪化喜剧"
+    - "前后台反差喜剧"
     - "奇幻蒸汽海港日常"
   comedy_pillars:
     - "前后台视角反差：主角团在后台手忙脚乱捂窟窿，前厅旁观者由于视野受限将其脑补为宗师级绝活"
@@ -30,37 +30,47 @@ locations:
     name: "一楼灯塔餐吧大厅"
     description: "八角形橡木老吧台、发条点唱机、四张垫着贝壳防晃的圆桌；立柱旁有直通塔顶并与墙内蒸汽暗管伴行的黄铜传声管，侧面厚木双向弹簧门通往后厨（门闭合时大厅无法看见后厨内部）。"
     connected_to: ["galley_kitchen", "lantern_deck"]
+    sees_into: []
     visual_anchor: "Octagonal cozy wooden tavern inside vintage lighthouse ground floor, brass speaking tube horn on wooden pillar, warm Edison bulbs, rainy round portholes, solid swinging galley doors"
 
   - id: "galley_kitchen"
     name: "半地下蒸汽后厨"
     description: "布满铜管的隔音船舱式厨房，正中央蹲着一台脾气暴躁的铆钉高压浓汤锅炉，头顶挂满铸铁平底锅，双向弹簧门通往一楼大厅。"
     connected_to: ["bistro_hall"]
+    sees_into: []
     visual_anchor: "Compact steampunk ship-galley kitchen, oversized riveted brass soup boiler with trembling pressure gauge, hanging cast-iron pans, clouds of savory steam"
 
   - id: "lantern_deck"
     name: "塔顶巨型透镜灯室"
     description: "88级螺旋铁梯尽头的环海玻璃灯室，巨大的手摇水银菲涅尔透镜缓慢旋转切开浓雾，墙边是黄铜传声管的顶层扩音喇叭口。"
     connected_to: ["bistro_hall"]
+    sees_into: []
     visual_anchor: "Top of vintage lighthouse glass lantern room at dusk, giant rotating crystal Fresnel lens casting golden beam into sea fog, brass speaking tube trumpet on wall"
 
 rules:
   - id: "rule_boiler_temper"
     name: "高压锅炉暴脾气定律"
-    trigger_hint: "当有人用非正规手段敲击、强塞异物堵阀或用土制工具给蒸汽锅炉强行打气增压时"
-    consequence: "必定触发 backfire（喜剧反噬）：后厨压力表指针假性飙回绿区，但腔内骨汤十倍起泡顺暗管倒灌喷发。"
+    when: "当有人用非正规手段敲击、强塞异物堵阀或用土制工具给蒸汽锅炉强行打气增压时"
+    then: "必定触发 backfire（喜剧反噬）：后厨压力表指针假性飙回绿区，但腔内骨汤十倍起泡顺暗管倒灌喷发。"
 
   - id: "rule_speaking_tube"
     name: "黄铜传声管跨场喷发与断章取义定律"
-    trigger_hint: "当传声管未塞软木塞（tube_plugged == false）且发生暗管泡沫倒灌或一楼吧台急促争辩时"
-    consequence: "泡沫或失真半截话会直接从大厅/塔顶铜管喇叭口喷出；大厅在场者只见铜管喷云奇观，绝看不见后厨肇事过程。"
+    when: "当传声管未塞软木塞（tube_plugged == false）且发生暗管泡沫倒灌或一楼吧台急促争辩时"
+    then: "泡沫或失真半截话会直接从大厅/塔顶铜管喇叭口喷出；大厅在场者只见铜管喷云奇观，绝看不见后厨肇事过程。"
 
   - id: "rule_stingy_substitute"
     name: "铁公鸡平替必翻车定律"
-    trigger_hint: "当采用不花钱的土法材料（胶布、脚踏打气筒、鱼骨卡扣）替代正规零件承受高压或招待贵客时"
-    consequence: "刚装上前一两回合看似凑合，一到关键展示时刻必定连环散架（backfire）。"
+    when: "当采用不花钱的土法材料（胶布、脚踏打气筒、鱼骨卡扣）替代正规零件承受高压或招待贵客时"
+    then: "刚装上前一两回合看似凑合，一到关键展示时刻必定连环散架（backfire）。"
 
   - id: "rule_cartoon_resilience"
     name: "单元剧不死金身定律"
-    trigger_hint: "任何蒸汽喷发、滑倒碰撞、辣椒烟雾或重物掉落"
-    consequence: "零真实伤亡，一律转化为滑稽视觉狼藉（爆炸头、满脸奶白汤沫、头顶海带圈），擦把脸立刻继续演。"
+    when: "任何蒸汽喷发、滑倒碰撞、辣椒烟雾或重物掉落"
+    then: "零真实伤亡，一律转化为滑稽视觉狼藉（爆炸头、满脸奶白汤沫、头顶海带圈），擦把脸立刻继续演。"
+
+lore:
+  - "7号灯塔实行『上层归港务局管打灯、下层归胡船长开餐馆抵维护费』的承包制。"
+  - "店里唯一能吸引老饕冒雨赶来的招牌菜是林胡椒熬的『深海皇冠浓汤』，其余菜单常年只有炸小银鱼和硬得能敲核桃的水手烤饼。"
+  - "《雾港美食指南》每年派匿名评审员微服私访。获评『金船锚』一夜间身价百倍；被贴上『生锈铁锚』黑榜，当月就会沦为全港水手的酒后笑柄。"
+  - "后厨的『怒海二号』蒸汽锅炉是胡船长从报废拖网渔船上拆回来的二手货。正规修法是花银币请码头铜匠；最忌讳从副进气口往里灌冷空气，否则沸腾的骨汤会瞬间起泡膨胀十倍并窜入伴行的铜管。"
+  - "货币是银币和铜板。请码头铜匠上门一次大约要十二枚银币。"

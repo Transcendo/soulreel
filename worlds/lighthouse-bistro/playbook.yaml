@@ -1,0 +1,49 @@
+schema_version: "0.4"
+
+format:
+  target_runtime_min: 11
+  scene_count: [6, 8]
+  script_chars: [2800, 3800]     # 全集成稿的大致字数（含动作行）
+  max_locations: 3
+  max_speaking_roles: 5          # 含单集客串
+  max_guests: 1
+
+structure:                       # 每集的骨架，大纲里每场戏对应其中一段
+  - id: "setup"
+    desc: "日常被一件小事打破，主角出于自己的缺陷做了一个省事的错误决定"
+  - id: "escalate"
+    desc: "为了掩盖上一个篓子捅出更大的篓子，至少升级两次，每次代价更高"
+  - id: "collide"
+    desc: "各人瞒着的事在同一时刻撞在一起，场面彻底失控"
+  - id: "payoff"
+    desc: "以荒诞的方式收场，结果与主角的努力无关或正好相反"
+  - id: "reset"
+    desc: "一切恢复原样，主角没有吸取任何教训，留一个小尾巴"
+
+engines:                         # 喜剧引擎：每个点子至少用一个
+  - id: "front_back_gap"
+    desc: "后台狼狈救火，前台看不见内情的人却把它当成高深莫测的绝活"
+  - id: "snowball_secret"
+    desc: "每个人都想瞒住自己的小篓子，合在一起炸成大篓子"
+  - id: "literal_order"
+    desc: "一句随口的命令或场面话被字面执行到底"
+  - id: "stingy_backfire"
+    desc: "为了省一点小钱用土办法顶替，在最要面子的时刻连环散架"
+  - id: "mistaken_identity"
+    desc: "把一个普通人错认成大人物，对方的每句话都被过度解读"
+
+running_gags:
+  - id: "pocket_watch"
+    desc: "老胡一心虚就用拇指弹怀表盖，咔哒、咔哒"
+  - id: "ladle_knock"
+    desc: "林胡椒起疑或发火前用铜汤勺在锅沿敲三短一长"
+  - id: "upgrade_plan"
+    desc: "阿噗闯祸前拍胸脯说『我昨晚刚升级了×号方案』"
+  - id: "zhou_awe"
+    desc: "老周把一切意外解读成宗师秘术，『嘶——神乎其技啊！』"
+
+never:                           # 禁区
+  - "真实伤亡、永久性的损失或真正的恶意"
+  - "角色突然变聪明、互相坦白、认真道歉或讲道理总结"
+  - "把本集造成的世界变化带到下一集"
+  - "温吞的寒暄和解释性的对白（把已经演出来的事再说一遍）"

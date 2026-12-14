@@ -14,6 +14,13 @@ build/
 *.pem
 *.key
 
+# Per-run working files (signed-off scripts are copied to the episode dir by `soulreel accept`)
+worlds/*/episodes/*/runs/
+
+# POC: full prompt traces are large; the smoke run is throwaway
+experiments/poc/runs/*/trace/
+experiments/poc/runs/smoke/
+
 # Local runtime scratch & uncurated debug dumps
 .soulreel/
 tmp/
@@ -28,3 +35,7 @@ Thumbs.db
 .vscode/*
 !.vscode/extensions.json
 !.vscode/settings.json
+
+# 内部校准用的版权作品世界及其产物：只在本机测试用，不进仓库、不发布
+worlds/bikini-bottom/
+experiments/poc/runs/sb1/

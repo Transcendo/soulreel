@@ -1,0 +1,640 @@
+[
+ {
+  "kind": "attempt",
+  "actor_id": "apu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "lantern_deck",
+   "chef_lin": "bistro_hall",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "bistro_hall"
+  },
+  "thought": "林姐的汤勺来了！跑！不能停！那只阀就在我脚底下，钳口印子亮得刺眼，得边跑边把它踢进泡沫深处，谁都不许看见。降雪，对，这就是降雪系统，我设计的，预定效果！老大当着周爷爷封的，现在趁全场都在看，把头衔钉死。",
+  "action": "从泡沫堆里一骨碌爬起来，屁股上糊着一坨奶白泡沫，猫腰就往立柱背后蹿，绕着立柱一圈一圈跑，边跑边啪地推正护目镜。经过立柱底下时脚尖往那只亮晶晶的铜疙瘩上一勾，想把它踢进泡沫最厚的那一堆里。围裙兜里叮当又甩出一只鱼骨卡扣，他头也不回。",
+  "dialogue": "林姐！这不是捣乱，是三号增压方案的预定效果！龙王降雪系统，首席轮机长才设计得出来！老大，周爷爷都看见了，正式上任了吧？！",
+  "audience": "present",
+  "cover": "",
+  "cue": "你刚从半空的铜管上摔进泡沫里，屁股还没坐热，就听见身后传来林姐的汤勺声，她正冲你来。往立柱后面躲，绕着立柱跑，边跑边推护目镜。嘴上要快，要硬，把刚才这一幕说成三号增压方案的『预定效果』，顺口就讨头衔：『林姐！这是首席轮机长才设计得出来的降雪系统！』千万别停下，别让她逮着。你这一圈圈逃跑是全场的背景，台词短、动作多。",
+  "attempt": {
+   "summary": "绕立柱逃跑时，顺脚把立柱底下那只带钳口咬痕的减压铜阀踢进厚泡沫里藏起来",
+   "target": "锅炉减压铜阀"
+  },
+  "seq": 56,
+  "scene_id": "s07"
+ },
+ {
+  "kind": "outcome",
+  "actor_id": "apu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "lantern_deck",
+   "chef_lin": "bistro_hall",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "bistro_hall"
+  },
+  "verdict": "partial",
+  "rule_ids": [
+   "rule_speaking_tube",
+   "rule_cartoon_resilience"
+  ],
+  "truth": "阿噗从泡沫里爬起来就开跑，确实甩开了林胡椒第一下汤勺，绕着立柱一圈圈跑起来。可他勾那只减压铜阀时，铜阀糊满骨汤泡沫，滑得像抹了油的肥皂。他一脚没踢进泡沫堆，反倒把它踢得在泡沫地上一路打转，滑出立柱底下，停在螺旋铁梯最下面一级台阶前的空地上。这块地方泡沫正好被铁梯挡住，没落几片，那圈钳口咬痕朝上，被旋转的白光一扫一闪。阿噗没回头看，以为已经藏好了。他边跑边喊，喊声顺着敞开的大厅喇叭口窜进暗管，塔顶喇叭口只漏出断成几截、走了调的半句话。林胡椒一手护着汤盅，一手拎着汤勺，绕立柱追了上去。追逐开始，会一直贯穿这场戏。没有人受伤，阿噗屁股上那坨泡沫越跑越蓬，像一条白尾巴。",
+  "perceived": {
+   "bistro_hall": "泡沫地上，阿噗一骨碌爬起来，屁股上顶着一大坨奶白泡沫，猫着腰绕立柱一圈圈狂奔，边跑边啪地推正护目镜。路过立柱底下时，他脚尖一勾，一只亮晶晶的铜疙瘩被踢得在泡沫上打着转滑出去，最后停在螺旋铁梯脚下那块没落什么泡沫的空地上。白光扫过去，铜疙瘩一闪一闪。他兜里又叮当甩出一只鱼骨卡扣。阿噗一路大喊『三号增压方案』『龙王降雪系统』『首席轮机长』『正式上任』。林胡椒一手护着顶了泡沫尖帽的汤盅，一手拎着长柄铜汤勺，绕着立柱追在他后面。",
+   "lantern_deck": "塔顶喇叭口还在往外吐泡沫，泡沫里突然冒出一串变了调、断成几截的尖嗓子：『……首席……噗噜……上任了吧——咕嘟！』后面的话全被泡沫吞了。"
+  },
+  "changes": {
+   "positions": {},
+   "props": {
+    "relief_valve": {
+     "at": "bistro_hall",
+     "holder": null,
+     "state": "被踢得滑出立柱底，停在螺旋铁梯脚下一块空地上，几乎没盖泡沫，钳口咬痕朝上，白光一扫就一闪"
+    },
+    "fishbone_clips": {
+     "at": "bistro_hall",
+     "holder": null,
+     "state": "大部分散在后厨，有一只刚从阿噗兜里掉在大厅泡沫地上"
+    }
+   },
+   "facts_new": [
+    {
+     "id": "f_lin_chases_apu",
+     "text": "林胡椒一手护着汤盅、一手拎着汤勺，正绕着大厅立柱追阿噗。阿噗边跑边推护目镜，还大喊这是『龙王降雪系统』，讨『首席轮机长』的头衔。",
+     "known_by": [
+      "apu",
+      "chef_lin",
+      "old_zhou",
+      "dockhand_ming",
+      "captain_hu"
+     ]
+    },
+    {
+     "id": "f_valve_at_stair",
+     "text": "一只铜疙瘩被阿噗一脚踢到螺旋铁梯脚下的空地上，没被泡沫盖住，白光扫过时一闪一闪。",
+     "known_by": [
+      "old_zhou",
+      "dockhand_ming",
+      "chef_lin"
+     ]
+    },
+    {
+     "id": "f_apu_thinks_hidden",
+     "text": "阿噗以为自己已经把减压阀踢进厚泡沫里藏好了。",
+     "known_by": [
+      "apu"
+     ]
+    },
+    {
+     "id": "f_top_garble",
+     "text": "塔顶喇叭口从泡沫里漏出走调的半句话：『……首席……上任了吧——』",
+     "known_by": [
+      "captain_hu"
+     ]
+    }
+   ],
+   "facts_learned": []
+  },
+  "seq": 57,
+  "scene_id": "s07"
+ },
+ {
+  "kind": "attempt",
+  "actor_id": "dockhand_ming",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "lantern_deck",
+   "chef_lin": "bistro_hall",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "bistro_hall"
+  },
+  "thought": "别管唱没唱完，泡沫下得正好，白光晃眼，谁也看不清那是根钉子。跪过去，直接套上，别给她低头细看的工夫。千万别看戒指，看她。",
+  "action": "从3号桌旁一骨碌爬起来，膝盖上糊着泡沫，攥着弯船钉戒指蹚着满地泡沫冲向门口，脚下一滑差点扑倒，硬是稳住，扑通一声单膝砸进她脚前的泡沫堆里。满头汗混着泡沫往下淌，左手在膝盖上死命搓，右手哆嗦着去够她垂着的那只手，眼睛死死盯着她的脸，一下也不往自己手里瞟。",
+  "dialogue": "我……我攒了半年……你、你嫁我！就……就现在！",
+  "audience": "present",
+  "cover": "",
+  "cue": "《雾里的锚》刚冲上最高音，全场在下泡沫雪，白光一圈圈扫过来。她就站在门口，满头奶白泡沫。就是现在，管它唱没唱完！单膝跪进泡沫里，从内袋掏出你亲手弯的戒指，直接套上她的手指。你嘴笨，一紧张就只会说大白话。她要是捂着嘴拼命点头，你就替她喊出来：她说这是全港最浪漫的海神降雪！别解释戒指，也别看戒指。",
+  "attempt": {
+   "summary": "抓住她的手，把船钉戒指直接套上她的手指",
+   "target": "fiancee_extra"
+  },
+  "seq": 58,
+  "scene_id": "s07"
+ },
+ {
+  "kind": "outcome",
+  "actor_id": "dockhand_ming",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "lantern_deck",
+   "chef_lin": "bistro_hall",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "bistro_hall"
+  },
+  "verdict": "success",
+  "rule_ids": [
+   "rule_cartoon_resilience"
+  ],
+  "truth": "阿铭单膝砸进泡沫堆，一把抓住未婚妻垂着的手，把弯船钉戒指一下套上了她的无名指。指环比她的手指略大，但正好卡住。这时塔顶白光扫过来，满室泡沫闪闪发亮，大厅喇叭口又甩下一团奶白泡沫，正落在两人交握的手上，把船钉的螺纹和锈口糊得严严实实。未婚妻从头到肩都是泡沫，一手被握住，另一手捂住嘴，眼眶通红，拼命点头，泡沫从鼻尖一滴一滴往下掉。她一声没出。两人谁都没低头看戒指。全程零伤亡，只有满身满脸的汤沫。",
+  "perceived": {
+   "bistro_hall": "阿铭蹚着泡沫冲到门口，脚下一滑硬是没摔，扑通一声单膝跪进泡沫堆，结结巴巴喊：『我……我攒了半年……你、你嫁我！就……就现在！』他抓起门口那人的手，把一枚指环套了上去。正好一团泡沫从立柱喇叭口甩过来，落在两人手上，戒指被裹成一团白，什么样子都看不清。白光扫过，满室泡沫一闪一闪。她满头泡沫，捂着嘴拼命点头，泡沫从鼻尖往下滴，一个字也没说。立柱边上，林胡椒拎着汤勺还在绕着立柱追阿噗，阿噗边跑边推护目镜。",
+   "lantern_deck": "喇叭口底下隐约传上来一声变了调的喊，『……嫁我……就现在——』，混在咕噜咕噜的泡沫声里，听不出前后。"
+  },
+  "changes": {
+   "positions": {},
+   "props": {
+    "boat_nail_ring": {
+     "at": "bistro_hall",
+     "holder": "fiancee_extra",
+     "state": "套在未婚妻无名指上，糊满奶白泡沫，船钉纹路完全看不出来"
+    }
+   },
+   "facts_new": [
+    {
+     "id": "f_ring_on",
+     "text": "阿铭单膝跪在门口泡沫堆里求婚，把戒指套上了未婚妻的手指，戒指被泡沫糊住看不清样子。未婚妻满头泡沫，捂着嘴拼命点头，泡沫从鼻尖往下滴。",
+     "known_by": [
+      "dockhand_ming",
+      "old_zhou",
+      "apu",
+      "chef_lin",
+      "captain_hu"
+     ]
+    },
+    {
+     "id": "f_ring_hidden_by_foam",
+     "text": "船钉戒指的纹路被泡沫糊得严严实实，阿铭和未婚妻都没低头看戒指。",
+     "known_by": [
+      "dockhand_ming"
+     ]
+    },
+    {
+     "id": "f_top_garble_marry",
+     "text": "塔顶喇叭口漏上来半句走调的喊声：『……嫁我……就现在——』",
+     "known_by": [
+      "captain_hu"
+     ]
+    }
+   ],
+   "facts_learned": []
+  },
+  "seq": 59,
+  "scene_id": "s07"
+ },
+ {
+  "kind": "line",
+  "actor_id": "old_zhou",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "lantern_deck",
+   "chef_lin": "bistro_hall",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "bistro_hall"
+  },
+  "thought": "成了！戒指一套，姑娘一点头，海神的雪正好落在两人手上，这是龙王亲手证的婚！胡老船长在塔顶一盏灯就把满港的天给改了。这一招得有个名号，今晚往后全雾港的水手都得这么叫。讨酒的事不急，等老胡下梯子，按老规矩，见了神迹的人头一杯得他亲手倒。",
+  "action": "锡杯『啪嗒』磕在木碟上，猛拍大腿倒吸一口凉气，顶着满头泡沫爬上4号桌的椅子，站得摇摇晃晃。他两只巴掌拍得震天响，冲着门口那对泡沫里的新人，又仰头冲天花板的螺旋铁梯，胡子上的奶白泡沫一抖一抖往下掉。",
+  "dialogue": "嘶——神乎其技啊！『白灯落雪·龙王证婚』！海神亲手撒的雪，盖在戒指上了，这门亲事天上记了账！都愣着干嘛，给胡老船长鼓掌！",
+  "audience": "present",
+  "cover": "",
+  "cue": "你刚亲眼看见：喇叭口喷出漫天奶白泡沫，白光一圈圈扫过闪闪发亮，大个子在泡沫里跪地套上戒指，姑娘捂嘴拼命点头。这一定是胡老船长上塔顶亲手引来的神迹。锡杯『啪嗒』磕在木碟上，猛拍大腿，带头鼓掌：『嘶——神乎其技！海神降雪！』给这招起个名，越玄越好，把全场情绪点起来。现在先别提讨酒的事，留到船长下来再说。",
+  "attempt": null,
+  "seq": 60,
+  "scene_id": "s07"
+ },
+ {
+  "kind": "attempt",
+  "actor_id": "captain_hu",
+  "location": "lantern_deck",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "lantern_deck",
+   "chef_lin": "bistro_hall",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "bistro_hall"
+  },
+  "thought": "楼下又是掌声又是喊『海神降雪』，阿铭那句『嫁我』八成喊出去了。这场面要是白送，那就是往海里扔金币！求婚套餐，就叫『海神降雪』，开价八个铜板，阿铭已经付了五个，补三个就是净赚。往后谁求婚都得排队。八十八级台阶走下去，黄花菜都凉了，趁热，滑下去！可千万别摔散架，老周盯着呢，落地得帅。咔哒咔哒。",
+  "action": "顶着一头奶白泡沫的爆炸头，胡子上的汤沫还在往下滴。他把胶布卷往腰带上一挂，左手拇指在兜里把怀表盖弹得咔哒咔哒直响。随后一抬腿跨上螺旋梯的铁扶手，双手攥紧，身子一歪，朝底下大厅的掌声直滑下去。",
+  "dialogue": "海神的雪下来了，掌柜的也得跟着下去收账！",
+  "audience": "present",
+  "cover": "",
+  "cue": "塔顶喇叭口刚漏上来半句『……嫁我……就现在——』，楼下又传来掌声和『海神降雪』的喊声。你满头泡沫炸成了爆炸头，钱匣里只有阿铭预付的五个铜板，账本快见底了。别爬，直接顺着螺旋梯扶手一路滑下去，落地站稳，拇指咔哒咔哒弹响怀表盖，把这场事故焊死成你的镇店绝活，当场报价：『求婚套餐含海神降雪，八个铜板。』脸上得是传奇船长的淡定微笑，心里算着差价。",
+  "attempt": {
+   "summary": "不走台阶，骑着螺旋铁梯的扶手一路滑到一楼大厅",
+   "target": "螺旋铁梯扶手"
+  },
+  "move": {
+   "from": "lantern_deck",
+   "to": "bistro_hall"
+  },
+  "seq": 61,
+  "scene_id": "s07"
+ },
+ {
+  "kind": "outcome",
+  "actor_id": "captain_hu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "bistro_hall",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "bistro_hall"
+  },
+  "verdict": "success",
+  "rule_ids": [
+   "rule_cartoon_resilience"
+  ],
+  "truth": "老胡骑着螺旋铁梯扶手一路滑下八十八级。扶手上沾满泡沫，滑得飞快，他连转了好几圈，最后在梯脚稳稳落地，零伤亡。落地点正好在那只减压铜阀旁边，咬痕朝上。他的爆炸头更蓬了，胡子上挂着汤沫，胶布卷还挂在腰带上，怀表盖一直咔哒作响。",
+  "perceived": {
+   "bistro_hall": "头顶螺旋梯上传来一串越来越近的『咔哒咔哒』声，还有扶手被摩擦出的吱吱长音。胡老船长顶着一头奶白泡沫爆炸头，骑着扶手一圈圈旋转着滑下来。白光每扫过一次，他身上的泡沫就闪一下。他在梯脚落地，稳稳站住，腰带上晃着一卷胶布，喊了一声：『海神的雪下来了，掌柜的也得跟着下去收账！』他的靴尖旁边，就是那只一闪一闪的铜疙瘩。",
+   "lantern_deck": "老胡跨上扶手往下滑，人影很快消失在螺旋梯的深处。塔顶只剩透镜照常旋转，敞开的喇叭口还在往外冒泡沫。"
+  },
+  "changes": {
+   "positions": {
+    "captain_hu": "bistro_hall"
+   },
+   "props": {
+    "tape_roll": {
+     "at": "bistro_hall",
+     "holder": "captain_hu",
+     "state": "挂在老胡腰带上，随时能用"
+    },
+    "relief_valve": {
+     "at": "bistro_hall",
+     "holder": null,
+     "state": "在螺旋铁梯脚下，就在老胡靴尖旁边，钳口咬痕朝上，白光扫过时会闪"
+    }
+   },
+   "facts_new": [
+    {
+     "id": "f_hu_slides_down",
+     "text": "胡老船长顶着泡沫爆炸头，骑着螺旋梯扶手旋转滑进大厅，在梯脚稳稳落地，喊着『掌柜的也得跟着下去收账』。",
+     "known_by": [
+      "captain_hu",
+      "apu",
+      "chef_lin",
+      "old_zhou",
+      "dockhand_ming"
+     ]
+    },
+    {
+     "id": "f_valve_by_boot",
+     "text": "老胡落地的地方紧挨着一只闪光的铜疙瘩。",
+     "known_by": [
+      "captain_hu",
+      "old_zhou",
+      "dockhand_ming",
+      "chef_lin"
+     ]
+    }
+   ],
+   "facts_learned": [
+    {
+     "fact_id": "f_ring_on",
+     "by": [
+      "captain_hu"
+     ]
+    },
+    {
+     "fact_id": "f_lin_chases_apu",
+     "by": [
+      "captain_hu"
+     ]
+    }
+   ]
+  },
+  "seq": 62,
+  "scene_id": "s07"
+ },
+ {
+  "kind": "attempt",
+  "actor_id": "captain_hu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "bistro_hall",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "bistro_hall"
+  },
+  "thought": "趁热收钱！五个铜板已经落袋，再补三个，账上就有点人气了。脚边那个闪光铜疙瘩……眼熟，像锅炉上的东西，先不看，看了就得花银币。脚尖往泡沫里一拨，先盖上。老周站在椅子上喊神迹，这时候开价没人好意思还。咔哒咔哒。",
+  "action": "梯脚落地，抖了抖爆炸头上的泡沫，靴尖不动声色地往旁边一拨，把那只闪光铜疙瘩推进泡沫堆里盖住。左手揣兜，拇指把怀表盖弹得咔哒咔哒咔哒停不下来，右手张开，冲满厅掌声微微一压，脸上焊着传奇船长的淡定微笑，踱到阿铭跟前，摊开手掌。",
+  "dialogue": "本店镇店节目，『求婚套餐·含海神降雪』，八个铜板，童叟无欺。阿铭，你预付了五个——当着龙王的面，补三个，这门亲才算落锚。",
+  "audience": "present",
+  "cover": "",
+  "cue": "你稳稳落地，满厅掌声都冲你来，老周站在椅子上带头喊神迹，阿铭刚套上戒指。趁热！左手拇指咔哒咔哒弹怀表盖，脸上焊死传奇船长的淡定。把这场事故当场包装成本店镇店节目『求婚套餐含海神降雪』，冲阿铭开价八个铜板：他已经预付五个，你要他当着全场补三个。话要短、要像早就安排好的、要让人不好意思还价。靴尖边那个闪光的铜疙瘩先别管，钱先落袋。",
+  "attempt": {
+   "summary": "用靴尖把脚边闪光的铜疙瘩拨进泡沫堆里藏起来，不让人注意到",
+   "target": "锅炉减压铜阀"
+  },
+  "seq": 63,
+  "scene_id": "s07"
+ },
+ {
+  "kind": "outcome",
+  "actor_id": "captain_hu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "bistro_hall",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "bistro_hall"
+  },
+  "verdict": "partial",
+  "rule_ids": [
+   "rule_cartoon_resilience"
+  ],
+  "truth": "老胡靴尖一拨，铜疙瘩确实滑进了梯脚一小堆泡沫里，但那堆泡沫是刚落下的薄雪，被他靴子一带就塌了一半。铜阀只是换了个朝向，钳口咬痕那面依旧朝上，白光每扫一圈，泡沫底下就透出一下闪光，比原来更显眼。老胡开价的场面完全立住了：满厅还在鼓掌，阿铭被他堵在跟前，没人好意思还价。三个铜板还没到手。",
+  "perceived": {
+   "bistro_hall": "胡老船长落地后抖掉爆炸头上的泡沫，靴尖往旁边轻轻一扫，梯脚那团泡沫跟着塌下去一块，底下一点铜色随白光一闪一闪。他左手在兜里把怀表盖弹得咔哒咔哒响个不停，右手往下一压，满厅掌声低了下去。他脸上挂着淡定的笑，走到阿铭面前摊开手掌：『本店镇店节目，求婚套餐·含海神降雪，八个铜板，童叟无欺。阿铭，你预付了五个——当着龙王的面，补三个，这门亲才算落锚。』林胡椒还拎着汤勺绕着立柱追阿噗，脚步声噼里啪啦。"
+  },
+  "changes": {
+   "positions": {},
+   "props": {
+    "relief_valve": {
+     "name": "锅炉减压铜阀",
+     "at": "bistro_hall",
+     "holder": null,
+     "state": "在螺旋铁梯脚下，半埋在塌了一半的薄泡沫里，钳口咬痕仍朝上，白光扫过时透过泡沫一闪一闪，比之前更扎眼"
+    }
+   },
+   "facts_new": [
+    {
+     "id": "f_hu_prices_package",
+     "text": "胡老船长当众给『求婚套餐·含海神降雪』定价八个铜板，向阿铭讨补三个，阿铭还没掏钱。",
+     "known_by": [
+      "captain_hu",
+      "apu",
+      "chef_lin",
+      "old_zhou",
+      "dockhand_ming"
+     ]
+    },
+    {
+     "id": "f_valve_poorly_hidden",
+     "text": "老胡用靴尖把铜疙瘩拨进泡沫，但泡沫太薄塌了下去，铜疙瘩还在梯脚一闪一闪。",
+     "known_by": [
+      "captain_hu",
+      "old_zhou",
+      "dockhand_ming",
+      "chef_lin"
+     ]
+    }
+   ],
+   "facts_learned": []
+  },
+  "seq": 64,
+  "scene_id": "s07"
+ },
+ {
+  "kind": "line",
+  "actor_id": "dockhand_ming",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "bistro_hall",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "bistro_hall"
+  },
+  "thought": "她点头了……她点头了！三个铜板？给，全给。别让她低头看手，钱拍得越响越好。",
+  "action": "跪在泡沫里的阿铭仰着脸，眼泪混着泡沫往下淌，咧着嘴说不出话。一只手死死攥着她的手不放，另一只手在裤兜里乱掏，掏出一把湿铜板，数都不数，啪、啪、啪三枚拍进老船长摊开的掌心，拍完又用袖子胡乱抹脸。",
+  "dialogue": "给……船长……落、落锚……她……她点头了……",
+  "audience": "present",
+  "cover": "",
+  "cue": "她点头了。你满眼是泪，脑子一片空白。老船长摊着手站在你面前，满厅的人刚才都在为你鼓掌。补三个铜板，这门亲才算落锚。你攒了半年的钱都在兜里，眼下根本顾不上心疼。含着泪把三个铜板拍进他掌心，一句话也说不全。",
+  "attempt": null,
+  "seq": 65,
+  "scene_id": "s07"
+ },
+ {
+  "kind": "line",
+  "actor_id": "old_zhou",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "bistro_hall",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "bistro_hall"
+  },
+  "thought": "胡老船长一开口就给『海神降雪』标了价，这是认下了，压箱底的绝活！老规矩可不能坏：神迹落地，掌舵的得请全场喝一杯。吧台底下锁着的那瓶总督私藏，他刚才还弯腰去拍了两下，八成就是给今晚备的。当着满厅人我把规矩一摆，他堂堂闯过风暴角的人，还能当众食言？",
+  "action": "锡杯『啪嗒』磕在椅背上，他顶着满头泡沫在4号桌的椅子上挺直腰板，把空锡杯高高举过头顶，一手按着胸口，脸上严肃得像在主持升旗，一扭头直勾勾盯住吧台底下。",
+  "dialogue": "嘶——胡老船长！远洋老规矩，『雪落船头，船长开坛』！见了降雪的，人人得喝船长一杯，喝的还得是压舱的那一坛。就吧台底下锁着的那瓶总督私藏，您刚才还亲手拍过它两下，老夫可都瞧见了！",
+  "audience": "present",
+  "cover": "",
+  "cue": "胡老船长下来了，还一开口就开了『海神降雪』的价，你更认定这是他压箱底的绝活。现在就该讨那一杯了：站在椅子上高举锡杯，当着全场搬出一条『远洋老规矩』——降雪之夜，船长要请全场一杯，而且得是吧台底下锁着的那瓶『总督私藏陈酿』。说得越庄重越好，让老胡当着满厅人没法推。",
+  "attempt": null,
+  "seq": 66,
+  "scene_id": "s07"
+ },
+ {
+  "kind": "attempt",
+  "actor_id": "captain_hu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "bistro_hall",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "bistro_hall"
+  },
+  "thought": "三个铜板刚焐热，老周就来要酒，要命！说没这规矩？那我这传奇船长当场就成了生锈铁锚。倒吧，反正是醋，就是那点焦糖疼得我肝颤。每倒一杯就当拔一根胡子。大家都喝过就是共犯，谁也不会说酸。阿铭刚才不也说好喝嘛。脚边那铜疙瘩，眼下先别看，看了就得掏银币。",
+  "action": "三枚湿铜板往钱匣里一塞，咔嗒锁上。笑容纹丝不动，左手拇指在兜里把怀表盖弹得咔哒咔哒咔哒，弯腰从吧台底下拎出那瓶『总督私藏陈酿』，啵地拔掉软木塞，高高举过爆炸头，沿着吧台把一排锡杯挨个倒满，瓶口越倒越斜，一直举到瓶底朝天。",
+  "dialogue": "老周啊，好眼力！风暴角规矩，雪落船头，船长开坛，一滴都不许剩！当年总督拿这坛换我一张海图，我说：留着，等哪天龙王下雪再开——满上！谁皱眉，谁就是没尝出风浪的层次！",
+  "audience": "present",
+  "cover": "",
+  "cue": "三个铜板刚落进掌心，钱匣里总算凑满了八个。老周偏偏这时当着满厅高举锡杯，要你请全场喝陈酿。你要是说『没这条规矩』，传奇老船长的脸当场就丢光了。笑容焊死，咔哒咔哒，从吧台底下拿出那瓶『总督私藏陈酿』，拔掉瓶口的软木塞，豪迈地给全场倒，一直倒到瓶底朝天。心里每倒一杯都在滴血，嘴上还得配一段航海典故。",
+  "attempt": {
+   "summary": "拔掉假陈酿的软木塞，把整瓶苹果醋兑焦糖倒给全场，一直倒到瓶底朝天",
+   "target": "『总督私藏陈酿』"
+  },
+  "seq": 67,
+  "scene_id": "s07"
+ },
+ {
+  "kind": "outcome",
+  "actor_id": "captain_hu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "bistro_hall",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "bistro_hall"
+  },
+  "verdict": "success",
+  "rule_ids": [],
+  "truth": "老胡把三枚铜板锁进钱匣（匣里现有阿铭的五个加三个，共八个铜板），拔掉按在假陈酿瓶口的大厅喇叭口软木塞，把整瓶苹果醋兑焦糖沿吧台倒进一排锡杯，倒到瓶底朝天，一滴不剩。满室浓郁的骨汤鲜香和泡沫湿气压住了醋酸味，只有凑近杯口才闻得到一股甜里带冲的果酸。软木塞被他随手搁在吧台上，没有塞回传声管。这次不涉及锅炉、平替或传声管铁律，没有反噬；损失全在老胡自己的心头肉。",
+  "perceived": {
+   "bistro_hall": "胡老船长顶着泡沫爆炸头，把湿铜板塞进钱匣咔嗒锁上，笑容一动不动。他从吧台底下拎出一只落满灰的深色酒瓶，啵一声拔了软木塞，把瓶子高高举过头顶，沿着吧台把一排锡杯挨个倒满，瓶口越倒越斜，最后瓶底朝天，一滴都没剩。他大声说这是总督当年拿来换海图的私藏，规矩是『一滴都不许剩』，『谁皱眉，谁就是没尝出风浪的层次』。暗红色的酒液在锡杯里晃，白光扫过时泛着琥珀色。满屋都是骨汤香，凑近杯口能闻到一股又甜又冲的果香。软木塞被随手丢在吧台上。门口那对新人满头泡沫还牵着手；林大厨端着汤盅、拎着汤勺，还在立柱旁追着小水獭打转。"
+  },
+  "changes": {
+   "positions": {},
+   "props": {
+    "fake_vintage": {
+     "name": "『总督私藏陈酿』",
+     "at": "bistro_hall",
+     "holder": null,
+     "state": "已拔塞倒空，瓶底朝天立在吧台上；内容全倒进吧台上一排锡杯"
+    },
+    "hall_cork": {
+     "name": "大厅喇叭口软木塞",
+     "at": "bistro_hall",
+     "holder": null,
+     "state": "从假陈酿瓶口拔下，随手丢在吧台上，没塞回喇叭口"
+    },
+    "five_coppers": {
+     "name": "钱匣里的八个铜板",
+     "at": "bistro_hall",
+     "holder": "captain_hu",
+     "state": "阿铭预付的五个加刚补的三个，共八个铜板，锁在吧台钱匣里"
+    }
+   },
+   "facts_new": [
+    {
+     "id": "f_vintage_poured",
+     "text": "胡老船长当众拔塞，把整瓶『总督私藏陈酿』倒进吧台一排锡杯，瓶底朝天一滴不剩，说这是总督换海图的私藏，降雪之夜开坛请全场。",
+     "known_by": [
+      "captain_hu",
+      "apu",
+      "chef_lin",
+      "old_zhou",
+      "dockhand_ming"
+     ]
+    },
+    {
+     "id": "f_eight_in_box",
+     "text": "钱匣里现在有八个铜板，是阿铭的五个加三个。",
+     "known_by": [
+      "captain_hu"
+     ]
+    }
+   ],
+   "facts_learned": []
+  },
+  "seq": 68,
+  "scene_id": "s07"
+ },
+ {
+  "kind": "attempt",
+  "actor_id": "chef_lin",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "bistro_hall",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "bistro_hall"
+  },
+  "thought": "跪着求婚都稳如磐石，醋酒面不改色，这定力只有学院派评审才有。小捣蛋鬼的账待会儿算，这一秒是摘星的一秒。最后一碗，顶着泡沫尖帽也得端得像皇家晚宴。底膏剩多少？没人会知道。他张嘴说的每个字我都得记住。",
+  "action": "猛地刹住脚步，汤勺往围裙兜里一插，深吸一口气抚平额前湿发，双手托起汤盅，蹚着泡沫一步一步走向门口跪着的阿铭。想走出学院派的碎步，鞋底却在泡沫里打了个小滑，硬是用腰稳住。她弯腰，把汤盅郑重地举到他眼前，用小指想把盅顶那座泡沫尖帽拨开，拨了两下没拨干净。",
+  "dialogue": "先生，打扰您的……考核。深海皇冠浓汤，三天三夜，请——趁热。",
+  "audience": "present",
+  "cover": "",
+  "cue": "你可以先甩开阿噗，汤勺的账待会儿再算。门口那位跪在泡沫里的大个子，就是你认定的评审：他刚把一口醋酒喝得面不改色，现在又在漫天『考核』里稳稳求了婚，这份定力，非学院派不能有。你手上这盅是最后一份，一滴没洒，顶着一座泡沫尖帽，再没有第二碗。现在就是摘星的一秒。蹚过泡沫，把汤盅郑重地递到他面前，越优雅越好，却难免手忙脚乱。然后死死盯着他的嘴，他吐出的每个字，都要当成美食指南的暗语来解读。至于你的底膏还剩多少，一个字也别提。",
+  "attempt": {
+   "summary": "蹚过泡沫把唯一一盅汤稳稳递到跪地的阿铭面前请他品尝",
+   "target": "最好的那只汤盅"
+  },
+  "seq": 69,
+  "scene_id": "s07"
+ },
+ {
+  "kind": "outcome",
+  "actor_id": "chef_lin",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "bistro_hall",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "bistro_hall"
+  },
+  "verdict": "success",
+  "rule_ids": [],
+  "truth": "林胡椒刹住追逐，把汤勺插回围裙兜，托着汤盅蹚过泡沫走到门口。鞋底在泡沫上滑了一下，她用腰稳住，汤一滴没洒。她弯腰把汤盅举到跪着的阿铭眼前。盅顶的泡沫尖帽只拨掉一角，剩下半座歪在盅沿，底下露出一圈金褐色的浓汤，鲜香冲了出来。阿铭还没接，也还没尝。发髻里那颗鱼骨卡扣随着她弯腰晃了一下，没掉，她自己没察觉。阿噗那边少了追兵，暂时喘口气。",
+  "perceived": {
+   "bistro_hall": "汤勺声一停，林大厨收起汤勺，理了理额前湿发，双手托着汤盅一步一步蹚过泡沫走向门口。半路鞋底一滑，她腰一拧稳住了，汤盅纹丝不动。她在跪地的阿铭面前弯腰，把汤盅举到他眼前，用小指拨了两下盅顶的泡沫尖帽，尖帽歪成半座。底下露出金褐色的汤面，一股浓得发沉的海鲜香在满屋骨汤泡沫味里劈开一条道。她压着嗓子说：『先生，打扰您的……考核。深海皇冠浓汤，三天三夜，请——趁热。』她发髻上插着个白色小骨片，随着弯腰一晃一晃。"
+  },
+  "changes": {
+   "positions": {},
+   "props": {
+    "best_tureen": {
+     "name": "最好的那只汤盅",
+     "at": "bistro_hall",
+     "holder": "chef_lin",
+     "state": "举在跪地的阿铭眼前，泡沫尖帽被拨歪成半座，露出金褐色汤面，满盛未动，等阿铭接"
+    }
+   },
+   "facts_new": [
+    {
+     "id": "f_tureen_offered",
+     "text": "林胡椒停下追阿噗，蹚过泡沫把唯一一盅深海皇冠浓汤举到跪地的阿铭面前，请他『趁热』，还称这是他的『考核』。阿铭还没尝。",
+     "known_by": [
+      "chef_lin",
+      "apu",
+      "old_zhou",
+      "dockhand_ming",
+      "captain_hu"
+     ]
+    },
+    {
+     "id": "f_clip_in_bun_seen",
+     "text": "林胡椒发髻上插着一个白色小骨片，弯腰时一晃一晃。",
+     "known_by": [
+      "apu",
+      "old_zhou",
+      "dockhand_ming",
+      "captain_hu"
+     ]
+    }
+   ],
+   "facts_learned": []
+  },
+  "seq": 70,
+  "scene_id": "s07"
+ },
+ {
+  "kind": "line",
+  "actor_id": "dockhand_ming",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "bistro_hall",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "bistro_hall"
+  },
+  "thought": "饿了一整天，肚子咕咕叫，正好。喝汤得抬头喝，眼睛不往下看，她也就跟着看我，不会低头看手上那根钉子。手一刻都不能松。",
+  "action": "阿铭肚子当众咕噜一声长响。他一只手还死死攥着未婚妻的手，另一只手接过汤盅，连泡沫尖帽带汤仰脖咕咚咕咚一口喝干，喉结上下滚。喝完拿袖子一抹嘴，泡沫糊了半张脸。随手把空盅往林大厨怀里一塞，探身从吧台上抓过一只锡杯，一口闷光，脸皱成一团又硬撑开，眼睛始终盯着未婚妻的脸。",
+  "dialogue": "比码头的好喝。……这个也是，甜……还酸，好喝。",
+  "audience": "present",
+  "cover": "",
+  "cue": "汤盅就举在你眼前，香得你肚子直叫，你一整天紧张得什么都没吃。双手接过来，连泡沫带汤一口喝干，抹嘴，用最朴素的码头话夸一句：『比码头的好喝。』然后吧台上那排锡杯已经倒满了，伸手抓一杯灌下去，老实说出感受：『甜……还酸，好喝。』你是个老实码头工，说不出漂亮话，心思全在她身上，别低头看戒指。",
+  "attempt": null,
+  "seq": 71,
+  "scene_id": "s07"
+ }
+]

@@ -1,0 +1,460 @@
+[
+ {
+  "kind": "inject",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "offstage"
+  },
+  "truth": "暴雨最大时，一个浑身滴水、穿灰雨衣、夹着公文包的男人推门而入，门把松垮的招牌撞得晃了晃（暂未翻面）。他啪地打开一只银怀表，开口：『请问贵店的锅炉由谁负责？我来做风险查勘。』就在他说『锅炉』二字时，敞开的传声管喇叭口里残余的泡沫打了一个响亮的『噗！』嗝，把这两个字整个盖掉；『风险』二字也被雨声和泡沫的咕嘟声吞没。他是走错门的锅炉保险推销员。",
+  "perceived": {
+   "bistro_hall": "门被风雨撞开，一个浑身滴水的灰雨衣男人站在门口，夹着黑色公文包，啪地弹开一只银怀表看了一眼，开口：『请问贵店的——』传声管喇叭口突然『噗！』地打了个泡沫嗝，喷出一小团奶白泡沫，『——由谁负责？我来做……查勘。』他抖了抖雨衣上的水，目光扫过吧台。",
+   "galley_kitchen": "隔音门外隐约传来大门被撞开的闷响，墙里的铜管咕嘟了一声，像打了个嗝。听不清大厅里任何人说话。"
+  },
+  "changes": {
+   "positions": {
+    "raincoat_salesman": "bistro_hall"
+   },
+   "props": {
+    "salesman_watch": {
+     "at": "bistro_hall",
+     "state": "被推销员打开握在手里，走时精准"
+    }
+   },
+   "facts_new": [
+    {
+     "id": "f_salesman_entered",
+     "text": "一个灰雨衣、公文包、手持银怀表的男人进店，问『贵店的——（被泡沫嗝盖住）——由谁负责？我来做……查勘』。",
+     "known_by": [
+      "captain_hu",
+      "old_zhou"
+     ]
+    }
+   ],
+   "facts_learned": []
+  },
+  "seq": 21,
+  "scene_id": "s03"
+ },
+ {
+  "kind": "line",
+  "actor_id": "old_zhou",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "bistro_hall"
+  },
+  "thought": "灰雨衣、公文包、银怀表，半句话还被泡沫嗝盖住了，这不就是码头上传的那位毒舌评审嘛！暗访的人哪会报自己的名号，“查勘”两个字就是露了馅。胡老船长刚敬完海神，汤魂就把贵客引上门了，这才叫天时地利。我可不能嚷嚷坏了大事，得悄悄给他递个信，再看这位闯过风暴角的男人怎么接这一招。麦芽水上的泡沫还没喝完，不能浪费。",
+  "action": "手里锡酒杯“啪嗒”磕在木碟上，猛拍一下大腿，倒吸一口凉气。一把拽住胡铁锚的衣角，把他扯得弯下腰，用手掌挡着嘴凑到他耳边，眼珠子却一直斜着往门口那个滴水的灰雨衣上瞟，另一只手护着杯上那座奶盖小山。",
+  "dialogue": "灰雨衣、公文包、掐表——老夫当年听说过，指南的评审就这副打扮！还说要来“查勘”，这就是暗访啊！胡老船长，海神刚点完头贵客就进门了，您接招！",
+  "audience": [
+   "captain_hu"
+  ],
+  "cover": "老周一把揪住胡船长的衣角把他拽弯了腰，用手挡着嘴贴在他耳边嘀嘀咕咕，眼睛不停往门口瞟，另一只手死死护着杯子。",
+  "cue": "门口站着个浑身滴水的灰雨衣男人：夹着黑公文包，啪地弹开银怀表，还冷冷说了半句『……由谁负责？我来做……查勘』。码头都在传毒舌评审今晚冒雨暗访！你手里的锡酒杯『啪嗒』磕在木碟上，凑近胡老船长压低嗓子，必须说出这句：『灰雨衣、公文包、掐表——老夫当年听说过，指南的评审就这副打扮！』再顺口把他那半句话解读成『暗访』。你激动得坐不住，就想看胡老船长怎么接这个招。",
+  "attempt": null,
+  "seq": 22,
+  "scene_id": "s03"
+ },
+ {
+  "kind": "attempt",
+  "actor_id": "captain_hu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "bistro_hall"
+  },
+  "thought": "灰雨衣、掐表、问谁负责，这就是评审！他眼睛已经往吧台扫了，正好，就往吧台引，离喇叭口和后厨越远越好。喇叭口还在我背后打嗝，我一挪开它就露了，得横着蹭过去。那瓶苹果醋兑焦糖今晚得当总督的命根子用，倒满一杯，嘴别停，他耳朵忙着听故事，舌头就顾不上细品。账上三枚零八个铜板，这一杯要是能换个金船锚，那就是赎回大帆船的头一块木板。",
+  "action": "冲老周飞快地眨了下眼，后背贴着立柱横着往吧台蹭，一路挡着喇叭口。左手拇指把怀表盖弹得咔哒、咔哒响个不停，右手摸出钥匙拧开吧台下的锁，抽出那只贴着烫金纸的深色瓶子，哗地斟满一杯推到吧台沿上。脸上的笑焊得纹丝不动。",
+  "dialogue": "贵客！本店船长胡铁锚，掌勺掌舵都归我管！风雨夜进门的都是海神请来的客人，先坐吧台暖暖身子——这是『总督私藏陈酿』，想当年我在风暴角，老总督拿半条舰队都没换走这瓶！来，一口闷，闷下去才品得出海浪味儿！",
+  "audience": "present",
+  "cover": "",
+  "cue": "老周咬定门口这个灰雨衣就是金船锚评审，你也听见了那半句『……由谁负责？我来做……查勘』，在你耳朵里分明就是『贵店的招牌由谁掌勺，我来品鉴』。传声管刚打完嗝，你的后背还挡着它。心虚得要命：拇指咔哒弹响表盖，脸上焊死传奇船长的笑容，把客人往吧台引，千万别让他靠近后厨。顺手从吧台下摸出『总督私藏陈酿』斟满一杯敬上，张嘴就吹『想当年我在风暴角……』。你只盼他别细品那杯酒。",
+  "attempt": {
+   "summary": "一边用后背挡着传声管喇叭口横着蹭到吧台，一边从锁着的柜里取出假陈酿，倒满一杯敬给灰雨衣男人，把他往吧台引、远离后厨",
+   "target": "raincoat_salesman"
+  },
+  "seq": 23,
+  "scene_id": "s03"
+ },
+ {
+  "kind": "outcome",
+  "actor_id": "captain_hu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "bistro_hall"
+  },
+  "verdict": "success",
+  "rule_ids": [],
+  "truth": "老胡后背贴着立柱横着蹭到吧台，挪开时喇叭口只剩一圈发软起皱的胶布，此刻没有泡沫冒出，没人注意到。他开锁取出苹果醋兑焦糖的假陈酿，斟满一杯推到吧台沿上。灰雨衣男人以为这位自称『掌舵都归我管』的船长就是锅炉房管事，收起湿雨伞走向吧台，在高脚凳上坐下，银怀表仍打开着放在手边，公文包搁在膝上。他还没碰那杯酒。",
+  "perceived": {
+   "bistro_hall": "胡老船长背贴立柱、侧着身子一路蹭到吧台，拇指把怀表盖弹得咔哒咔哒响，从锁着的柜里抽出一只贴烫金纸的深色瓶子，哗地倒满一杯推到吧台沿，高声介绍『总督私藏陈酿』和风暴角的典故。灰雨衣男人点点头，走到吧台坐上高脚凳，打开的银怀表放在手边，公文包搁在膝上，看了一眼酒杯，没有立刻端起来。立柱上的传声管喇叭口露了出来，边缘缠着一圈软塌起皱的胶布，暂时安安静静。"
+  },
+  "changes": {
+   "positions": {
+    "raincoat_salesman": "bistro_hall"
+   },
+   "props": {
+    "fake_vintage": {
+     "at": "bistro_hall",
+     "holder": null,
+     "state": "已开锁取出，斟满一杯摆在吧台沿、灰雨衣男人面前，尚未被喝；瓶子立在吧台上"
+    },
+    "speaking_tube_mouth": {
+     "at": "bistro_hall",
+     "holder": null,
+     "state": "老胡离开后不再被挡住，边缘胶布软塌起皱，喇叭口仍然敞开（tube_plugged == false），暂时没有动静"
+    },
+    "salesman_watch": {
+     "at": "bistro_hall",
+     "holder": "raincoat_salesman",
+     "state": "打开着放在吧台上他手边，走时精准"
+    },
+    "pocket_watch": {
+     "at": "bistro_hall",
+     "holder": "captain_hu",
+     "state": "被弹得咔哒咔哒停不下来"
+    }
+   },
+   "facts_new": [
+    {
+     "id": "f_vintage_poured",
+     "text": "老胡给灰雨衣男人斟满一杯『总督私藏陈酿』，并自称『掌勺掌舵都归我管』，把他引到吧台坐下。",
+     "known_by": [
+      "captain_hu",
+      "old_zhou",
+      "raincoat_salesman"
+     ]
+    },
+    {
+     "id": "f_salesman_thinks_hu_boiler",
+     "text": "灰雨衣男人把胡铁锚当成负责锅炉的管事。",
+     "known_by": [
+      "raincoat_salesman"
+     ]
+    }
+   ],
+   "facts_learned": []
+  },
+  "seq": 24,
+  "scene_id": "s03"
+ },
+ {
+  "kind": "inject",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "bistro_hall"
+  },
+  "truth": "灰雨衣推销员端起假陈酿抿了一小口。这时一滴雨水从顶棚裂缝落下，正好砸在他的本子上，他眉头一皱，掏出钢笔写下『顶棚漏雨，扣分』。他皱眉其实是因为漏雨，并不是因为酒。本子角度朝着他自己，别人看不清写了什么。",
+  "perceived": {
+   "bistro_hall": "灰雨衣男人端起那杯『总督私藏陈酿』，抿了一小口，眉头立刻皱了起来。他放下杯子，从公文包里抽出一个黑皮本子，拧开钢笔，沙沙地写了一笔。本子侧着，看不清写的是什么。他又低头瞄了一眼手边的银怀表。",
+   "galley_kitchen": "隔音门外很安静，只隐约听见大厅里有人在说话，听不清内容。"
+  },
+  "changes": {
+   "positions": {},
+   "props": {
+    "fake_vintage": {
+     "state": "杯里少了一小口；瓶子立在吧台上"
+    }
+   },
+   "facts_new": [
+    {
+     "id": "f_salesman_sip_note",
+     "text": "灰雨衣男人抿了一口『总督陈酿』，皱着眉在黑皮本子上记了一笔。",
+     "known_by": [
+      "captain_hu",
+      "old_zhou",
+      "raincoat_salesman"
+     ]
+    },
+    {
+     "id": "f_note_is_leak",
+     "text": "推销员皱眉记下的是『顶棚漏雨，扣分』，与酒无关。",
+     "known_by": [
+      "raincoat_salesman"
+     ]
+    }
+   ],
+   "facts_learned": []
+  },
+  "seq": 25,
+  "scene_id": "s03"
+ },
+ {
+  "kind": "attempt",
+  "actor_id": "captain_hu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "bistro_hall"
+  },
+  "thought": "完了，一口就尝出酸来了！苹果醋兑焦糖，他舌头比海关的秤还准。黑皮本子记的准是生锈铁锚。不能让他喝第二口，杯子先收走，酸就说成是风暴角海水窖藏的烈劲儿。老周在后头看着，笑不能塌。再给他换个话题，往窗边、往塔顶引，离后厨那扇门越远越好。",
+  "action": "左手拇指把怀表盖弹得咔哒、咔哒、咔哒连响三声，右手一个快手把那杯酒从吧台沿抄回来，顺势挡在评审和弹簧门之间。另一只手拍着吧台哈哈大笑，脸上的笑焊得纹丝不动。",
+  "dialogue": "酸吧？这就对了！这是风暴角海水窖藏，在沉船肚子里泡了三十年，海浪咬过的酒，头一口都扎舌头。老总督就好这股烈劲儿，说喝甜酒的都是岸上的软脚虾！第二口不能急，得等海神回话——您先往窗外看，塔顶那盏灯就是本店的另一道招牌菜！",
+  "audience": "present",
+  "cover": "",
+  "cue": "他抿了一口你的『总督陈酿』，眉头当场拧成死结，掏出黑皮本子沙沙记了一笔，又低头瞄表。你脑子里只有一个念头：苹果醋兑焦糖，被一口尝穿了！拇指在怀表盖上停不下来，连弹三声咔哒咔哒咔哒。但老周正崇拜地盯着你，你的派头绝不能塌。赶紧用更大的航海牛皮把这一口『酸』圆过去（比如风暴角海水窖藏、总督就爱这股烈劲儿），嘴别停，千万别让他喝第二口细品，也绝不能让他往后厨那扇门看。",
+  "attempt": {
+   "summary": "趁评审还没喝第二口，把那杯『总督陈酿』从他手边收走",
+   "target": "『总督私藏陈酿』酒杯"
+  },
+  "seq": 26,
+  "scene_id": "s03"
+ },
+ {
+  "kind": "outcome",
+  "actor_id": "captain_hu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "bistro_hall"
+  },
+  "verdict": "partial",
+  "rule_ids": [],
+  "truth": "老胡成功把那杯『总督陈酿』从推销员手边抄走，挡在了他和弹簧门之间。推销员本来就对酒毫无兴趣，没有阻拦，也没往窗外看灯。这时头顶又一滴雨水正好落在吧台上他的本子旁边，他抬头盯着漏水的顶棚，在黑皮本子上又记了一笔（写的是『漏点不止一处』），然后把手按回打开着的银怀表上，等着见锅炉管事的真本事。酒被收走了，可推销员对风暴角窖藏和塔顶灯都没接话；他越沉默，越像在判分。",
+  "perceived": {
+   "bistro_hall": "老胡怀表盖咔哒咔哒咔哒连响三声，一把将酒杯抄回吧台内侧，大笑着说起『风暴角海水窖藏』，又往窗外的塔顶灯一指。灰雨衣男人没看窗外，也没去追那杯酒，面无表情地抬头盯着顶棚看了几秒。一滴水『嗒』地落在他本子边上，他低头又记了一笔，随后把手指搭在那块打开的银怀表上，一言不发。"
+  },
+  "changes": {
+   "positions": {},
+   "props": {
+    "fake_vintage": {
+     "at": "bistro_hall",
+     "holder": "captain_hu",
+     "state": "杯子被老胡收到吧台内侧攥着，杯里少了一小口；瓶子还立在吧台上"
+    },
+    "pocket_watch": {
+     "state": "刚连响三声咔哒，老胡的拇指还停在表盖上"
+    }
+   },
+   "facts_new": [
+    {
+     "id": "f_vintage_withdrawn",
+     "text": "老胡把『总督陈酿』从灰雨衣男人手边收走，声称是『风暴角海水窖藏，头一口扎舌头，第二口得等海神回话』，并把塔顶灯吹成本店另一道招牌菜。",
+     "known_by": [
+      "captain_hu",
+      "old_zhou",
+      "raincoat_salesman"
+     ]
+    },
+    {
+     "id": "f_salesman_second_note",
+     "text": "灰雨衣男人没理会酒和塔灯，抬头盯着顶棚看了一会儿，又在本子上记了一笔，然后手指搭回银怀表上。",
+     "known_by": [
+      "captain_hu",
+      "old_zhou",
+      "raincoat_salesman"
+     ]
+    },
+    {
+     "id": "f_second_note_is_leak",
+     "text": "推销员第二笔记的是『漏点不止一处』，依旧与酒无关。",
+     "known_by": [
+      "raincoat_salesman"
+     ]
+    }
+   ],
+   "facts_learned": []
+  },
+  "seq": 27,
+  "scene_id": "s03"
+ },
+ {
+  "kind": "attempt",
+  "actor_id": "chef_lin",
+  "location": "galley_kitchen",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "bistro_hall"
+  },
+  "thought": "大门那一下撞得那么狠，暴雨天还硬闯，普通酒鬼会这么急？墙里铜管又咕嘟一声，像在给谁报信。我就瞄一眼，看清是谁，绝不让老抠门发现我离了灶。底膏贴身揣着，谁也别想碰。",
+  "action": "把小陶罐往围裙兜里按紧，汤勺倒提在手，侧身用肩膀把弹簧门顶开一条窄缝，只探出半个脑袋和一只眼睛往大厅扫，另一只手死死拽着门板防它弹响",
+  "dialogue": "阿噗，敢碰我的锅一下，你就去炸小银鱼当配菜。嘘——让我看看是哪路神仙。",
+  "audience": "present",
+  "cover": "",
+  "cue": "刚才隔音门外传来大门被撞开的闷响，墙里铜管还咕嘟打了个嗝，今晚码头又都在传毒舌评审要冒雨暗访。你的最后一份底膏还藏在调料柜最里层，这一锅输不起。你忍不住了：推开弹簧门，只露半个头往大厅瞄一眼，看清来的是什么人。你只能露头偷看，不准走出后厨，也别让大厅的人注意到你。看完立刻缩回去，用汤勺在锅沿敲出三短一长『叮叮叮—铛！』，按你的脾气当场下结论。完美主义的弦要绷到最紧，任何一个小动作在你眼里都是暗号。",
+  "attempt": {
+   "summary": "不出后厨、不惊动大厅里的人，从门缝偷看刚撞门进来的是什么人",
+   "target": "bistro_hall 里刚进门的客人"
+  },
+  "seq": 28,
+  "scene_id": "s03"
+ },
+ {
+  "kind": "outcome",
+  "actor_id": "chef_lin",
+  "location": "galley_kitchen",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "bistro_hall"
+  },
+  "verdict": "success",
+  "rule_ids": [],
+  "truth": "林胡椒肩顶弹簧门开出一指宽的缝，手拽门板没让它弹响。她只露出半张脸和一只眼。这时灰雨衣男人正背对后厨坐在吧台前，嫌袖口滴水碍事，抬手把雨衣下摆利落地抖了三下，甩掉积水。随后他低头看了一眼摊开在手边的银怀表，用指尖把表往自己面前拨正。他抖雨衣只是为了沥水，看表只是在掐时间赶下一家客户，跟美食毫无关系。大厅里没有人朝弹簧门看，没人发现门缝里有只眼睛。",
+  "perceived": {
+   "galley_kitchen": "林姐压着嗓子撂下一句『敢碰我的锅一下，你就去炸小银鱼当配菜』，然后肩膀顶开弹簧门一条窄缝，半个脑袋探进大厅，一动不动。门板被她死死拽着，没发出一点声音。锅炉还在闷闷地咕嘟。",
+   "bistro_hall": "灰雨衣男人坐在吧台前，抬手把滴水的雨衣下摆抖了三下，水珠甩上地板。接着他低头瞄了一眼手边打开的银怀表，用指尖把它拨正。后厨的弹簧门好像轻轻晃了一下，又停住了，没有声响。"
+  },
+  "changes": {
+   "positions": {},
+   "props": {},
+   "facts_new": [
+    {
+     "id": "f_lin_peeked",
+     "text": "林胡椒从弹簧门缝里看见灰雨衣男人抖了三下雨衣，又低头看银怀表、把表拨正。",
+     "known_by": [
+      "chef_lin"
+     ]
+    },
+    {
+     "id": "f_lin_left_stove_peek",
+     "text": "林胡椒警告阿噗别碰锅，然后探头往门缝外偷看大厅。",
+     "known_by": [
+      "chef_lin",
+      "apu"
+     ]
+    }
+   ],
+   "facts_learned": []
+  },
+  "seq": 29,
+  "scene_id": "s03"
+ },
+ {
+  "kind": "line",
+  "actor_id": "chef_lin",
+  "location": "galley_kitchen",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "bistro_hall"
+  },
+  "thought": "抖三下、掐表、拨正——教科书级的学院派暗号，暴雨夜一个人带公文包，绝对是他！底膏就剩兜里这一口，这一碗必须一次成神，没有第二次。绝不能让小捣蛋鬼看出我慌。",
+  "action": "猛地缩回脑袋，手一松，弹簧门『嘭』地合上。她背贴门板深吸一口气，冲到锅前，长柄铜汤勺在锅沿狠狠敲出三短一长，另一只手隔着围裙死死按住兜里的小陶罐",
+  "dialogue": "叮叮叮——铛！是他，金船锚大评审绝对就是他！抖雨衣三下，标准的学院派控水，低头掐表拨正，那是在给上汤计时！阿噗，气压给我稳住，一格都不许掉，掉了你就去塔顶摇灯！",
+  "audience": "present",
+  "cover": "",
+  "cue": "你刚亲眼看见了：灰雨衣背对后厨，利落地把雨衣下摆抖了整整三下，随后低头看银怀表、用指尖把表拨正。暴雨夜、公文包、掐表、一言不发，这正是你最怕也最盼的那位。缩回门里，用铜汤勺在锅沿敲出你的三短一长『叮叮叮—铛！』，咬牙宣判：『是他，金船锚大评审绝对就是他！』然后立刻进入迎战状态：给他的『控水手法』『掐表品汤』安上学院派的名头，语速要快、杀气要足。顺手对阿噗下一道又急又含糊的死命令，比如『气压给我稳住，一格都不许掉！』。你只剩最后一份底膏这件事，绝不能说出口。",
+  "attempt": null,
+  "seq": 30,
+  "scene_id": "s03"
+ },
+ {
+  "kind": "inject",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "bistro_hall"
+  },
+  "truth": "推销员合上本子，敲了敲银怀表，对他眼中的锅炉管事老胡说：『三分钟。我要亲眼看你们的压力表现，否则只能按拒保条款处理。』就在『保』字出口的一瞬，老周被这句『三分钟』惊得本能地『嘶——』倒吸一口长凉气，正好把『保』字盖掉。推销员要的是看锅炉压力表，银怀表从这一刻开始计时。后厨隔音，听不到任何内容。",
+  "perceived": {
+   "bistro_hall": "灰雨衣男人合上黑皮本子，指节在打开的银怀表上嗒嗒敲了两下，抬眼直视胡老船长，声音平板：『三分钟。我要亲眼看你们的压力表现，否则只能按拒——』角落里老周『嘶——』地一声长长倒吸凉气，『——条款处理。』说完，他按了一下表冠，银怀表的秒针开始走。他不再说话，只盯着老胡。",
+   "galley_kitchen": "隔音门外隐约有人说了一句短话，听不清内容。锅炉闷闷地咕嘟着。"
+  },
+  "changes": {
+   "positions": {},
+   "props": {
+    "salesman_watch": {
+     "state": "打开着放在吧台上，三分钟倒计时已经开始"
+    }
+   },
+   "facts_new": [
+    {
+     "id": "f_three_minutes",
+     "text": "灰雨衣男人说『三分钟。我要亲眼看你们的压力表现，否则只能按拒——（被老周吸气声盖住）——条款处理』，银怀表开始计时。",
+     "known_by": [
+      "captain_hu",
+      "old_zhou",
+      "raincoat_salesman"
+     ]
+    },
+    {
+     "id": "f_truth_insurance_terms",
+     "text": "推销员说的是『拒保条款』，要看的是锅炉压力表。",
+     "known_by": [
+      "raincoat_salesman"
+     ]
+    }
+   ],
+   "facts_learned": []
+  },
+  "seq": 31,
+  "scene_id": "s03"
+ },
+ {
+  "kind": "line",
+  "actor_id": "captain_hu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "bistro_hall"
+  },
+  "thought": "三分钟，要看压力表现，交不出来就拒授金船锚！后厨那锅炉在漏，林大厨的汤能不能出锅鬼知道。可刚才喇叭口自己喷过一回泡沫，那就把它许成压轴大戏。墙里的汤自己会往上爬，我只管吹，喷了是我的仪式，不喷就说海神在酝酿。老周在背后看着，笑不能塌，绝不能进后厨，账上那三枚零八个铜板更是一个字都不能提。",
+  "action": "左手拇指把怀表盖弹得咔哒、咔哒、咔哒停不下来，右手把那杯酒往吧台底下一塞，啪地拍了一下吧台，大步横跨到大厅正中，背对后厨弹簧门张开双臂，冲立柱上那只缠着皱胶布的喇叭口一指。脸上的笑焊得纹丝不动。",
+  "dialogue": "三分钟？够了，海神办事从来不迟到！贵客，您赶上了本店压轴大戏『七号开汤敬海神』，汤魂穿塔上天，泡沫云从这口铜喇叭里喷出来，直落您杯中！老周刚才喝的只是彩排，这回是全舰满压、正式开锅！",
+  "audience": "present",
+  "cover": "",
+  "cue": "评审合上黑本子，敲着银怀表冷冷甩下一句：三分钟，要亲眼看你们的“压力表现”，否则按“拒——条款处理”。在你耳朵里，这就是三分钟后要尝招牌汤，交不出来就拒授金船锚。酒已经被他记了一笔，你现在最怕的是露怯。老周就在身后盯着你，笑一塌就全完了。别去后厨求救，也绝不能让他进后厨。当场把场子接住，把刚才那场“开汤敬海神”拍着胸脯许成三分钟后的压轴节目，让喷泡沫从意外变成你亲口许下的承诺。吹得越大越好。拇指别停，咔哒。",
+  "attempt": null,
+  "seq": 32,
+  "scene_id": "s03"
+ },
+ {
+  "kind": "line",
+  "actor_id": "old_zhou",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "bistro_hall"
+  },
+  "thought": "全舰满压、正式开锅！刚才落我杯里那一坨原来只是彩排，我老周喝的是预告片。评审掐着表，胡老船长连眼都不眨就接下了，这才叫闯过风暴角的胆子。我不能嚷，可也憋不住，得让这位评审知道这阵仗有多稀罕。杯里这点沫子先护好，等会儿正式的落下来可别被他抢了头一口。",
+  "action": "锡酒杯『啪嗒』磕在木碟上，猛拍一下大腿，倒吸一口长长的凉气。一手护住杯上没散的奶盖，身子往吧台那边探出半截，压着嗓门，眼珠子在缠胶布的喇叭口和那块走着的银怀表之间来回瞟。",
+  "dialogue": "嘶——全舰满压，三分钟开锅！老夫跑了四十年船，只听人说过，没见人敢掐着表敬海神……贵客，您这三分钟，够在码头上吹一辈子！",
+  "audience": "present",
+  "cover": "",
+  "cue": "胡老船长当着评审的面，把开汤敬海神许成了三分钟后的压轴大戏，刚才还压在你杯子奶盖上的那团泡沫，原来是预告。你激动得坐不住，可又怕坏了大事。用一句压低嗓门、却又憋不住的惊叹，把这场赌局捧上天，让周围的人都觉得这是宗师级的阵仗。嘶——",
+  "attempt": null,
+  "seq": 33,
+  "scene_id": "s03"
+ }
+]

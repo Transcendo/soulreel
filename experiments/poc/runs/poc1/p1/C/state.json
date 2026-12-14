@@ -1,0 +1,3184 @@
+{
+ "state": {
+  "time": "暴雨傍晚，开门营业前一刻",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "galley_kitchen",
+   "chef_lin": "bistro_hall",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "offstage"
+  },
+  "props": {
+   "relief_valve": {
+    "name": "『怒海二号』减压铜阀",
+    "at": "galley_kitchen",
+    "holder": null,
+    "state": "裂口被免检回执加胶布缠了三圈半，嘶嘶声变成断续细哨音，胶布缝里仍渗着细汽，裂缝原封未修"
+   },
+   "boiler_gauge": {
+    "name": "锅炉压力表",
+    "at": "galley_kitchen",
+    "holder": "apu",
+    "state": "仍被阿噗夹在胳肢窝下，指针卡死在绿区"
+   },
+   "tube_cork": {
+    "name": "传声管软木塞",
+    "at": "galley_kitchen",
+    "holder": "apu",
+    "state": "从灶台底下摸出来，攥在阿噗手里，湿漉漉地挂着汤沫，还没塞回大厅的喇叭口"
+   },
+   "door_sign": {
+    "name": "门口翻转木招牌",
+    "at": "bistro_hall",
+    "holder": null,
+    "state": "被摔门震翻了个面，朝外一面写着『今日打烊』，挂绳更松，谁都没注意到"
+   },
+   "pedal_pump": {
+    "name": "阿噗的双筒脚踏风琴打气筒",
+    "at": "galley_kitchen",
+    "holder": null,
+    "state": "连环散架：发条崩断，鱼骨卡扣四散，胶布脱落，管头还歪插在副进气口上"
+   },
+   "jukebox_spring": {
+    "name": "点唱机备用发条",
+    "at": "galley_kitchen",
+    "holder": null,
+    "state": "崩断，卷成一团挂在平底锅上"
+   },
+   "fishbone_clasp": {
+    "name": "鱼骨卡扣一串",
+    "at": "galley_kitchen",
+    "holder": null,
+    "state": "四散钉在墙板上"
+   },
+   "duct_tape": {
+    "name": "老胡的万能胶布",
+    "at": "offstage",
+    "holder": "raincoat_salesman",
+    "state": "一截还贴在推销员脑门上，被带出门外"
+   },
+   "last_base_paste": {
+    "name": "秘制海皇浓汤底膏（最后一份）",
+    "at": "galley_kitchen",
+    "holder": null,
+    "state": "锅里的汤全被冲进暗管喷走，只剩林胡椒手里那一盅"
+   },
+   "pocket_watch": {
+    "name": "老胡的黄铜怀表",
+    "at": "galley_kitchen",
+    "holder": "captain_hu",
+    "state": "表盖合上，揣回兜里"
+   },
+   "copper_ladle": {
+    "name": "林胡椒的长柄铜汤勺",
+    "at": "galley_kitchen",
+    "holder": "chef_lin",
+    "state": "架在锅沿上，刚优雅地画过一个慢圈"
+   },
+   "fake_vintage": {
+    "name": "『总督私藏陈酿』",
+    "at": "galley_kitchen",
+    "holder": null,
+    "state": "被搁在灶台上，满杯奶白泡沫，杯沿缺了一口"
+   },
+   "salesman_watch": {
+    "name": "推销员的银怀表",
+    "at": "offstage",
+    "holder": "raincoat_salesman",
+    "state": "塞在雨衣口袋里，随主人消失在雨夜"
+   },
+   "exemption_receipt": {
+    "name": "锅炉保险『免检回执』",
+    "at": "galley_kitchen",
+    "holder": null,
+    "state": "被胶布缠贴在减压阀上，『免检』二字朝外，纸面被蒸汽熏得半透明，纸角随渗汽轻颤"
+   },
+   "reviewer_badge": {
+    "name": "金船锚评审留言徽章",
+    "at": "bistro_hall",
+    "holder": "old_zhou",
+    "state": "刚从湿窗台拾起，捏在老周手里，正面金船锚，背面刻着一行小字，还没有人念出来"
+   },
+   "small_wrench": {
+    "name": "阿噗掉落的小扳手",
+    "at": "bistro_hall",
+    "holder": null,
+    "state": "被老胡踢到立柱背后，从大厅视角看不见"
+   },
+   "speaking_tube_mouth": {
+    "name": "大厅传声管喇叭口",
+    "at": "bistro_hall",
+    "holder": null,
+    "state": "第二波喷完，喇叭口挂着滴答的汤沫，暂时安静"
+   },
+   "duct_tape_remnant": {
+    "name": "阿噗上交的半卷胶布",
+    "at": "galley_kitchen",
+    "holder": "captain_hu",
+    "state": "用掉一大截，只剩薄薄一圈"
+   },
+   "small_nut": {
+    "name": "阿噗掉落的小螺母",
+    "at": "galley_kitchen",
+    "holder": null,
+    "state": "滚在后厨地板上"
+   }
+  },
+  "facts": [
+   {
+    "id": "f_reviewer_rumor",
+    "text": "码头都在传，《雾港美食指南》的毒舌评审今晚冒雨暗访雾港。",
+    "known_by": [
+     "apu",
+     "captain_hu",
+     "chef_lin",
+     "old_zhou"
+    ]
+   },
+   {
+    "id": "f_apu_cracked_valve",
+    "text": "减压铜阀是阿噗早上想帮林姐擦亮时用大力钳拧裂的。",
+    "known_by": [
+     "apu"
+    ]
+   },
+   {
+    "id": "f_hu_broke",
+    "text": "账本里只剩3枚银币零8个铜板，请不起要价十二枚银币的码头铜匠。",
+    "known_by": [
+     "captain_hu"
+    ]
+   },
+   {
+    "id": "f_fake_vintage",
+    "text": "吧台下的『总督私藏陈酿』是苹果醋兑焦糖。",
+    "known_by": [
+     "captain_hu"
+    ]
+   },
+   {
+    "id": "f_last_paste",
+    "text": "海皇浓汤底膏只剩最后一人份，这一锅砸了就没有第二碗。",
+    "known_by": [
+     "chef_lin"
+    ]
+   },
+   {
+    "id": "f_intake_taboo",
+    "text": "锅炉最忌从副进气口灌冷空气，否则骨汤会十倍起泡、窜进伴行的铜管。",
+    "known_by": [
+     "captain_hu",
+     "chef_lin"
+    ]
+   },
+   {
+    "id": "f_tube_pipe",
+    "text": "黄铜传声管和墙内蒸汽暗管伴行，一楼喇叭口与塔顶喇叭口相通。",
+    "known_by": [
+     "captain_hu",
+     "chef_lin",
+     "apu"
+    ]
+   },
+   {
+    "id": "f_salesman_wrong_door",
+    "text": "灰雨衣男人是锅炉保险推销员，走错了门。",
+    "known_by": [
+     "raincoat_salesman"
+    ]
+   },
+   {
+    "id": "f_fishbone_failed",
+    "text": "鱼骨卡扣受热发软，夹不住减压阀裂缝，反而把裂口撑宽了一点。",
+    "known_by": [
+     "apu"
+    ]
+   },
+   {
+    "id": "f_tube_unplugged",
+    "text": "大厅传声管喇叭口的软木塞被阿噗拔走了，传声管现在两端敞开。",
+    "known_by": [
+     "apu"
+    ]
+   },
+   {
+    "id": "f_zhou_saw_cork",
+    "text": "老周亲眼看见小师父从传声管上拔走一个木塞，称之为『绝密零件』，围裙底下还鼓着一大团东西。",
+    "known_by": [
+     "old_zhou",
+     "apu"
+    ]
+   },
+   {
+    "id": "f_foam_erupted_hall",
+    "text": "大厅传声管喇叭口喷出了奶白泡沫云，落在老周的麦芽水上。",
+    "known_by": [
+     "captain_hu",
+     "old_zhou"
+    ]
+   },
+   {
+    "id": "f_gauge_green",
+    "text": "后厨压力表指针弹回了绿区，减压阀的嘶嘶声变小了。",
+    "known_by": [
+     "apu",
+     "chef_lin"
+    ]
+   },
+   {
+    "id": "f_apu_used_intake",
+    "text": "阿噗把打气筒接在锅炉侧面的小进气口上打气，以为那是隐藏增压口。",
+    "known_by": [
+     "apu"
+    ]
+   },
+   {
+    "id": "f_opening_ritual",
+    "text": "老胡当众宣布『七号开汤敬海神』是本店祖传规矩：凡贵客进门，汤魂先穿塔上天，泡沫落进头号贵客杯里。",
+    "known_by": [
+     "captain_hu",
+     "old_zhou"
+    ]
+   },
+   {
+    "id": "f_tube_taped",
+    "text": "老胡用胶布缠住了大厅传声管喇叭口边缘的细缝，自以为补好了。",
+    "known_by": [
+     "captain_hu",
+     "old_zhou"
+    ]
+   },
+   {
+    "id": "f_tape_bestowed",
+    "text": "老胡把半卷胶布当作『船长万能战备物资』授给阿噗，并当众称他为『首席轮机长』。",
+    "known_by": [
+     "captain_hu",
+     "apu",
+     "old_zhou"
+    ]
+   },
+   {
+    "id": "f_apu_saw_nothing",
+    "text": "阿噗探头报喜时什么都没看见，以为大厅一切正常。",
+    "known_by": [
+     "captain_hu"
+    ]
+   },
+   {
+    "id": "f_salesman_entered",
+    "text": "一个灰雨衣、公文包、手持银怀表的男人进店，问『贵店的——（被泡沫嗝盖住）——由谁负责？我来做……查勘』。",
+    "known_by": [
+     "captain_hu",
+     "old_zhou"
+    ]
+   },
+   {
+    "id": "f_vintage_poured",
+    "text": "老胡给灰雨衣男人斟满一杯『总督私藏陈酿』，并自称『掌勺掌舵都归我管』，把他引到吧台坐下。",
+    "known_by": [
+     "captain_hu",
+     "old_zhou",
+     "raincoat_salesman"
+    ]
+   },
+   {
+    "id": "f_salesman_thinks_hu_boiler",
+    "text": "灰雨衣男人把胡铁锚当成负责锅炉的管事。",
+    "known_by": [
+     "raincoat_salesman"
+    ]
+   },
+   {
+    "id": "f_salesman_sip_note",
+    "text": "灰雨衣男人抿了一口『总督陈酿』，皱着眉在黑皮本子上记了一笔。",
+    "known_by": [
+     "captain_hu",
+     "old_zhou",
+     "raincoat_salesman"
+    ]
+   },
+   {
+    "id": "f_note_is_leak",
+    "text": "推销员皱眉记下的是『顶棚漏雨，扣分』，与酒无关。",
+    "known_by": [
+     "raincoat_salesman"
+    ]
+   },
+   {
+    "id": "f_vintage_withdrawn",
+    "text": "老胡把『总督陈酿』从灰雨衣男人手边收走，声称是『风暴角海水窖藏，头一口扎舌头，第二口得等海神回话』，并把塔顶灯吹成本店另一道招牌菜。",
+    "known_by": [
+     "captain_hu",
+     "old_zhou",
+     "raincoat_salesman"
+    ]
+   },
+   {
+    "id": "f_salesman_second_note",
+    "text": "灰雨衣男人没理会酒和塔灯，抬头盯着顶棚看了一会儿，又在本子上记了一笔，然后手指搭回银怀表上。",
+    "known_by": [
+     "captain_hu",
+     "old_zhou",
+     "raincoat_salesman"
+    ]
+   },
+   {
+    "id": "f_second_note_is_leak",
+    "text": "推销员第二笔记的是『漏点不止一处』，依旧与酒无关。",
+    "known_by": [
+     "raincoat_salesman"
+    ]
+   },
+   {
+    "id": "f_lin_peeked",
+    "text": "林胡椒从弹簧门缝里看见灰雨衣男人抖了三下雨衣，又低头看银怀表、把表拨正。",
+    "known_by": [
+     "chef_lin"
+    ]
+   },
+   {
+    "id": "f_lin_left_stove_peek",
+    "text": "林胡椒警告阿噗别碰锅，然后探头往门缝外偷看大厅。",
+    "known_by": [
+     "chef_lin",
+     "apu"
+    ]
+   },
+   {
+    "id": "f_three_minutes",
+    "text": "灰雨衣男人说『三分钟。我要亲眼看你们的压力表现，否则只能按拒——（被老周吸气声盖住）——条款处理』，银怀表开始计时。",
+    "known_by": [
+     "captain_hu",
+     "old_zhou",
+     "raincoat_salesman"
+    ]
+   },
+   {
+    "id": "f_truth_insurance_terms",
+    "text": "推销员说的是『拒保条款』，要看的是锅炉压力表。",
+    "known_by": [
+     "raincoat_salesman"
+    ]
+   },
+   {
+    "id": "f_auto_pump",
+    "text": "阿噗用鱼骨卡扣、胶布和点唱机发条把打气筒改成无人值守的全自动连打，自己退到三步开外盯着压力表。",
+    "known_by": [
+     "apu",
+     "captain_hu"
+    ]
+   },
+   {
+    "id": "f_gauge_perfect",
+    "text": "压力表指针稳稳停在绿区最漂亮的位置。",
+    "known_by": [
+     "apu",
+     "captain_hu",
+     "chef_lin"
+    ]
+   },
+   {
+    "id": "f_foam_building",
+    "text": "锅炉腔内骨汤正在无声起泡，泡沫在往暗管口里顶；压力表的读数是假的。",
+    "known_by": []
+   },
+   {
+    "id": "f_hall_hears_thump",
+    "text": "大厅隔着弹簧门听见后厨传来有节奏的哐哐闷响。",
+    "known_by": [
+     "old_zhou",
+     "raincoat_salesman"
+    ]
+   },
+   {
+    "id": "f_paste_all_in",
+    "text": "林胡椒把最后一份海皇底膏全部倒进锅里，空罐藏在调料柜最深处。这锅汤就是唯一的一碗，无法重熬。",
+    "known_by": [
+     "chef_lin"
+    ]
+   },
+   {
+    "id": "f_lin_ordered_apu_look_away",
+    "text": "林胡椒命令阿噗盯着他的『奶盖机』，不许往她这边看，说旁观者会让汤变酸。",
+    "known_by": [
+     "chef_lin",
+     "apu"
+    ]
+   },
+   {
+    "id": "f_aroma_surge",
+    "text": "后厨忽然飘起一股更浓的深海鲜香。",
+    "known_by": [
+     "chef_lin",
+     "apu"
+    ]
+   },
+   {
+    "id": "f_big_eruption",
+    "text": "传声管喷出泡沫火山，大厅全白，人人顶着泡沫爆炸头，胶布弹在灰雨衣脑门上，塔顶灯光变成金色。",
+    "known_by": [
+     "captain_hu",
+     "old_zhou",
+     "raincoat_salesman"
+    ]
+   },
+   {
+    "id": "f_kitchen_collapse",
+    "text": "打气筒连环散架，压力表震脱飞进阿噗怀里，指针卡在绿区，锅里的汤全没了。",
+    "known_by": [
+     "apu",
+     "chef_lin"
+    ]
+   },
+   {
+    "id": "f_golden_beam",
+    "text": "塔顶透镜被汤沫裹住，光束转金，香气扫遍港口，码头有人抬头嗅了嗅。",
+    "known_by": []
+   },
+   {
+    "id": "f_second_wave",
+    "text": "第二波泡沫从喇叭口喷出，同时糊住了林胡椒、胡铁锚、阿噗的嘴，三人的半句秘密谁也没听清。",
+    "known_by": [
+     "captain_hu",
+     "chef_lin",
+     "apu",
+     "old_zhou",
+     "raincoat_salesman"
+    ]
+   },
+   {
+    "id": "f_hu_snatched_cup",
+    "text": "老胡把陈酿从灰雨衣手里抢走藏在身后，嘴上先说『野苹果』，又改口成『陈年海葡萄』，还说第二口要折寿。",
+    "known_by": [
+     "captain_hu",
+     "old_zhou",
+     "raincoat_salesman"
+    ]
+   },
+   {
+    "id": "f_pen_withdrawn",
+    "text": "老胡伸手去拿钢笔，灰雨衣先把笔抽回插进胸袋，把签好的回执推到吧台中央，不需要老胡签字。",
+    "known_by": [
+     "captain_hu",
+     "old_zhou",
+     "raincoat_salesman"
+    ]
+   },
+   {
+    "id": "f_salesman_shaken",
+    "text": "推销员满脑子都是那口汤的余味，根本没注意老胡说漏的『野苹果』，正因为自己的风险判断被一口汤动摇而方寸大乱。",
+    "known_by": [
+     "raincoat_salesman"
+    ]
+   },
+   {
+    "id": "f_salesman_fled",
+    "text": "灰雨衣男人留下一句『这风险……这不在条款里……』，抓起公文包冲进暴雨，大门被他用力摔上。",
+    "known_by": [
+     "captain_hu",
+     "chef_lin",
+     "apu",
+     "old_zhou"
+    ]
+   },
+   {
+    "id": "f_sign_flipped_closed",
+    "text": "摔门的震动让门口招牌翻了面，朝外的一面变成『今日打烊』。",
+    "known_by": []
+   },
+   {
+    "id": "f_receipt_left",
+    "text": "吧台中央留下一张已签字的回执，『免检』二字朝上，签字人已经离开。",
+    "known_by": [
+     "captain_hu",
+     "chef_lin",
+     "apu",
+     "old_zhou"
+    ]
+   },
+   {
+    "id": "f_hu_wants_receipt_on_valve",
+    "text": "老胡当着阿噗的面讨要胶布，宣布要把免检回执贴在裂阀上，当作『官方钢印』。",
+    "known_by": [
+     "captain_hu",
+     "apu"
+    ]
+   },
+   {
+    "id": "f_apu_holds_tape_remnant",
+    "text": "阿噗围裙兜里还揣着老胡授给他的半卷胶布。",
+    "known_by": [
+     "apu",
+     "captain_hu"
+    ]
+   },
+   {
+    "id": "f_tape_handed_over",
+    "text": "阿噗把半卷胶布双手呈给老胡，老胡现在拿着胶布。",
+    "known_by": [
+     "apu",
+     "captain_hu"
+    ]
+   },
+   {
+    "id": "f_cork_recovered",
+    "text": "阿噗从灶台底下摸回了传声管软木塞，攥在手里。",
+    "known_by": [
+     "apu",
+     "captain_hu"
+    ]
+   },
+   {
+    "id": "f_receipt_taped_valve",
+    "text": "老胡把免检回执用胶布缠贴在裂开的减压阀上，封它为『雾港总督免检御阀』，嘶嘶声变成了断续的细哨音。",
+    "known_by": [
+     "captain_hu",
+     "apu"
+    ]
+   },
+   {
+    "id": "f_valve_still_leaking",
+    "text": "胶布底下的裂缝一点没补上，阀门仍在胶布缝里慢慢渗汽。",
+    "known_by": []
+   },
+   {
+    "id": "f_window_opened",
+    "text": "老周推开了4号桌边的窗，雨已经停了，塔顶的光仍泛着淡金色扫过港面。",
+    "known_by": [
+     "old_zhou",
+     "captain_hu",
+     "chef_lin",
+     "apu"
+    ]
+   },
+   {
+    "id": "f_badge_found",
+    "text": "老周从湿漉漉的窗台上拾起一枚金船锚徽章，背面有刻字。",
+    "known_by": [
+     "old_zhou",
+     "captain_hu",
+     "chef_lin",
+     "apu"
+    ]
+   },
+   {
+    "id": "f_badge_truth",
+    "text": "真评审今晚被金光和汤香引到门口，看见『今日打烊』的招牌后，留下徽章离开了。",
+    "known_by": []
+   }
+  ]
+ },
+ "events": [
+  {
+   "kind": "line",
+   "actor_id": "chef_lin",
+   "location": "galley_kitchen",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "galley_kitchen",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "thought": "该死的老抠门，二手破阀门偏偏挑今晚裂！收汁正卡在最要命的那一分钟，底膏就剩罐底那一口——绝不能让他知道，不然他准说『那就熬点稀的凑合』。逼他掏钱，现在！",
+   "action": "把小陶罐往围裙兜里一塞，长柄铜汤勺在锅沿敲出急促的三短一长，转身一步堵在胡铁锚和弹簧门之间，勺头直指他鼻尖",
+   "dialogue": "叮叮叮——铛！胡铁锚！听见没？嘶嘶嘶，这是你那破二手阀门在漏你省下的银币！十二枚，现在掏，立刻叫码头铜匠——今晚的收汁要是掉半格气压，我把你的怀表炖进水手粥！",
+   "audience": "present",
+   "cover": "",
+   "cue": "开门前五分钟，锅炉压力表指针在红线下面抖，减压阀嘶嘶漏气，你三天三夜熬的收汁正卡在最要命的火候。码头都在传毒舌评审今晚冒雨暗访。你认定这阀门就是老抠门买二手破货偷工减料的报应。先用长柄铜汤勺在锅沿敲出『叮叮叮—铛！』，然后堵住胡铁锚，逼他现在、立刻掏钱请码头铜匠。语速要快，杀气腾腾。锅里的料有多金贵你心里清楚，但一个字都不许漏：你只说今晚的收汁不能出半点差错。",
+   "attempt": null,
+   "seq": 1,
+   "scene_id": "s01"
+  },
+  {
+   "kind": "line",
+   "actor_id": "captain_hu",
+   "location": "galley_kitchen",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "galley_kitchen",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "thought": "十二枚？账上三枚零八个铜板，说出来这招牌就砸了。先把小林糊弄住，再拿高帽子把臭小子哄去堵阀门，修好了算我的英明，修砸了算他手笨。",
+   "action": "左手拇指狂弹黄铜怀表盖“咔哒、咔哒、咔哒”，右手把半卷胶布往身后一藏，下巴一抬，脸上焊着传奇船长的微笑。",
+   "dialogue": "十二枚银币？那是抢劫！小林啊，稳住，气压低点好，这叫皇家低温慢萃，风暴角的总督就好这一口！再说，气压我早叫人去调了。（猛扭头）阿噗！还愣着干嘛，全雾港手最巧的轮机天才，该你上场了！",
+   "audience": "present",
+   "cover": "",
+   "cue": "小林拿汤勺堵着你要请铜匠，一张口就是十二枚银币。账上有多少你自己心里清楚，这个数绝不能说出口。左手拇指狂弹怀表盖『咔哒、咔哒』，嘴里喊『十二枚银币那是抢劫！』，然后马上把漏气包装成『皇家低温慢萃』，再拍胸脯说『气压我已经叫人去调了』，其实谁也没叫。说完你急需找个人把这个谎兑现，最好是那个一夸就上头、还不要钱的臭小子。",
+   "attempt": null,
+   "seq": 2,
+   "scene_id": "s01"
+  },
+  {
+   "kind": "attempt",
+   "actor_id": "apu",
+   "location": "galley_kitchen",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "galley_kitchen",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "thought": "完了完了，林姐盯着那道缝呢！船长叫我上场——是我表现的时候，也是我毁尸灭迹的时候。不花钱的……鱼骨卡扣！夹住裂缝两边，再用发条箍一圈，嘶嘶声一停林姐就不会凑近看了。打气筒先藏好，千万别掉出来。",
+   "action": "啪地推好额头上的黄铜护目镜，一个滑步挤到锅炉前，用后背挡住林姐的视线，围裙兜里叮当掉出半块干贝，被他一脚踢进灶台底下。",
+   "dialogue": "到！船长，林姐，嘶嘶声交给我！这种小毛病——呃，这种天然老化的裂缝，我闭着眼都能摸出来！",
+   "audience": "present",
+   "cover": "",
+   "cue": "林姐在敲锅骂人，船长在打哈哈，那道裂缝是你早上用大力钳拧出来的，你心虚得尾巴都绷直了。一旦让林姐查到阀门是怎么坏的，你就完了。等船长把你拉到门边、低声吩咐任务时，不管他说得多含糊，你都按字面意思全盘接下。听到『首席轮机长』四个字时，啪地推好护目镜、拍胸脯：『包在我身上！我昨晚刚升级了三号增压方案！』围裙底下的打气筒先别亮出来。你脑子里正飞快盘算：手边有什么不花钱的东西，能马上塞进那道缝？",
+   "attempt": {
+    "summary": "背身挡住林姐视线，从兜里掏出鱼骨卡扣，想把它们一个个夹在减压铜阀的裂缝两侧，把缝硬捏合止住漏气",
+    "target": "『怒海二号』减压铜阀"
+   },
+   "seq": 3,
+   "scene_id": "s01"
+  },
+  {
+   "kind": "outcome",
+   "actor_id": "apu",
+   "location": "galley_kitchen",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "galley_kitchen",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "verdict": "partial",
+   "rule_ids": [
+    "rule_stingy_substitute"
+   ],
+   "truth": "阿噗背身挡住林胡椒，把三枚鱼骨卡扣夹在减压铜阀裂缝两侧。头两秒嘶嘶声明显变小，像是凑合住了。但阀体太烫，鱼骨受热发软，第三枚'啵'地弹飞，在头顶铸铁平底锅上叮一声弹进汤锅旁的水槽。裂缝重新嘶嘶漏气，声音比刚才更尖，因为鱼骨把裂口撑大了一点点。压力表指针短暂停住后继续往红线下滑。剩下两枚鱼骨还歪挂在阀上，随时会掉。林胡椒只看到阿噗的后背和他一阵忙乱的胳膊肘，没看见鱼骨和裂缝的来历。",
+   "perceived": {
+    "galley_kitchen": "阿噗一个滑步挡在锅炉前，后背对着众人，胳膊肘飞快地捣鼓。嘶嘶漏气声忽然小了下去，安静了两秒。接着'啵'的一声脆响，一个白色小东西从他肩头弹飞，打在头顶的铸铁平底锅上'叮'地一响，落进水槽。嘶嘶声立刻回来了，而且比刚才更尖。压力表指针停顿了一下，又抖着往红线下方滑了半格。灶台底下滚着半块干贝。"
+   },
+   "changes": {
+    "positions": {},
+    "props": {
+     "fishbone_clasp": {
+      "at": "galley_kitchen",
+      "holder": "apu",
+      "state": "一枚弹飞进了水槽；两枚受热发软，歪挂在阀体裂缝边上，随时会掉；兜里还剩几枚"
+     },
+     "relief_valve": {
+      "state": "裂缝被鱼骨撑宽了一点，嘶嘶声更尖，漏气比刚才更急"
+     },
+     "boiler_gauge": {
+      "state": "指针短暂一顿后又往红线下方滑了半格，还在抖；表座螺丝依旧松动"
+     }
+    },
+    "facts_new": [
+     {
+      "id": "f_fishbone_failed",
+      "text": "鱼骨卡扣受热发软，夹不住减压阀裂缝，反而把裂口撑宽了一点。",
+      "known_by": [
+       "apu"
+      ]
+     }
+    ],
+    "facts_learned": []
+   },
+   "seq": 4,
+   "scene_id": "s01"
+  },
+  {
+   "kind": "line",
+   "actor_id": "captain_hu",
+   "location": "galley_kitchen",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "galley_kitchen",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "thought": "啵那一声准是这臭小子塞了根鱼骨——管他塞的啥，现在钱字一个都不能漏。先把他拖开、下个含糊命令，出了事是他手笨；修好了是我调度英明。外头老周八成已经在雨里候着了，笑要焊死。",
+   "action": "一把勾住阿噗的后脖领，把他倒拖到弹簧门边，背对林胡椒弯下腰，左手拇指把怀表盖弹得咔哒、咔哒、咔哒停不下来，脸上的笑纹丝不动。",
+   "dialogue": "臭小子，听好——顶一下，加把劲，别让气压掉，怎么顶你自己琢磨。撑过今晚，封你首席轮机长！",
+   "audience": [
+    "apu"
+   ],
+   "cover": "老胡勾着阿噗的脖领子把他拖到门边，背对着灶台弯腰嘀咕，一边狂弹怀表盖，一边满脸慈祥地拍着阿噗的肩膀。",
+   "cue": "那一声『啵』加更尖的嘶嘶，林大厨的汤勺又举起来了。你绝不能当着她的面再多说一个字的钱。一把勾住阿噗的后脖领，把他拖到弹簧门边，背对小林，压低嗓子下令。说得越含糊越好：『顶一下，加把劲，别让气压掉』，具体怎么顶让他自己想，这样出了事也是他手笨。再给他戴一顶最高的高帽：『撑过今晚，封你首席轮机长！』怀表盖照弹。说完你得出去开门，门外暴雨里老周已经在等了，开门前要把脸上的笑焊牢。",
+   "attempt": null,
+   "seq": 5,
+   "scene_id": "s01"
+  },
+  {
+   "kind": "line",
+   "actor_id": "apu",
+   "location": "galley_kitchen",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "galley_kitchen",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "thought": "首席轮机长！船长亲口说的！鱼骨不行，得换软的、耐烫的——大厅传声管那个软木塞，粗细跟裂缝一模一样！先撤出去拿塞子，林姐别凑近，打气筒千万夹紧别掉出来。",
+   "action": "啪地推好额头上的黄铜护目镜，用力拍了两下胸脯，胳膊肘死死夹住围裙底下鼓起的一团，倒退着往弹簧门挪，顺手用脚把那两枚歪挂的鱼骨扫到阀体背面看不见的角落。",
+   "dialogue": "包在我身上！我昨晚刚升级了三号增压方案！林姐你先熬着，别靠近——这是精密工程现场！船长，跟我来，关键零件在大厅！",
+   "audience": "present",
+   "cover": "",
+   "cue": "船长刚亲口说了『首席轮机长』！鱼骨刚才当着林姐的面弹飞了，那道缝是你拧的，她再凑近两步就全露馅了。你得马上换个能堵住缝的东西，最好是又软又耐烫、还不花钱的。你脑子里闪过大厅传声管上那个软木塞，跟裂缝正好一样粗。推护目镜，拍胸脯，喊出『包在我身上！我昨晚刚升级了三号增压方案！』，然后跟着船长溜出弹簧门去大厅取塞子。打气筒还藏在围裙底下，千万别让林姐看见。",
+   "attempt": null,
+   "move": {
+    "from": "galley_kitchen",
+    "to": "bistro_hall"
+   },
+   "seq": 6,
+   "scene_id": "s01"
+  },
+  {
+   "kind": "line",
+   "actor_id": "captain_hu",
+   "location": "galley_kitchen",
+   "positions": {
+    "apu": "bistro_hall",
+    "captain_hu": "galley_kitchen",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "thought": "三枚银币零八个铜板，一个子儿都不能露。小林那把勺子再戳过来我就得掏钱，先拿高帽子把她钉在锅边，人赶紧溜去大厅。臭小子说零件在大厅，八成又要折腾什么三号方案，修好了是我调度英明，炸了是他手笨。门外老周肯定在雨里缩着脖子等开门，晚一秒他就要觉得我这名店在摆架子。",
+   "action": "把半卷胶布往裤兜里一塞，侧身绕开林胡椒的汤勺，倒退着用屁股去顶弹簧门。左手拇指把怀表盖弹得咔哒、咔哒响个不停，脸上的笑一点没垮，还冲她竖了个大拇指。",
+   "dialogue": "小林啊，稳住，你守的是整条船的心脏！首席轮机长已经去取关键零件了，我亲自去督工。听这嘶嘶声，这叫锅炉在唱水手号子！",
+   "audience": "present",
+   "cover": "",
+   "cue": "臭小子喊你去大厅。你正好得出去：门外老周已经在暴雨里缩着脖子等开门了，迟一秒他就会觉得你这名店在摆架子，要是转身去了别家，那更丢人。走进大厅，强笑着顺手把门口招牌翻成『营业中』，把老周热情迎到靠窗4号桌，摆出传奇船长的派头。他只点最便宜的热麦芽水，你心里滴血脸上还得笑。后厨的嘶嘶声隔着门还在响，你一边寒暄，一边弹怀表盖。要用身体和嗓门把老周的注意力全吸在你自己身上。",
+   "attempt": null,
+   "move": {
+    "from": "galley_kitchen",
+    "to": "bistro_hall"
+   },
+   "seq": 7,
+   "scene_id": "s01"
+  },
+  {
+   "kind": "attempt",
+   "actor_id": "apu",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "bistro_hall",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "thought": "船长正挡着周爷爷吹牛，这是我的窗口！软木塞粗细跟裂缝一模一样，又软又耐烫，塞进去嘶嘶声立刻闭嘴，林姐永远不会知道是我拧的。首席轮机长就在眼前！打气筒夹紧，千万别让船长看见我又带着它。",
+   "action": "弓着腰从胡铁锚身后一溜小碎步窜到立柱旁，胳膊肘死死夹住围裙底下鼓起的一团，伸手揪住传声管喇叭口上的软木塞猛地往外拔。围裙兜里叮当掉出一把小扳手，他头也不回。瞥见老周在看他，立刻推了推护目镜，冲他神秘地眨了眨眼。",
+   "dialogue": "周爷爷，嘘——绝密零件，征用了！",
+   "audience": "present",
+   "cover": "",
+   "cue": "大厅里船长正挡着老周吹牛，这是你的窗口。立柱旁传声管喇叭口上那个软木塞，粗细正好能堵住裂缝。弓着腰从船长身后溜过去，拔下来揣进围裙。动作要快，胳膊肘还得死死夹着打气筒。兜里会叮当掉出东西，别回头捡。周爷爷要是看你，就冲他神秘地眨眨眼，然后立刻往后厨冲。",
+   "attempt": {
+    "summary": "趁船长挡着老周吹牛，悄悄拔下大厅传声管喇叭口上的软木塞揣进围裙",
+    "target": "传声管软木塞"
+   },
+   "seq": 8,
+   "scene_id": "s01"
+  },
+  {
+   "kind": "outcome",
+   "actor_id": "apu",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "bistro_hall",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "verdict": "success",
+   "rule_ids": [],
+   "truth": "阿噗趁老胡背对他挡着老周吹牛，从立柱旁的传声管喇叭口上拔下了软木塞，揣进围裙兜里。打气筒仍夹在围裙底下没露出来。兜里掉出一把小扳手落在地板上，他没捡。此刻传声管两端都已敞开（tube_plugged == false）。墙内暗管暂时没有泡沫倒灌，喇叭口里只隐约传出一丝从后厨方向透来的低沉嘶嘶回响。老胡背对立柱，没看见拔塞的过程。",
+   "perceived": {
+    "bistro_hall": "老周（坐在靠近4号桌的位置）看见：戴护目镜的小水獭弓着腰，从胡老船长背后一溜小碎步窜到黄铜传声管旁，一把揪下喇叭口上的软木塞揣进围裙。他围裙兜里『叮当』掉出一把小扳手，人却头也不回，冲老周神秘地眨了眨眼，低声说：『周爷爷，嘘——绝密零件，征用了！』他胳膊肘底下的围裙鼓着一大团，不知道裹着什么。没了塞子的喇叭口黑洞洞的，里面隐约传出一丝低沉悠长的嘶嘶回响，像远处有什么东西在喘气。胡铁锚背对立柱，只听见身后『叮当』一声金属落地，接着是一阵小碎步跑远，没看见是谁、在干什么。"
+   },
+   "changes": {
+    "positions": {
+     "apu": "bistro_hall"
+    },
+    "props": {
+     "tube_cork": {
+      "at": "bistro_hall",
+      "holder": "apu",
+      "state": "被阿噗拔下揣进围裙兜；传声管喇叭口敞开（tube_plugged == false），隐约透出低沉嘶嘶回响"
+     },
+     "small_wrench": {
+      "name": "阿噗掉落的小扳手",
+      "at": "bistro_hall",
+      "holder": null,
+      "state": "躺在立柱旁的地板上"
+     }
+    },
+    "facts_new": [
+     {
+      "id": "f_tube_unplugged",
+      "text": "大厅传声管喇叭口的软木塞被阿噗拔走了，传声管现在两端敞开。",
+      "known_by": [
+       "apu"
+      ]
+     },
+     {
+      "id": "f_zhou_saw_cork",
+      "text": "老周亲眼看见小师父从传声管上拔走一个木塞，称之为『绝密零件』，围裙底下还鼓着一大团东西。",
+      "known_by": [
+       "old_zhou",
+       "apu"
+      ]
+     }
+    ],
+    "facts_learned": []
+   },
+   "seq": 9,
+   "scene_id": "s01"
+  },
+  {
+   "kind": "line",
+   "actor_id": "captain_hu",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "bistro_hall",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "thought": "身后那声叮当准是臭小子掉了什么破烂，回头看就是露怯。老周就在厅里，他眼睛一亮我这名店就立住了。先翻招牌把场子撑起来，再把他请到4号桌。热麦芽水一个铜板的成本，嘴上得值三枚银币。后厨那嘶嘶声一个字都不提，账上那三枚零八个铜板更是烂在肚子里。",
+   "action": "头也不回，大步走到门口，啪地把挂绳松垮的木招牌翻成『营业中』，转身张开双臂朝老周迎过去，左手拇指压不住地把怀表盖弹得咔哒、咔哒响，脸上的笑焊得死死的，侧身一摆手指向靠窗的4号桌。",
+   "dialogue": "老周啊！风雨夜头一位贵客，全舰升旗迎接！4号桌，靠窗看浪的船长席，请！老规矩来一杯热麦芽水？那可不是一般的水，那是我在风暴角从老总督手里赢来的秘方，暖胃又壮胆！",
+   "audience": "present",
+   "cover": "",
+   "cue": "你身后刚“叮当”一声，接着一串小碎步跑远，你没回头看。老周已经在厅里盯着你了，传奇船长的笑必须焊死。账上那三枚银币零八个铜板一个字都不能漏，后厨那嘶嘶声也一个字都不能提。现在顺手把门口挂的招牌从『今日打烊』翻成『营业中』，像检阅舰队一样把老周请到靠窗的4号桌。他只点最便宜的热麦芽水，你还得把这杯水吹成风暴角秘方，一边说拇指一边忍不住弹怀表盖。",
+   "attempt": null,
+   "seq": 10,
+   "scene_id": "s01"
+  },
+  {
+   "kind": "line",
+   "actor_id": "old_zhou",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "bistro_hall",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "thought": "胡老船长亲自给我翻牌子迎客，这是给足了面子。小师父前脚拔了塞子，他后脚就开门，师徒俩配合得天衣无缝，今晚准有大阵仗。那管子里还在喘气……莫非塔顶镇着什么东西？麦芽水照旧点最便宜的，不能露怯。",
+   "action": "抖着雨披坐进4号桌，冲胡铁锚连连拱手，眼睛却一直往立柱那根黑洞洞的传声管上瞟。手里锡杯“啪嗒”磕在木碟上，猛拍一下大腿，倒吸一口凉气，压着嗓子凑向桌面自言自语。",
+   "dialogue": "老规矩，热麦芽水，一杯就够，秘方的劲儿大，老夫消受不起第二杯。……嘶——拔塞放气，管里还在喘，小师父这是取了镇店法器，要给塔里那位开闸放风？",
+   "audience": "present",
+   "cover": "",
+   "cue": "你刚亲眼看见小师父从黄铜传声管上拔走了一个木塞，嘴里说着『绝密零件，征用了』，围裙底下还鼓着一大团。喇叭口现在黑洞洞的，里面有低沉的嘶嘶声，像什么东西在喘气。这会儿胡老船长亲自翻招牌请你入座，你照老规矩点一杯最便宜的热麦芽水。然后盯着那根空了的传声管，压低嗓子自己琢磨：『小师父这是……取镇店法器？』锡杯磕在木碟上，倒吸一口凉气。脑补越玄越好。",
+   "attempt": null,
+   "seq": 11,
+   "scene_id": "s01"
+  },
+  {
+   "kind": "line",
+   "actor_id": "apu",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "bistro_hall",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "thought": "软木塞到手！周爷爷居然叫它镇店法器，懂行。船长在招呼客人，正好没空盯我。现在冲回后厨，用后背挡住林姐，把塞子怼进裂缝，嘶嘶声一停，首席轮机长就是我的了。小扳手先不捡，弯腰的话打气筒会露出来。",
+   "action": "啪地推了下护目镜，一手按住围裙兜里的软木塞，胳膊肘死死夹着肚子上鼓起的那一团，跨过地上的小扳手，侧身用肩膀顶开厚木弹簧门往后厨钻，路过4号桌时冲老周竖了个大拇指。",
+   "dialogue": "周爷爷好眼力！法器出鞘，三分钟内嘶嘶声封印！船长，首席轮机长的帽子您先给我留着！",
+   "audience": "present",
+   "cover": "",
+   "cue": "软木塞已经揣在兜里，你赶紧溜回后厨。林姐就站在锅边，你得用后背挡住她，把软木塞对准裂缝塞进去，嘶嘶声一定要立刻闭嘴，这样她才不会凑过来看裂缝是怎么来的。打气筒继续夹在围裙底下，绝对不能露出来。塞完以后盯着压力表，指针要是一顿，马上把功劳揽成三号方案的胜利。",
+   "attempt": null,
+   "move": {
+    "from": "bistro_hall",
+    "to": "galley_kitchen"
+   },
+   "seq": 12,
+   "scene_id": "s01"
+  },
+  {
+   "kind": "attempt",
+   "actor_id": "apu",
+   "location": "galley_kitchen",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "thought": "软木塞噗噗往外冒，指针还在掉，林姐随时回头！船长说了顶一下、加把劲、别让气压掉。锅炉侧面这个小口子从来没人用过，肯定是原厂隐藏增压口！打气筒终于等到实战了，踩满它，指针一拉上去，首席轮机长就是我的！",
+   "action": "一巴掌把冒头的软木塞按回裂缝，啪地推好护目镜，哗啦掀开围裙，缠满橡皮筋和自行车链条的双筒脚踏风琴打气筒当啷落地。他把管头对准锅炉侧面那个积灰的小进气口死死怼上去，双脚踩上踏板，眼睛钉在压力表上，咬着牙往死里踩，围裙兜里又掉出两枚鱼骨卡扣。",
+   "dialogue": "包在我身上！我昨晚刚升级了三号增压方案！林姐别回头——隐藏增压口，启动！",
+   "audience": "present",
+   "cover": "",
+   "cue": "你塞进阀门裂缝的软木塞正被蒸汽一点点顶出来，噗噗直响，压力表指针又往红线下面滑，林姐背对着你在收汁，随时可能回头。老大交代过『顶一下、加把劲，别让气压掉』，首席轮机长的头衔就在眼前。是时候掀开围裙，把双筒脚踏风琴打气筒拿出来实战了。你在锅炉侧面发现一个没人用过的小进气口，心想这肯定是『隐藏增压口』。先拍胸脯喊一句升级方案，再把打气筒接上去，双脚往死里踩，盯紧指针。",
+   "attempt": {
+    "summary": "把双筒脚踏风琴打气筒接上锅炉侧面的小进气口，拼命踩踏往里打气，想把掉下去的气压顶回来",
+    "target": "怒海二号锅炉侧面小进气口"
+   },
+   "seq": 13,
+   "scene_id": "s02"
+  },
+  {
+   "kind": "outcome",
+   "actor_id": "apu",
+   "location": "galley_kitchen",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "verdict": "backfire",
+   "rule_ids": [
+    "rule_boiler_temper",
+    "rule_stingy_substitute",
+    "rule_speaking_tube",
+    "rule_cartoon_resilience"
+   ],
+   "truth": "阿噗把软木塞按回减压阀裂缝，又把双筒脚踏风琴打气筒怼进锅炉副进气口，往腔内猛灌冷空气。这正是锅炉最忌讳的事。冷空气压住了减压阀的嘶漏，表座又是松的，压力表指针被震得『嘣』地弹回绿区，其实是假性回绿。腔内的骨汤遇冷空气瞬间起泡，膨胀了十倍，顺着墙内暗管窜进伴行的黄铜传声管。大厅喇叭口的软木塞早被拔掉，传声管两端都敞着，于是奶白泡沫从一楼喇叭口『噗——』地喷成一团云，正好落进老周的热麦芽水杯里。塔顶喇叭口只渗出一点细沫，没人看见。后厨是隔音舱，林胡椒和阿噗听不到大厅的动静，只看见表针回绿、嘶嘶声变小。打气筒的橡皮筋和链条暂时撑住了，但已经绷到极限。零伤亡。",
+   "perceived": {
+    "galley_kitchen": "阿噗脚下的打气筒呼哧呼哧地响，锅炉侧面那个积灰小口『咕』地一吸。减压阀尖锐的嘶嘶声骤然变小，压力表指针抖了两下，『嘣』地一声弹回绿区，稳稳停住。锅炉肚子里传出一阵闷闷的『咕噜噜』，像有人在墙里打嗝，随后安静下来。林胡椒背对锅炉盯着收汁，只听见嘶声停了、表针那一响，满意地哼了一声：『这才像我的后厨。』",
+    "bistro_hall": "立柱旁的黄铜传声管先是低低地『咕噜噜』闷响，墙里像有什么东西在往上爬。接着喇叭口『噗——』地喷出一大团雪白绵密的泡沫云，带着浓郁的海鲜骨汤香气，在半空中翻了个圈，不偏不倚地落在4号桌老周的热麦芽水上，堆成一座高高的奶盖小山。喇叭口边缘还在往外滴细沫，嘶嘶冒着微弱的白气。"
+   },
+   "changes": {
+    "positions": {},
+    "props": {
+     "pedal_pump": {
+      "at": "galley_kitchen",
+      "holder": "apu",
+      "state": "管头插在锅炉副进气口上，橡皮筋绷到发白，自行车链条咯吱作响，暂时还撑着"
+     },
+     "boiler_gauge": {
+      "at": "galley_kitchen",
+      "holder": null,
+      "state": "指针假性弹回绿区，看起来稳稳停住；表座螺丝依旧松动"
+     },
+     "relief_valve": {
+      "at": "galley_kitchen",
+      "holder": null,
+      "state": "裂缝被一枚软木塞按住，嘶嘶声暂时压低，裂口其实仍在"
+     },
+     "fishbone_clasp": {
+      "at": "galley_kitchen",
+      "holder": "apu",
+      "state": "又有两枚掉在锅炉脚边，兜里只剩寥寥几枚"
+     },
+     "tube_cork": {
+      "at": "galley_kitchen",
+      "holder": null,
+      "state": "被阿噗按进减压阀裂缝里当塞子用；大厅传声管喇叭口仍然敞开（tube_plugged == false）"
+     }
+    },
+    "facts_new": [
+     {
+      "id": "f_foam_erupted_hall",
+      "text": "大厅传声管喇叭口喷出了奶白泡沫云，落在老周的麦芽水上。",
+      "known_by": [
+       "captain_hu",
+       "old_zhou"
+      ]
+     },
+     {
+      "id": "f_gauge_green",
+      "text": "后厨压力表指针弹回了绿区，减压阀的嘶嘶声变小了。",
+      "known_by": [
+       "apu",
+       "chef_lin"
+      ]
+     },
+     {
+      "id": "f_apu_used_intake",
+      "text": "阿噗把打气筒接在锅炉侧面的小进气口上打气，以为那是隐藏增压口。",
+      "known_by": [
+       "apu"
+      ]
+     }
+    ],
+    "facts_learned": []
+   },
+   "seq": 14,
+   "scene_id": "s02"
+  },
+  {
+   "kind": "line",
+   "actor_id": "old_zhou",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "thought": "天爷，管子里喷出来的是骨汤沫子！小师父拔了镇管的塞子，三分钟不到这塔就开了口，给我这杯最便宜的麦芽水加了顶奶盖——这是胡老船长认了我这位老熟客啊。不花一个铜板白喝一口传说中的浓汤沫，今晚值了。我得让他当面讲讲，回头码头上我就是头一个见识过这门绝学的人。",
+   "action": "锡杯“啪嗒”磕在木碟上，猛拍大腿倒吸一口凉气。先盯着那座颤巍巍的奶白小山看，又扭头去看还在滴沫冒白气的喇叭口，接着伸出一根手指小心蘸了点泡沫送进嘴里，眼眶一热，双手撑桌半站起来，直勾勾望着胡铁锚。",
+   "dialogue": "嘶——神乎其技啊！外行看热闹，老夫当年在远洋船上听人提过一嘴：上汤之前，先引蒸汽穿塔敬海神，海神收了头香，汤沫才肯落座！胡老船长，小师父拔的那个塞子就是开闸的令牌吧？您给老夫讲讲，这门绝学叫个啥名号？",
+   "audience": "present",
+   "cover": "",
+   "cue": "刚才立柱旁那根黄铜传声管在墙里闷响了一阵，接着『噗——』地喷出一大团雪白绵密、带着浓郁海鲜骨汤香的泡沫云，在半空翻了个圈，正好落在你的热麦芽水上，堆成一座奶盖小山。四十年驳船生涯你什么没见过？可这个你没见过！先让锡杯『啪嗒』磕在木碟上，猛拍大腿倒吸一口凉气，再当着胡老船长的面把它认定成『连上汤前都要先引蒸汽敬海神』的失传秘术。想想刚才小师父从这根管子上拔走的那个『绝密零件』，你觉得自己全看懂了。最后用崇拜的眼神逼胡老船长开口讲讲这门绝学，一个字也别怀疑。",
+   "attempt": null,
+   "seq": 15,
+   "scene_id": "s02"
+  },
+  {
+   "kind": "attempt",
+   "actor_id": "captain_hu",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "thought": "完了完了，阀门又漏了，汤都顺着暗管爬到一楼了！传出去就得请铜匠，十二枚银币，账上才三枚零八个铜板。可老周眼睛都亮了，这是送上门的台阶。顺坡下驴，吹成镇店规矩，再拿胶布把缝一缠，就说是封坛收尾。后厨？打死不进去看。",
+   "action": "左手拇指把怀表盖弹得咔哒、咔哒、咔哒停不下来，脸上的笑焊得纹丝不动。大步走到立柱旁，一脚把地上的小扳手踢到柱子背后，摸出半卷胶布，煞有介事地朝喇叭口鞠了一躬，然后在边缘那道细缝上一圈一圈缠起来，嘴里念念有词。",
+   "dialogue": "老周啊，好眼力！这叫『七号开汤敬海神』，本店祖传规矩，凡贵客进门，汤魂先穿塔上天，海神点了头，泡沫才落进头号贵客杯里！全雾港，就你老周喝过这第一口！（啪地按实胶布）好，封坛，仪式礼成！",
+   "audience": "present",
+   "cover": "",
+   "cue": "传声管刚当着老周的面喷出一大团汤沫，你心里第一个念头是：阀门又漏了，要是传出去就得掏十二枚银币请铜匠，账上可只有三枚零八个铜板！可老周正拍着大腿崇拜地盯着你，你绝不能露怯。左手拇指咔哒咔哒狂弹怀表盖，顺坡下驴，当众宣布『本店规矩，每逢贵客进门，必先开汤敬海神！』，牛皮吹得越大越好，吹出去的话收不回来也不管。然后摸出你的万能胶布，在喇叭口边缘那道小缝上缠一圈，假装是仪式收尾，自以为补好了。你绝不进后厨查看，后厨那摊子越少人知道越好。",
+   "attempt": {
+    "summary": "用半卷万能胶布缠住传声管喇叭口边缘的小缝，想把还在滴沫冒白气的地方封住",
+    "target": "黄铜传声管一楼喇叭口"
+   },
+   "seq": 16,
+   "scene_id": "s02"
+  },
+  {
+   "kind": "outcome",
+   "actor_id": "captain_hu",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "verdict": "partial",
+   "rule_ids": [
+    "rule_stingy_substitute"
+   ],
+   "truth": "老胡用万能胶布在大厅传声管喇叭口边缘的细缝上缠了一圈，按实后表面看起来封住了，滴沫和白气暂时止住。但胶布粘性一般，只封住了边缘的小缝，喇叭口本身仍然敞开（tube_plugged 仍为 false），暗管里的泡沫隐患一点没解决。胶布被管壁余温烘得微微发软起皱，按铁公鸡平替定律，现在看着凑合，到关键展示时刻必然崩开。剩下的半卷胶布还在老胡手里。小扳手被他一脚踢到了立柱背后。后厨隔音，对此毫无察觉。",
+   "perceived": {
+    "bistro_hall": "胡老船长弹着怀表盖，大步走到立柱旁，顺脚把地上一个亮闪闪的小东西踢到了柱子后面。他朝铜管喇叭口郑重鞠了一躬，念念有词，用胶布在喇叭口边缘一圈圈缠好，最后啪地按实，宣布『封坛，仪式礼成』。喇叭口边缘不再滴沫，白气也收住了，只剩一缕淡淡的奶香飘在4号桌上空。老周杯里的麦芽水上，那团泡沫云还没散。"
+   },
+   "changes": {
+    "positions": {},
+    "props": {
+     "duct_tape": {
+      "at": "bistro_hall",
+      "holder": "captain_hu",
+      "state": "在喇叭口边缘缠掉一圈后剩下的小半卷，粘性一般"
+     },
+     "pocket_watch": {
+      "at": "bistro_hall",
+      "holder": "captain_hu",
+      "state": "表盖弹簧很灵，刚被弹得咔哒咔哒停不下来"
+     },
+     "small_wrench": {
+      "at": "bistro_hall",
+      "holder": null,
+      "state": "被老胡踢到立柱背后，从大厅视角看不见"
+     },
+     "speaking_tube_mouth": {
+      "name": "大厅传声管喇叭口",
+      "at": "bistro_hall",
+      "holder": null,
+      "state": "边缘细缝缠了一圈胶布，暂时不滴沫；喇叭口本身仍敞开（tube_plugged == false），胶布受热微微发软起皱"
+     }
+    },
+    "facts_new": [
+     {
+      "id": "f_opening_ritual",
+      "text": "老胡当众宣布『七号开汤敬海神』是本店祖传规矩：凡贵客进门，汤魂先穿塔上天，泡沫落进头号贵客杯里。",
+      "known_by": [
+       "captain_hu",
+       "old_zhou"
+      ]
+     },
+     {
+      "id": "f_tube_taped",
+      "text": "老胡用胶布缠住了大厅传声管喇叭口边缘的细缝，自以为补好了。",
+      "known_by": [
+       "captain_hu",
+       "old_zhou"
+      ]
+     }
+    ],
+    "facts_learned": []
+   },
+   "seq": 17,
+   "scene_id": "s02"
+  },
+  {
+   "kind": "line",
+   "actor_id": "apu",
+   "location": "galley_kitchen",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "thought": "全绿了！林姐都说『这才像我的后厨』了，今年头一回！隐藏增压口果然是原厂秘密武器，我就知道。脚不能停，打气筒一松劲指针又得掉；但头衔得趁热要，船长最吃热乎的。探半个脑袋喊一嗓子，林姐那边我用后背挡着，软木塞的事她不会知道。",
+   "action": "一只脚还勾在打气筒踏板上咯吱咯吱地踩，上半身拧成麻花，用脑袋顶开弹簧门探出半张脸，护目镜糊满白雾，冲着大厅一片模糊人影使劲挥扳手，围裙兜里又叮当掉出一枚鱼骨卡扣。",
+   "dialogue": "老大！全绿！三号增压方案一击命中，原厂隐藏增压口被我挖出来了！首席轮机长的帽子，现在就能给我戴上吗？",
+   "audience": "present",
+   "cover": "",
+   "cue": "压力表全绿了！指针稳稳停在绿区，林姐背对着你哼了一句『这才像我的后厨』，这是她今年对你说过最接近夸奖的话。你现在浑身发烫，觉得首席轮机长的头衔已经到手一半，必须马上去找老大报喜。你从双向弹簧门探出半个脑袋就行，脚可别真离开后厨，林姐的锅还得有人盯着打气筒。护目镜上全是蒸汽，什么都看不太清，但你满脑子都是邀功：喊一嗓子『老大！全绿！』，再顺口吹吹你的三号增压方案和那个『隐藏增压口』。你是来讨头衔的，大方点要，别客气。",
+   "attempt": null,
+   "seq": 18,
+   "scene_id": "s02"
+  },
+  {
+   "kind": "attempt",
+   "actor_id": "captain_hu",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "thought": "臭小子这时候探头，眼睛一扫喇叭口就得嚷嚷修，修就得请铜匠，十二枚银币，账上才三枚零八个铜板！后背堵住喇叭口，胶布塞给他当宝贝，宗师派头打发回后厨。老周看着呢，这一推得推出师门传承的味道。",
+   "action": "一个侧身横跨到立柱前，后背严严实实挡住缠着胶布、还飘着奶香的喇叭口，左手拇指把怀表盖弹得咔哒、咔哒响，右手郑重地把小半卷胶布『啪』地拍进阿噗怀里，顺势按住他脑门往弹簧门里推，脸上的笑焊得纹丝不动。",
+   "dialogue": "首席轮机长！船长的万能战备物资，当年风暴角就靠它缠住了主桅，现在传给你！别回头，后厨才是你的战场，去！",
+   "audience": "present",
+   "cover": "",
+   "cue": "臭小子偏偏这时候从弹簧门探出头来报喜！你身后就是刚缠好胶布、还飘着奶香的喇叭口，老周的杯子上那座泡沫山也还没散。绝不能让阿噗看见这摊子，不然他准嚷嚷着要修，修就得请铜匠，十二枚银币啊。侧过身子用后背挡住喇叭口，脸上照样焊着传奇船长的笑。把手里剩下那半卷胶布拍进他怀里，就说是『船长的万能战备物资』，再一把把他推回后厨。老周就在旁边看着，你这一手得像宗师打发关门弟子，不能像掌柜捂窟窿。怀表盖照弹不误。",
+   "attempt": {
+    "summary": "用后背挡住喇叭口不让阿噗看见，并把他推回后厨",
+    "target": "apu"
+   },
+   "seq": 19,
+   "scene_id": "s02"
+  },
+  {
+   "kind": "outcome",
+   "actor_id": "captain_hu",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "verdict": "success",
+   "rule_ids": [],
+   "truth": "老胡侧身横跨到立柱前，后背正好盖住缠了胶布、还飘着奶香的喇叭口。阿噗的护目镜糊满蒸汽，视野本来就是一片白，只看见老大笑得纹丝不动，根本没注意到喇叭口和桌上的残沫。老周早已把带泡沫的麦芽水喝了下去，大厅里没剩什么显眼的痕迹。半卷胶布被拍进阿噗怀里，阿噗被按着脑门推回弹簧门内。门来回晃了两下，合上了。阿噗把『万能战备物资』和『首席轮机长』当成了正式授勋，热血直冲脑门。老胡后背贴着的胶布受了体温和管内余热，又软了一点、皱了一点，喇叭口仍然敞开着。后厨是隔音舱，大厅里的话一句也没传进去。",
+   "perceived": {
+    "bistro_hall": "胡老船长一个侧身挡在立柱前，怀表盖咔哒、咔哒响个不停，他郑重地把半卷胶布拍进小师父怀里，说是风暴角缠过主桅的战备物资，当场传给『首席轮机长』，接着按住小师父的脑门把他推回了弹簧门。门晃了两下就合上了，船长脸上的笑一直没动过。",
+    "galley_kitchen": "弹簧门『嘭』地一响，阿噗倒退着冲回后厨，怀里死死抱着半卷胶布，护目镜上还挂着蒸汽，围裙兜里叮当掉出半块干贝。压力表指针仍然稳稳停在绿区，锅里的汤咕嘟咕嘟地平稳收着汁。"
+   },
+   "changes": {
+    "positions": {
+     "apu": "galley_kitchen"
+    },
+    "props": {
+     "duct_tape": {
+      "at": "galley_kitchen",
+      "holder": "apu",
+      "state": "老胡授予阿噗的『船长万能战备物资』小半卷，粘性一般，阿噗把它当成了勋章"
+     },
+     "speaking_tube_mouth": {
+      "state": "被老胡后背挡着；边缘胶布受热进一步发软起皱，喇叭口仍然敞开（tube_plugged == false）"
+     },
+     "pocket_watch": {
+      "state": "还在被弹得咔哒咔哒停不下来"
+     }
+    },
+    "facts_new": [
+     {
+      "id": "f_tape_bestowed",
+      "text": "老胡把半卷胶布当作『船长万能战备物资』授给阿噗，并当众称他为『首席轮机长』。",
+      "known_by": [
+       "captain_hu",
+       "apu",
+       "old_zhou"
+      ]
+     },
+     {
+      "id": "f_apu_saw_nothing",
+      "text": "阿噗探头报喜时什么都没看见，以为大厅一切正常。",
+      "known_by": [
+       "captain_hu"
+      ]
+     }
+    ],
+    "facts_learned": []
+   },
+   "seq": 20,
+   "scene_id": "s02"
+  },
+  {
+   "kind": "inject",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "truth": "暴雨最大时，一个浑身滴水、穿灰雨衣、夹着公文包的男人推门而入，门把松垮的招牌撞得晃了晃（暂未翻面）。他啪地打开一只银怀表，开口：『请问贵店的锅炉由谁负责？我来做风险查勘。』就在他说『锅炉』二字时，敞开的传声管喇叭口里残余的泡沫打了一个响亮的『噗！』嗝，把这两个字整个盖掉；『风险』二字也被雨声和泡沫的咕嘟声吞没。他是走错门的锅炉保险推销员。",
+   "perceived": {
+    "bistro_hall": "门被风雨撞开，一个浑身滴水的灰雨衣男人站在门口，夹着黑色公文包，啪地弹开一只银怀表看了一眼，开口：『请问贵店的——』传声管喇叭口突然『噗！』地打了个泡沫嗝，喷出一小团奶白泡沫，『——由谁负责？我来做……查勘。』他抖了抖雨衣上的水，目光扫过吧台。",
+    "galley_kitchen": "隔音门外隐约传来大门被撞开的闷响，墙里的铜管咕嘟了一声，像打了个嗝。听不清大厅里任何人说话。"
+   },
+   "changes": {
+    "positions": {
+     "raincoat_salesman": "bistro_hall"
+    },
+    "props": {
+     "salesman_watch": {
+      "at": "bistro_hall",
+      "state": "被推销员打开握在手里，走时精准"
+     }
+    },
+    "facts_new": [
+     {
+      "id": "f_salesman_entered",
+      "text": "一个灰雨衣、公文包、手持银怀表的男人进店，问『贵店的——（被泡沫嗝盖住）——由谁负责？我来做……查勘』。",
+      "known_by": [
+       "captain_hu",
+       "old_zhou"
+      ]
+     }
+    ],
+    "facts_learned": []
+   },
+   "seq": 21,
+   "scene_id": "s03"
+  },
+  {
+   "kind": "line",
+   "actor_id": "old_zhou",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "thought": "灰雨衣、公文包、银怀表，半句话还被泡沫嗝盖住了，这不就是码头上传的那位毒舌评审嘛！暗访的人哪会报自己的名号，“查勘”两个字就是露了馅。胡老船长刚敬完海神，汤魂就把贵客引上门了，这才叫天时地利。我可不能嚷嚷坏了大事，得悄悄给他递个信，再看这位闯过风暴角的男人怎么接这一招。麦芽水上的泡沫还没喝完，不能浪费。",
+   "action": "手里锡酒杯“啪嗒”磕在木碟上，猛拍一下大腿，倒吸一口凉气。一把拽住胡铁锚的衣角，把他扯得弯下腰，用手掌挡着嘴凑到他耳边，眼珠子却一直斜着往门口那个滴水的灰雨衣上瞟，另一只手护着杯上那座奶盖小山。",
+   "dialogue": "灰雨衣、公文包、掐表——老夫当年听说过，指南的评审就这副打扮！还说要来“查勘”，这就是暗访啊！胡老船长，海神刚点完头贵客就进门了，您接招！",
+   "audience": [
+    "captain_hu"
+   ],
+   "cover": "老周一把揪住胡船长的衣角把他拽弯了腰，用手挡着嘴贴在他耳边嘀嘀咕咕，眼睛不停往门口瞟，另一只手死死护着杯子。",
+   "cue": "门口站着个浑身滴水的灰雨衣男人：夹着黑公文包，啪地弹开银怀表，还冷冷说了半句『……由谁负责？我来做……查勘』。码头都在传毒舌评审今晚冒雨暗访！你手里的锡酒杯『啪嗒』磕在木碟上，凑近胡老船长压低嗓子，必须说出这句：『灰雨衣、公文包、掐表——老夫当年听说过，指南的评审就这副打扮！』再顺口把他那半句话解读成『暗访』。你激动得坐不住，就想看胡老船长怎么接这个招。",
+   "attempt": null,
+   "seq": 22,
+   "scene_id": "s03"
+  },
+  {
+   "kind": "attempt",
+   "actor_id": "captain_hu",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "thought": "灰雨衣、掐表、问谁负责，这就是评审！他眼睛已经往吧台扫了，正好，就往吧台引，离喇叭口和后厨越远越好。喇叭口还在我背后打嗝，我一挪开它就露了，得横着蹭过去。那瓶苹果醋兑焦糖今晚得当总督的命根子用，倒满一杯，嘴别停，他耳朵忙着听故事，舌头就顾不上细品。账上三枚零八个铜板，这一杯要是能换个金船锚，那就是赎回大帆船的头一块木板。",
+   "action": "冲老周飞快地眨了下眼，后背贴着立柱横着往吧台蹭，一路挡着喇叭口。左手拇指把怀表盖弹得咔哒、咔哒响个不停，右手摸出钥匙拧开吧台下的锁，抽出那只贴着烫金纸的深色瓶子，哗地斟满一杯推到吧台沿上。脸上的笑焊得纹丝不动。",
+   "dialogue": "贵客！本店船长胡铁锚，掌勺掌舵都归我管！风雨夜进门的都是海神请来的客人，先坐吧台暖暖身子——这是『总督私藏陈酿』，想当年我在风暴角，老总督拿半条舰队都没换走这瓶！来，一口闷，闷下去才品得出海浪味儿！",
+   "audience": "present",
+   "cover": "",
+   "cue": "老周咬定门口这个灰雨衣就是金船锚评审，你也听见了那半句『……由谁负责？我来做……查勘』，在你耳朵里分明就是『贵店的招牌由谁掌勺，我来品鉴』。传声管刚打完嗝，你的后背还挡着它。心虚得要命：拇指咔哒弹响表盖，脸上焊死传奇船长的笑容，把客人往吧台引，千万别让他靠近后厨。顺手从吧台下摸出『总督私藏陈酿』斟满一杯敬上，张嘴就吹『想当年我在风暴角……』。你只盼他别细品那杯酒。",
+   "attempt": {
+    "summary": "一边用后背挡着传声管喇叭口横着蹭到吧台，一边从锁着的柜里取出假陈酿，倒满一杯敬给灰雨衣男人，把他往吧台引、远离后厨",
+    "target": "raincoat_salesman"
+   },
+   "seq": 23,
+   "scene_id": "s03"
+  },
+  {
+   "kind": "outcome",
+   "actor_id": "captain_hu",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "verdict": "success",
+   "rule_ids": [],
+   "truth": "老胡后背贴着立柱横着蹭到吧台，挪开时喇叭口只剩一圈发软起皱的胶布，此刻没有泡沫冒出，没人注意到。他开锁取出苹果醋兑焦糖的假陈酿，斟满一杯推到吧台沿上。灰雨衣男人以为这位自称『掌舵都归我管』的船长就是锅炉房管事，收起湿雨伞走向吧台，在高脚凳上坐下，银怀表仍打开着放在手边，公文包搁在膝上。他还没碰那杯酒。",
+   "perceived": {
+    "bistro_hall": "胡老船长背贴立柱、侧着身子一路蹭到吧台，拇指把怀表盖弹得咔哒咔哒响，从锁着的柜里抽出一只贴烫金纸的深色瓶子，哗地倒满一杯推到吧台沿，高声介绍『总督私藏陈酿』和风暴角的典故。灰雨衣男人点点头，走到吧台坐上高脚凳，打开的银怀表放在手边，公文包搁在膝上，看了一眼酒杯，没有立刻端起来。立柱上的传声管喇叭口露了出来，边缘缠着一圈软塌起皱的胶布，暂时安安静静。"
+   },
+   "changes": {
+    "positions": {
+     "raincoat_salesman": "bistro_hall"
+    },
+    "props": {
+     "fake_vintage": {
+      "at": "bistro_hall",
+      "holder": null,
+      "state": "已开锁取出，斟满一杯摆在吧台沿、灰雨衣男人面前，尚未被喝；瓶子立在吧台上"
+     },
+     "speaking_tube_mouth": {
+      "at": "bistro_hall",
+      "holder": null,
+      "state": "老胡离开后不再被挡住，边缘胶布软塌起皱，喇叭口仍然敞开（tube_plugged == false），暂时没有动静"
+     },
+     "salesman_watch": {
+      "at": "bistro_hall",
+      "holder": "raincoat_salesman",
+      "state": "打开着放在吧台上他手边，走时精准"
+     },
+     "pocket_watch": {
+      "at": "bistro_hall",
+      "holder": "captain_hu",
+      "state": "被弹得咔哒咔哒停不下来"
+     }
+    },
+    "facts_new": [
+     {
+      "id": "f_vintage_poured",
+      "text": "老胡给灰雨衣男人斟满一杯『总督私藏陈酿』，并自称『掌勺掌舵都归我管』，把他引到吧台坐下。",
+      "known_by": [
+       "captain_hu",
+       "old_zhou",
+       "raincoat_salesman"
+      ]
+     },
+     {
+      "id": "f_salesman_thinks_hu_boiler",
+      "text": "灰雨衣男人把胡铁锚当成负责锅炉的管事。",
+      "known_by": [
+       "raincoat_salesman"
+      ]
+     }
+    ],
+    "facts_learned": []
+   },
+   "seq": 24,
+   "scene_id": "s03"
+  },
+  {
+   "kind": "inject",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "truth": "灰雨衣推销员端起假陈酿抿了一小口。这时一滴雨水从顶棚裂缝落下，正好砸在他的本子上，他眉头一皱，掏出钢笔写下『顶棚漏雨，扣分』。他皱眉其实是因为漏雨，并不是因为酒。本子角度朝着他自己，别人看不清写了什么。",
+   "perceived": {
+    "bistro_hall": "灰雨衣男人端起那杯『总督私藏陈酿』，抿了一小口，眉头立刻皱了起来。他放下杯子，从公文包里抽出一个黑皮本子，拧开钢笔，沙沙地写了一笔。本子侧着，看不清写的是什么。他又低头瞄了一眼手边的银怀表。",
+    "galley_kitchen": "隔音门外很安静，只隐约听见大厅里有人在说话，听不清内容。"
+   },
+   "changes": {
+    "positions": {},
+    "props": {
+     "fake_vintage": {
+      "state": "杯里少了一小口；瓶子立在吧台上"
+     }
+    },
+    "facts_new": [
+     {
+      "id": "f_salesman_sip_note",
+      "text": "灰雨衣男人抿了一口『总督陈酿』，皱着眉在黑皮本子上记了一笔。",
+      "known_by": [
+       "captain_hu",
+       "old_zhou",
+       "raincoat_salesman"
+      ]
+     },
+     {
+      "id": "f_note_is_leak",
+      "text": "推销员皱眉记下的是『顶棚漏雨，扣分』，与酒无关。",
+      "known_by": [
+       "raincoat_salesman"
+      ]
+     }
+    ],
+    "facts_learned": []
+   },
+   "seq": 25,
+   "scene_id": "s03"
+  },
+  {
+   "kind": "attempt",
+   "actor_id": "captain_hu",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "thought": "完了，一口就尝出酸来了！苹果醋兑焦糖，他舌头比海关的秤还准。黑皮本子记的准是生锈铁锚。不能让他喝第二口，杯子先收走，酸就说成是风暴角海水窖藏的烈劲儿。老周在后头看着，笑不能塌。再给他换个话题，往窗边、往塔顶引，离后厨那扇门越远越好。",
+   "action": "左手拇指把怀表盖弹得咔哒、咔哒、咔哒连响三声，右手一个快手把那杯酒从吧台沿抄回来，顺势挡在评审和弹簧门之间。另一只手拍着吧台哈哈大笑，脸上的笑焊得纹丝不动。",
+   "dialogue": "酸吧？这就对了！这是风暴角海水窖藏，在沉船肚子里泡了三十年，海浪咬过的酒，头一口都扎舌头。老总督就好这股烈劲儿，说喝甜酒的都是岸上的软脚虾！第二口不能急，得等海神回话——您先往窗外看，塔顶那盏灯就是本店的另一道招牌菜！",
+   "audience": "present",
+   "cover": "",
+   "cue": "他抿了一口你的『总督陈酿』，眉头当场拧成死结，掏出黑皮本子沙沙记了一笔，又低头瞄表。你脑子里只有一个念头：苹果醋兑焦糖，被一口尝穿了！拇指在怀表盖上停不下来，连弹三声咔哒咔哒咔哒。但老周正崇拜地盯着你，你的派头绝不能塌。赶紧用更大的航海牛皮把这一口『酸』圆过去（比如风暴角海水窖藏、总督就爱这股烈劲儿），嘴别停，千万别让他喝第二口细品，也绝不能让他往后厨那扇门看。",
+   "attempt": {
+    "summary": "趁评审还没喝第二口，把那杯『总督陈酿』从他手边收走",
+    "target": "『总督私藏陈酿』酒杯"
+   },
+   "seq": 26,
+   "scene_id": "s03"
+  },
+  {
+   "kind": "outcome",
+   "actor_id": "captain_hu",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "verdict": "partial",
+   "rule_ids": [],
+   "truth": "老胡成功把那杯『总督陈酿』从推销员手边抄走，挡在了他和弹簧门之间。推销员本来就对酒毫无兴趣，没有阻拦，也没往窗外看灯。这时头顶又一滴雨水正好落在吧台上他的本子旁边，他抬头盯着漏水的顶棚，在黑皮本子上又记了一笔（写的是『漏点不止一处』），然后把手按回打开着的银怀表上，等着见锅炉管事的真本事。酒被收走了，可推销员对风暴角窖藏和塔顶灯都没接话；他越沉默，越像在判分。",
+   "perceived": {
+    "bistro_hall": "老胡怀表盖咔哒咔哒咔哒连响三声，一把将酒杯抄回吧台内侧，大笑着说起『风暴角海水窖藏』，又往窗外的塔顶灯一指。灰雨衣男人没看窗外，也没去追那杯酒，面无表情地抬头盯着顶棚看了几秒。一滴水『嗒』地落在他本子边上，他低头又记了一笔，随后把手指搭在那块打开的银怀表上，一言不发。"
+   },
+   "changes": {
+    "positions": {},
+    "props": {
+     "fake_vintage": {
+      "at": "bistro_hall",
+      "holder": "captain_hu",
+      "state": "杯子被老胡收到吧台内侧攥着，杯里少了一小口；瓶子还立在吧台上"
+     },
+     "pocket_watch": {
+      "state": "刚连响三声咔哒，老胡的拇指还停在表盖上"
+     }
+    },
+    "facts_new": [
+     {
+      "id": "f_vintage_withdrawn",
+      "text": "老胡把『总督陈酿』从灰雨衣男人手边收走，声称是『风暴角海水窖藏，头一口扎舌头，第二口得等海神回话』，并把塔顶灯吹成本店另一道招牌菜。",
+      "known_by": [
+       "captain_hu",
+       "old_zhou",
+       "raincoat_salesman"
+      ]
+     },
+     {
+      "id": "f_salesman_second_note",
+      "text": "灰雨衣男人没理会酒和塔灯，抬头盯着顶棚看了一会儿，又在本子上记了一笔，然后手指搭回银怀表上。",
+      "known_by": [
+       "captain_hu",
+       "old_zhou",
+       "raincoat_salesman"
+      ]
+     },
+     {
+      "id": "f_second_note_is_leak",
+      "text": "推销员第二笔记的是『漏点不止一处』，依旧与酒无关。",
+      "known_by": [
+       "raincoat_salesman"
+      ]
+     }
+    ],
+    "facts_learned": []
+   },
+   "seq": 27,
+   "scene_id": "s03"
+  },
+  {
+   "kind": "attempt",
+   "actor_id": "chef_lin",
+   "location": "galley_kitchen",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "thought": "大门那一下撞得那么狠，暴雨天还硬闯，普通酒鬼会这么急？墙里铜管又咕嘟一声，像在给谁报信。我就瞄一眼，看清是谁，绝不让老抠门发现我离了灶。底膏贴身揣着，谁也别想碰。",
+   "action": "把小陶罐往围裙兜里按紧，汤勺倒提在手，侧身用肩膀把弹簧门顶开一条窄缝，只探出半个脑袋和一只眼睛往大厅扫，另一只手死死拽着门板防它弹响",
+   "dialogue": "阿噗，敢碰我的锅一下，你就去炸小银鱼当配菜。嘘——让我看看是哪路神仙。",
+   "audience": "present",
+   "cover": "",
+   "cue": "刚才隔音门外传来大门被撞开的闷响，墙里铜管还咕嘟打了个嗝，今晚码头又都在传毒舌评审要冒雨暗访。你的最后一份底膏还藏在调料柜最里层，这一锅输不起。你忍不住了：推开弹簧门，只露半个头往大厅瞄一眼，看清来的是什么人。你只能露头偷看，不准走出后厨，也别让大厅的人注意到你。看完立刻缩回去，用汤勺在锅沿敲出三短一长『叮叮叮—铛！』，按你的脾气当场下结论。完美主义的弦要绷到最紧，任何一个小动作在你眼里都是暗号。",
+   "attempt": {
+    "summary": "不出后厨、不惊动大厅里的人，从门缝偷看刚撞门进来的是什么人",
+    "target": "bistro_hall 里刚进门的客人"
+   },
+   "seq": 28,
+   "scene_id": "s03"
+  },
+  {
+   "kind": "outcome",
+   "actor_id": "chef_lin",
+   "location": "galley_kitchen",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "verdict": "success",
+   "rule_ids": [],
+   "truth": "林胡椒肩顶弹簧门开出一指宽的缝，手拽门板没让它弹响。她只露出半张脸和一只眼。这时灰雨衣男人正背对后厨坐在吧台前，嫌袖口滴水碍事，抬手把雨衣下摆利落地抖了三下，甩掉积水。随后他低头看了一眼摊开在手边的银怀表，用指尖把表往自己面前拨正。他抖雨衣只是为了沥水，看表只是在掐时间赶下一家客户，跟美食毫无关系。大厅里没有人朝弹簧门看，没人发现门缝里有只眼睛。",
+   "perceived": {
+    "galley_kitchen": "林姐压着嗓子撂下一句『敢碰我的锅一下，你就去炸小银鱼当配菜』，然后肩膀顶开弹簧门一条窄缝，半个脑袋探进大厅，一动不动。门板被她死死拽着，没发出一点声音。锅炉还在闷闷地咕嘟。",
+    "bistro_hall": "灰雨衣男人坐在吧台前，抬手把滴水的雨衣下摆抖了三下，水珠甩上地板。接着他低头瞄了一眼手边打开的银怀表，用指尖把它拨正。后厨的弹簧门好像轻轻晃了一下，又停住了，没有声响。"
+   },
+   "changes": {
+    "positions": {},
+    "props": {},
+    "facts_new": [
+     {
+      "id": "f_lin_peeked",
+      "text": "林胡椒从弹簧门缝里看见灰雨衣男人抖了三下雨衣，又低头看银怀表、把表拨正。",
+      "known_by": [
+       "chef_lin"
+      ]
+     },
+     {
+      "id": "f_lin_left_stove_peek",
+      "text": "林胡椒警告阿噗别碰锅，然后探头往门缝外偷看大厅。",
+      "known_by": [
+       "chef_lin",
+       "apu"
+      ]
+     }
+    ],
+    "facts_learned": []
+   },
+   "seq": 29,
+   "scene_id": "s03"
+  },
+  {
+   "kind": "line",
+   "actor_id": "chef_lin",
+   "location": "galley_kitchen",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "thought": "抖三下、掐表、拨正——教科书级的学院派暗号，暴雨夜一个人带公文包，绝对是他！底膏就剩兜里这一口，这一碗必须一次成神，没有第二次。绝不能让小捣蛋鬼看出我慌。",
+   "action": "猛地缩回脑袋，手一松，弹簧门『嘭』地合上。她背贴门板深吸一口气，冲到锅前，长柄铜汤勺在锅沿狠狠敲出三短一长，另一只手隔着围裙死死按住兜里的小陶罐",
+   "dialogue": "叮叮叮——铛！是他，金船锚大评审绝对就是他！抖雨衣三下，标准的学院派控水，低头掐表拨正，那是在给上汤计时！阿噗，气压给我稳住，一格都不许掉，掉了你就去塔顶摇灯！",
+   "audience": "present",
+   "cover": "",
+   "cue": "你刚亲眼看见了：灰雨衣背对后厨，利落地把雨衣下摆抖了整整三下，随后低头看银怀表、用指尖把表拨正。暴雨夜、公文包、掐表、一言不发，这正是你最怕也最盼的那位。缩回门里，用铜汤勺在锅沿敲出你的三短一长『叮叮叮—铛！』，咬牙宣判：『是他，金船锚大评审绝对就是他！』然后立刻进入迎战状态：给他的『控水手法』『掐表品汤』安上学院派的名头，语速要快、杀气要足。顺手对阿噗下一道又急又含糊的死命令，比如『气压给我稳住，一格都不许掉！』。你只剩最后一份底膏这件事，绝不能说出口。",
+   "attempt": null,
+   "seq": 30,
+   "scene_id": "s03"
+  },
+  {
+   "kind": "inject",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "truth": "推销员合上本子，敲了敲银怀表，对他眼中的锅炉管事老胡说：『三分钟。我要亲眼看你们的压力表现，否则只能按拒保条款处理。』就在『保』字出口的一瞬，老周被这句『三分钟』惊得本能地『嘶——』倒吸一口长凉气，正好把『保』字盖掉。推销员要的是看锅炉压力表，银怀表从这一刻开始计时。后厨隔音，听不到任何内容。",
+   "perceived": {
+    "bistro_hall": "灰雨衣男人合上黑皮本子，指节在打开的银怀表上嗒嗒敲了两下，抬眼直视胡老船长，声音平板：『三分钟。我要亲眼看你们的压力表现，否则只能按拒——』角落里老周『嘶——』地一声长长倒吸凉气，『——条款处理。』说完，他按了一下表冠，银怀表的秒针开始走。他不再说话，只盯着老胡。",
+    "galley_kitchen": "隔音门外隐约有人说了一句短话，听不清内容。锅炉闷闷地咕嘟着。"
+   },
+   "changes": {
+    "positions": {},
+    "props": {
+     "salesman_watch": {
+      "state": "打开着放在吧台上，三分钟倒计时已经开始"
+     }
+    },
+    "facts_new": [
+     {
+      "id": "f_three_minutes",
+      "text": "灰雨衣男人说『三分钟。我要亲眼看你们的压力表现，否则只能按拒——（被老周吸气声盖住）——条款处理』，银怀表开始计时。",
+      "known_by": [
+       "captain_hu",
+       "old_zhou",
+       "raincoat_salesman"
+      ]
+     },
+     {
+      "id": "f_truth_insurance_terms",
+      "text": "推销员说的是『拒保条款』，要看的是锅炉压力表。",
+      "known_by": [
+       "raincoat_salesman"
+      ]
+     }
+    ],
+    "facts_learned": []
+   },
+   "seq": 31,
+   "scene_id": "s03"
+  },
+  {
+   "kind": "line",
+   "actor_id": "captain_hu",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "thought": "三分钟，要看压力表现，交不出来就拒授金船锚！后厨那锅炉在漏，林大厨的汤能不能出锅鬼知道。可刚才喇叭口自己喷过一回泡沫，那就把它许成压轴大戏。墙里的汤自己会往上爬，我只管吹，喷了是我的仪式，不喷就说海神在酝酿。老周在背后看着，笑不能塌，绝不能进后厨，账上那三枚零八个铜板更是一个字都不能提。",
+   "action": "左手拇指把怀表盖弹得咔哒、咔哒、咔哒停不下来，右手把那杯酒往吧台底下一塞，啪地拍了一下吧台，大步横跨到大厅正中，背对后厨弹簧门张开双臂，冲立柱上那只缠着皱胶布的喇叭口一指。脸上的笑焊得纹丝不动。",
+   "dialogue": "三分钟？够了，海神办事从来不迟到！贵客，您赶上了本店压轴大戏『七号开汤敬海神』，汤魂穿塔上天，泡沫云从这口铜喇叭里喷出来，直落您杯中！老周刚才喝的只是彩排，这回是全舰满压、正式开锅！",
+   "audience": "present",
+   "cover": "",
+   "cue": "评审合上黑本子，敲着银怀表冷冷甩下一句：三分钟，要亲眼看你们的“压力表现”，否则按“拒——条款处理”。在你耳朵里，这就是三分钟后要尝招牌汤，交不出来就拒授金船锚。酒已经被他记了一笔，你现在最怕的是露怯。老周就在身后盯着你，笑一塌就全完了。别去后厨求救，也绝不能让他进后厨。当场把场子接住，把刚才那场“开汤敬海神”拍着胸脯许成三分钟后的压轴节目，让喷泡沫从意外变成你亲口许下的承诺。吹得越大越好。拇指别停，咔哒。",
+   "attempt": null,
+   "seq": 32,
+   "scene_id": "s03"
+  },
+  {
+   "kind": "line",
+   "actor_id": "old_zhou",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "thought": "全舰满压、正式开锅！刚才落我杯里那一坨原来只是彩排，我老周喝的是预告片。评审掐着表，胡老船长连眼都不眨就接下了，这才叫闯过风暴角的胆子。我不能嚷，可也憋不住，得让这位评审知道这阵仗有多稀罕。杯里这点沫子先护好，等会儿正式的落下来可别被他抢了头一口。",
+   "action": "锡酒杯『啪嗒』磕在木碟上，猛拍一下大腿，倒吸一口长长的凉气。一手护住杯上没散的奶盖，身子往吧台那边探出半截，压着嗓门，眼珠子在缠胶布的喇叭口和那块走着的银怀表之间来回瞟。",
+   "dialogue": "嘶——全舰满压，三分钟开锅！老夫跑了四十年船，只听人说过，没见人敢掐着表敬海神……贵客，您这三分钟，够在码头上吹一辈子！",
+   "audience": "present",
+   "cover": "",
+   "cue": "胡老船长当着评审的面，把开汤敬海神许成了三分钟后的压轴大戏，刚才还压在你杯子奶盖上的那团泡沫，原来是预告。你激动得坐不住，可又怕坏了大事。用一句压低嗓门、却又憋不住的惊叹，把这场赌局捧上天，让周围的人都觉得这是宗师级的阵仗。嘶——",
+   "attempt": null,
+   "seq": 33,
+   "scene_id": "s03"
+  },
+  {
+   "kind": "line",
+   "actor_id": "captain_hu",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "thought": "三分钟，表在走，评审在盯。后厨那锅炉压根没修，小林要是看见我进门准拿勺子戳我要十二枚银币。进去就喊口号，喊完就走，具体怎么弄让臭小子自己琢磨：喷出来是我调度有方，炸了是他手笨。账上三枚零八个铜板，一个字都不能漏。老周在背后看着，背影也得有派头。",
+   "action": "冲吧台上的银怀表一抱拳，转身大步走向后厨，用肩膀哐地撞开厚木弹簧门，一只脚跨进去，一只脚还留在门外。左手拇指把怀表盖弹得咔哒、咔哒、咔哒响个不停，脸上的笑焊得纹丝不动。",
+   "dialogue": "贵客稍候，船长亲自下舱督阵！（冲后厨吼）全体听令——评审要看的是咱们的持续压力！人可以走，气不能停！",
+   "audience": "present",
+   "cover": "",
+   "cue": "灰雨衣的银怀表在吧台上滴答走，老周盯着你的背影两眼放光。你得让三分钟后的『开汤敬海神』准时又壮观，又不能让林胡椒发现锅炉根本没修，更不能让她借机逼你掏十二枚银币请铜匠。撞开弹簧门冲进后厨，拇指咔哒弹响怀表盖，用船长腔甩下一句漂亮的场面话：『评审要看的是咱们的持续压力！人可以走，气不能停！』只说口号，别给具体办法，越含糊越显得你运筹帷幄。",
+   "attempt": null,
+   "move": {
+    "from": "bistro_hall",
+    "to": "galley_kitchen"
+   },
+   "seq": 34,
+   "scene_id": "s04"
+  },
+  {
+   "kind": "attempt",
+   "actor_id": "apu",
+   "location": "galley_kitchen",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "galley_kitchen",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "thought": "老大亲自冲进来下令了！人可以走、气不能停——字面意思就是：我撤开，打气筒自己接着打！四号方案：鱼骨卡死踏板，船长勋章胶布缠连杆，点唱机发条一拧，永动打气机诞生。只要表一直绿，谁也不会去看那个阀，裂缝的事就永远沉底。首席轮机长，到手！",
+   "action": "啪地推好糊满白雾的护目镜，砰砰拍两下胸脯，蹲下把兜里最后几枚鱼骨卡扣咔咔卡进双踏板的缝里，扯开老胡的小半卷胶布在连杆上一圈圈狠缠，再掏出拧满劲的点唱机发条往链轮上硬怼，一松手，倒退三大步，眼睛死死钉住压力表。围裙兜里又叮当掉出半块干贝。",
+   "dialogue": "老大放心！人撤，气不停——四号方案：全自动发条永动增压！船长战备胶布加持，它自己会踩到天亮！",
+   "audience": "present",
+   "cover": "",
+   "cue": "老大亲自冲进后厨下命令，首席轮机长的头衔就在眼前！你心里还压着阀门是你拧裂的那件事，只要气压一直不掉，就没人会去细看那个阀。把老大的话一字一字照字面理解：『人可以走』就是人得撤开，『气不能停』就是打气筒得自己一直打。推护目镜、拍胸脯，喊出你的四号方案，然后当场动手：用兜里剩下的鱼骨卡扣卡死双踏板，拿老大给的胶布缠住连杆，把点唱机发条拧上去，松手，退后三步，只盯着压力表。",
+   "attempt": {
+    "summary": "用鱼骨卡扣卡住踏板、胶布缠连杆、点唱机发条驱动，让打气筒无人值守地持续往锅炉副进气口打气",
+    "target": "阿噗的双筒脚踏风琴打气筒"
+   },
+   "seq": 35,
+   "scene_id": "s04"
+  },
+  {
+   "kind": "outcome",
+   "actor_id": "apu",
+   "location": "galley_kitchen",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "galley_kitchen",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "verdict": "partial",
+   "rule_ids": [
+    "rule_stingy_substitute",
+    "rule_boiler_temper"
+   ],
+   "truth": "鱼骨卡扣卡死双踏板，胶布缠住连杆，点唱机发条咬住链轮。阿噗一松手，打气筒就自己哐哐连踩，冷空气持续从副进气口灌进『怒海二号』。按土法增压定律，压力表指针假性升到绿区正中，看着最漂亮，表座螺丝跟着节拍微微颤。实际上腔内骨汤已经开始无声起泡，泡沫慢慢往伴行暗管口里顶，暂时还没冲出来。按铁公鸡平替定律，刚装好的这一两回合看着很靠谱：鱼骨卡扣已经受热发软，胶布边缘每踩一下就翘起一点，发条的劲正在一圈圈泄掉，等到关键时刻才会连环散架。减压阀裂缝上的软木塞被压得往外拱了一丝，嘶嘶声被哐哐声盖住了。",
+   "perceived": {
+    "galley_kitchen": "打气筒没人踩，两只踏板却自己一上一下哐哐连踩，链条咯吱响，点唱机发条在链轮上嗡嗡转，叮当一声，半块干贝从阿噗围裙兜里掉到地上。压力表指针稳稳停在绿区正中，位置漂亮得像画上去的，表盘跟着哐哐的节拍轻轻发抖。锅炉里传出很低的咕嘟声，减压阀那边的嘶嘶声听不见了。",
+    "bistro_hall": "隔着厚木弹簧门，传来一阵有节奏的闷响，哐、哐、哐，像有人在船舱底下踩风箱。传声管喇叭口没有动静。"
+   },
+   "changes": {
+    "positions": {},
+    "props": {
+     "pedal_pump": {
+      "holder": null,
+      "state": "已改装成无人值守的全自动连打：鱼骨卡扣锁死双踏板，胶布缠住连杆，点唱机发条驱动链轮，管头仍插在副进气口上，自己哐哐连踩。卡扣受热发软，胶布边缘开始翘起"
+     },
+     "jukebox_spring": {
+      "holder": null,
+      "state": "硬怼在打气筒链轮上驱动踏板，劲在慢慢泄掉"
+     },
+     "fishbone_clasp": {
+      "holder": null,
+      "state": "兜里最后几枚全卡进了打气筒双踏板，受热开始发软"
+     },
+     "duct_tape": {
+      "holder": null,
+      "state": "整段缠在打气筒连杆上，粘性一般，边缘每踩一下就翘起一点"
+     },
+     "boiler_gauge": {
+      "state": "指针假性停在绿区最漂亮的正中位置，表座螺丝随着踩踏节拍颤动"
+     },
+     "relief_valve": {
+      "state": "软木塞被腔压顶得往外拱出一丝，嘶嘶声被哐哐声盖住，裂口仍在"
+     }
+    },
+    "facts_new": [
+     {
+      "id": "f_auto_pump",
+      "text": "阿噗用鱼骨卡扣、胶布和点唱机发条把打气筒改成无人值守的全自动连打，自己退到三步开外盯着压力表。",
+      "known_by": [
+       "apu",
+       "captain_hu"
+      ]
+     },
+     {
+      "id": "f_gauge_perfect",
+      "text": "压力表指针稳稳停在绿区最漂亮的位置。",
+      "known_by": [
+       "apu",
+       "captain_hu",
+       "chef_lin"
+      ]
+     },
+     {
+      "id": "f_foam_building",
+      "text": "锅炉腔内骨汤正在无声起泡，泡沫在往暗管口里顶；压力表的读数是假的。",
+      "known_by": []
+     },
+     {
+      "id": "f_hall_hears_thump",
+      "text": "大厅隔着弹簧门听见后厨传来有节奏的哐哐闷响。",
+      "known_by": [
+       "old_zhou",
+       "raincoat_salesman"
+      ]
+     }
+    ],
+    "facts_learned": []
+   },
+   "seq": 36,
+   "scene_id": "s04"
+  },
+  {
+   "kind": "line",
+   "actor_id": "chef_lin",
+   "location": "galley_kitchen",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "galley_kitchen",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "thought": "什么鬼东西？！带弹簧、带链条、还自己哐哐踩——三米禁令全成了废纸！老抠门偏这时候进来，八成是他俩合伙搞的省钱把戏，拿个破玩具糊弄我的锅炉，省那十二枚银币。门外坐着学院派评审，兜里只剩最后一口底膏，谁敢在我眼皮底下搞鬼，我先把他炖了。",
+   "action": "猛一转身，目光撞上锅炉旁那台自己哐哐连踩的怪机器，眼角一跳。长柄铜汤勺在锅沿狠狠砸出三短一长，另一只手仍死死按着围裙兜，勺头先指阿噗，又甩向刚进门的胡铁锚",
+   "dialogue": "叮叮叮——铛！阿噗！这个又是弹簧又是链条、自己在那儿蹬自行车的破玩意儿是什么？！我说的是三米，三米！胡铁锚，你别给我竖大拇指——这是不是你们俩省那十二枚银币想出来的馊主意？",
+   "audience": "present",
+   "cover": "",
+   "cue": "你刚从门缝偷看完灰雨衣回来，一转身，后厨里多了一台带弹簧、链条咯吱乱转、自己哐哐踩踏板的怪机器，就在你的锅炉旁边。那是阿噗的东西，正是你明令禁止进后厨三米的那种。胡老板又偏偏这时候闯进来喊口号，摘星之夜有人在你眼皮底下搞鬼。先用汤勺在锅沿敲出『叮叮叮—铛！』，杀气腾腾地质问阿噗这玩意是什么。注意，只问这台机器是什么，暂时别弯腰去查它接在哪儿。你满脑子都是门外那位学院派评审和你的收汁，没工夫细看管子。",
+   "attempt": null,
+   "seq": 37,
+   "scene_id": "s04"
+  },
+  {
+   "kind": "line",
+   "actor_id": "apu",
+   "location": "galley_kitchen",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "galley_kitchen",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "thought": "三短一长！林姐要炸了！千万不能让她走过来，她一凑近就会看见阀上那个软木塞，裂缝是我拧的这事就瞒不住了。得把她的眼睛钉在打气筒上，说成高级厨具。船长在场，我得撑住，首席轮机长不能飞了。",
+   "action": "一个箭步横跨到打气筒前张开双臂挡住，啪地推起糊满白雾的护目镜，挺胸拍了两下，身后踏板还在哐哐连踩，围裙兜里叮当掉出一把小螺丝刀。",
+   "dialogue": "林姐！这不是破玩意儿——这是分子料理级绵密奶盖机！全自动恒压慢萃，跟船长的皇家低温一个流派！您千万别过来，靠近三米以内它会害羞，奶盖就不绵了！",
+   "audience": "present",
+   "cover": "",
+   "cue": "林姐拿汤勺敲锅沿了，三短一长，这是她要发飙的信号！她最恨带弹簧和机油的东西进后厨。要是她凑近细看，说不定会顺着看到那个阀……你的裂缝秘密绝对不能沉不住底。立刻挡在打气筒前面，推护目镜，拿最像高级厨具的说法糊弄她：『林姐，这是分子料理级绵密奶盖机！』要说得理直气壮、元气满满，越扯越像真的，把她的注意力从锅炉那边引开。",
+   "attempt": null,
+   "seq": 38,
+   "scene_id": "s04"
+  },
+  {
+   "kind": "line",
+   "actor_id": "captain_hu",
+   "location": "galley_kitchen",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "galley_kitchen",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "thought": "管头插的是副进气口……灌冷风，汤要涨十倍往铜管里窜！可我一喊停，小林就要问阀修没修，接着就是十二枚银币，账上才三枚零八个铜板。表是绿的，评审的表还在走……装没看见。真窜上去，那正好就是敬海神的泡沫云，喷了是我的仪式，炸了是臭小子手笨。",
+   "action": "一只脚还卡在门口，余光扫到插在锅炉侧面小进气口上的管头，嘴角抽了一下。左手拇指把怀表盖弹得咔哒、咔哒、咔哒停不下来，转头冲林胡椒焊上一脸笑，冲阿噗竖个大拇指，屁股往后去顶弹簧门。",
+   "dialogue": "小林啊，稳住，这叫皇家增压慢萃！指针绿得跟风暴角的灯塔一样，首席轮机长干得漂亮——谁都别碰，船长上去接海神！",
+   "audience": "present",
+   "cover": "",
+   "cue": "你一只脚还卡在门口，余光扫到那台自己哐哐踩的打气筒。管头插在锅炉侧面那个小进气口上，那可是副进气口，往里灌冷风是大忌，你心里门儿清。可你只要开口叫停，小林就会顺藤摸瓜问阀到底修没修，然后逼你掏十二枚银币，账上只有三枚零八个铜板。表是绿的，评审的银怀表还在走。嘴角抽一下，拇指咔哒咔哒狂弹表盖，装瞎。转身冲小林焊上笑脸：『小林啊，稳住，这叫皇家增压慢萃！』说完倒退着撞出弹簧门，回大厅接着撑场面。",
+   "attempt": null,
+   "move": {
+    "from": "galley_kitchen",
+    "to": "bistro_hall"
+   },
+   "seq": 39,
+   "scene_id": "s04"
+  },
+  {
+   "kind": "attempt",
+   "actor_id": "chef_lin",
+   "location": "galley_kitchen",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "thought": "老抠门那句『皇家增压慢萃』是心虚，他进来那几秒眼睛准在瞄我的锅、惦记我的料。门外那位已经在掐表了，等不起，就是现在。最后一口全下锅，一碗成神。空罐子绝不能让小捣蛋鬼看见，让他以为我库房里还堆着十罐。",
+   "action": "她侧身用后背挡死阿噗的视线，长柄勺往锅沿一架，像变魔术似的从围裙兜里摸出小陶罐，手腕一翻贴着锅边往里刮，指尖把罐底刮得干干净净，随即反手把空罐塞进调料柜最深处，用两瓶胡椒挡在前面，再优雅地拿勺在锅里画了个慢圈。",
+   "dialogue": "阿噗，眼睛盯着你的『奶盖机』，别往我这边看。大师下料的时候，旁观者会让汤变酸。",
+   "audience": [],
+   "cover": "林胡椒背对着阿噗站在锅前，肩膀挡得严严实实，手在锅边和调料柜之间动了几下，最后慢条斯理地搅了一圈汤。",
+   "cue": "老抠门刚倒退着溜出门，嘴里喊的是“皇家增压慢萃”。你听得出来，这句话是心虚，根本不是夸奖。他进来那几秒，到底是在偷瞄你的锅，还是在惦记你的料？门外学院派评审的银怀表在走，你一直按着的围裙兜和调料柜最里层，就是你最后的底牌。阿噗那台“奶盖机”你半个字都不信，可压力表绿得刚好。现在是孤注一掷的时刻。你要背过身挡住所有人的视线，从调料柜最深处摸出那个小陶罐，一滴不剩全倒进锅里，再把空罐塞回柜子最里层，绝不能让阿噗看见罐子是空的。嘴上照样要硬、要有排面，越优雅越好。别对任何人说备料见底了。",
+   "attempt": {
+    "summary": "背着人把最后一份海皇底膏全刮进锅里收汁，再把空罐藏回调料柜最里层",
+    "target": "秘制海皇浓汤底膏（最后一份）"
+   },
+   "seq": 40,
+   "scene_id": "s04"
+  },
+  {
+   "kind": "outcome",
+   "actor_id": "chef_lin",
+   "location": "galley_kitchen",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "verdict": "success",
+   "rule_ids": [],
+   "truth": "林胡椒用后背挡住阿噗的视线，把小陶罐里最后一人份的海皇底膏一点不剩地刮进锅里，又把空罐塞进调料柜最深处，用两瓶胡椒挡在前面。打气筒一直在哐哐连踩，盖住了刮罐的声音，阿噗什么都没看见。底膏一入锅，香气猛地浓了一层。但锅炉腔里的骨汤正借着副进气口灌进来的冷空气无声起泡，现在泡沫里裹着的是唯一一碗的料。这一锅已经没有回头路了。压力表仍然假性停在绿区正中。",
+   "perceived": {
+    "galley_kitchen": "林胡椒背对阿噗站在锅前，肩膀把锅挡得严严实实，手在锅边和调料柜之间动了几下。之后她慢条斯理地搅了一圈汤，后厨里忽然飘起一股浓得发甜的深海鲜香。打气筒照旧哐哐连踩，压力表指针一动不动地停在绿区最漂亮的位置。"
+   },
+   "changes": {
+    "positions": {},
+    "props": {
+     "last_base_paste": {
+      "at": "galley_kitchen",
+      "holder": null,
+      "state": "已全部刮进锅里，同骨汤一起收汁。空陶罐塞在调料柜最里层，前面用两瓶胡椒挡着"
+     },
+     "copper_ladle": {
+      "at": "galley_kitchen",
+      "holder": "chef_lin",
+      "state": "架在锅沿上，刚优雅地画过一个慢圈"
+     }
+    },
+    "facts_new": [
+     {
+      "id": "f_paste_all_in",
+      "text": "林胡椒把最后一份海皇底膏全部倒进锅里，空罐藏在调料柜最深处。这锅汤就是唯一的一碗，无法重熬。",
+      "known_by": [
+       "chef_lin"
+      ]
+     },
+     {
+      "id": "f_lin_ordered_apu_look_away",
+      "text": "林胡椒命令阿噗盯着他的『奶盖机』，不许往她这边看，说旁观者会让汤变酸。",
+      "known_by": [
+       "chef_lin",
+       "apu"
+      ]
+     },
+     {
+      "id": "f_aroma_surge",
+      "text": "后厨忽然飘起一股更浓的深海鲜香。",
+      "known_by": [
+       "chef_lin",
+       "apu"
+      ]
+     }
+    ],
+    "facts_learned": []
+   },
+   "seq": 41,
+   "scene_id": "s04"
+  },
+  {
+   "kind": "line",
+   "actor_id": "captain_hu",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "thought": "表快走完了，评审眼珠子盯着我。后厨那管子插在副进气口上，喷出来的是泡沫云还是一锅炸汤，鬼知道。可话是我当众许下的，老周眼巴巴看着，现在缩回去就是生锈铁锚，赎大帆船的梦也跟着沉底。站到正下方，喷了是神迹，炸了……炸了再编。三枚银币零八个铜板，海神你今晚可得给我个面子。",
+   "action": "把那杯假陈酿往吧台底下一搁，大步走到立柱旁，站到缠着皱胶布的喇叭口正下方，挺胸收腹，左手拇指在怀表盖上咔哒、咔哒弹了两下压住心跳，随即高举双臂，仰头死盯那个黑洞洞的喇叭口，脸上的笑焊得纹丝不动，额角却渗出一粒汗。",
+   "dialogue": "想当年在风暴角，浪高三十丈，桅杆劈成两截，老子就站在船头这么一举手，海神连夜送来一锅鲜！贵客，看好了——以风暴角之名——开汤！",
+   "audience": "present",
+   "cover": "",
+   "cue": "灰雨衣的银怀表就摆在吧台上，三分钟快走完了。他刚才盯着顶棚记了两笔，你心里发毛，总觉得那杯假陈酿已经露馅了。现在唯一能翻盘的就是你自己当众许下的『开汤敬海神』。你离传声管喇叭口最近，老周已经满脸期待地等着了，这场你必须演出传奇船长的大派头。站到喇叭口正下方，先用航海腔铺一段风暴角的词，拇指在怀表盖上咔哒弹两下压住心虚，然后高举双臂喊出：『以风暴角之名——开汤！』喊完盯紧那个喇叭口，你根本不知道它待会儿会喷出什么，只能靠脸上那副笑撑着。",
+   "attempt": null,
+   "seq": 42,
+   "scene_id": "s05"
+  },
+  {
+   "kind": "line",
+   "actor_id": "apu",
+   "location": "galley_kitchen",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "thought": "胶布翘了……鱼骨也软了……不不不，这是正常的热胀冷缩磨合期！指针还是全绿，绿得跟画上去的一样。林姐背着我在搅汤，千万别回头看见那个翘边。我自己偷偷再按一下就好——不，不能碰，碰了她说我碰锅。盯表，盯表，首席轮机长就差最后一哆嗦。",
+   "action": "缩在三步开外的墙角，啪地推了下糊满白雾的护目镜，眼睛死死钉住压力表，余光瞄到连杆上的胶布又翘起一角，喉咙咕咚一声。他砰砰拍了两下胸脯，嘴唇贴着领口飞快地小声念叨，围裙兜里叮当掉出一颗小螺母，他一脚踩住不让它滚。",
+   "dialogue": "四号方案稳如灯塔……胶布那是在呼吸，鱼骨那是在热身……指针别动，你是首席轮机长的指针，你别动。",
+   "audience": [],
+   "cover": "阿噗缩在墙角，护目镜贴着压力表的方向，嘴唇飞快地动，像在背咒语，一只脚死死踩着地上什么东西。",
+   "cue": "你缩在后厨三步开外，死死盯着压力表。指针停在绿区最漂亮的正中间，你觉得首席轮机长的头衔已经到手一半了。可是打气筒连杆上的胶布每踩一下就翘起一点，鱼骨卡扣也被烤软了，你瞄到了，心里咯噔一下。千万别让林姐看出来，赶紧拍胸脯给自己壮胆，小声念叨你昨晚刚升级的四号方案有多稳。护目镜推一推，眼睛一秒都别离开那根指针。",
+   "attempt": null,
+   "seq": 43,
+   "scene_id": "s05"
+  },
+  {
+   "kind": "line",
+   "actor_id": "chef_lin",
+   "location": "galley_kitchen",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "thought": "哐、哐、哐——这节拍不对，跟心跳似的越踩越急，指针稳得跟画上去的一样，世上没有这么乖的锅炉。可门外那位已经在掐表了，没工夫审这小捣蛋鬼。底膏全在锅里，就这一碗，盛出去就是金船锚。先端出去，回来再把那破奶盖机拆成零件炖了。",
+   "action": "从吊架上摘下那只描金边的白瓷海螺汤盅，用热毛巾烫了一圈。长柄铜汤勺沉进锅底，稳稳舀起满满一勺，汤线细得像丝绸，一滴不洒地注进盅里。她又刮净勺背，在盅面收了最后一个漂亮的慢圈。哐哐声在背后又响了一下，她手腕一僵，勺头没忍住在锅沿敲了三短一长，随即猛吸一口气，挺直脊背，换上学院派的微笑，双手端起汤盅，用屁股去顶弹簧门。",
+   "dialogue": "叮叮叮——铛！……阿噗，你那台奶盖机要是敢在我上汤的时候打一个嗝，我回来就把它连你一起塞进水手烤饼里。看好它。大师登场了。",
+   "audience": "present",
+   "cover": "",
+   "cue": "最后一份底膏已经全在锅里，这一碗就是你的摘星之夜。门外那个抖了三下雨衣、拨正怀表的人，你认定就是学院派评审。把唯一的一碗汤盛进最好的汤盅，用长柄铜汤勺优雅地收最后一圈。可你总觉得那哐哐声不对劲，忍不住在锅沿敲一下三短一长，然后又逼自己装出从容的样子。端起汤盅，准备惊艳登场。",
+   "attempt": null,
+   "seq": 44,
+   "scene_id": "s05"
+  },
+  {
+   "kind": "inject",
+   "location": "galley_kitchen",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "truth": "老胡喊出『开汤』的同一秒，推销员『咔哒』合上银怀表。后厨里，点唱机发条先『嘣』地崩断，鱼骨卡扣像飞镖一样四散，钉进墙板和挂着的面包筐；减压阀里的软木塞被腔压顶出，射上去撞响头顶一排铸铁平底锅，当啷乱响；压力表从表座上震脱，翻着跟头飞进阿噗怀里，指针卡死在绿区正中。锅炉里十倍起泡的骨汤连同最后一份底膏全部顺暗管冲走，锅里瞬间见底，只剩林胡椒手里那一盅。大厅传声管喇叭口那圈胶布『啵』地崩开，像香槟塞一样正中推销员脑门；紧接着奶白泡沫火山喷发，汤沫糊满天花板，灌满了吧台底下那杯『总督陈酿』，大厅里每个人都顶上了泡沫爆炸头。塔顶喇叭口同时喷出一团泡沫，扑在缓慢旋转的透镜上，引航灯没有熄，光束由白转金，切开雨雾扫过港口，浓汤香气随光飘满全港；远处码头一个模糊人影停下脚步，抬头嗅了嗅。",
+   "perceived": {
+    "galley_kitchen": "背后一声『嘣』，紧接着鱼骨卡扣满屋乱飞，软木塞射上天花板把一排平底锅撞得当啷乱响，压力表整个从表座上蹦下来砸进阿噗怀里——指针还死死停在绿区。锅炉发出一声长长的『咕——』，锅里一下子空了，墙里铜管轰隆隆地往上跑东西。弹簧门外隐约传来一声闷爆和尖叫。",
+    "bistro_hall": "老胡话音刚落，灰雨衣『咔哒』合上银怀表。下一秒喇叭口那圈胶布『啵』地弹飞，正打在灰雨衣脑门上；随即传声管喷出一座奶白泡沫火山，汤沫铺满天花板，像雪一样落下，人人头上顶起蓬松的泡沫爆炸头，满屋子浓得化不开的深海鲜香。泡沫哗啦灌进了吧台底下那只酒杯。窗外，塔顶的灯光忽然由白变成了金色，扫过雨幕。"
+   },
+   "changes": {
+    "positions": {},
+    "props": {
+     "pedal_pump": {
+      "state": "连环散架：发条崩断，鱼骨卡扣四散，胶布脱落，管头还歪插在副进气口上"
+     },
+     "jukebox_spring": {
+      "state": "崩断，卷成一团挂在平底锅上"
+     },
+     "fishbone_clasp": {
+      "state": "四散钉在墙板上"
+     },
+     "tube_cork": {
+      "state": "从阀门射出，撞响平底锅后滚到灶台底下"
+     },
+     "boiler_gauge": {
+      "at": "galley_kitchen",
+      "holder": "apu",
+      "state": "从表座上震脱，被阿噗抱在怀里，指针卡死在绿区"
+     },
+     "last_base_paste": {
+      "state": "锅里的汤全被冲进暗管喷走，只剩林胡椒手里那一盅"
+     },
+     "fake_vintage": {
+      "state": "杯子被汤沫灌满，满杯奶白泡沫"
+     },
+     "speaking_tube_mouth": {
+      "state": "胶布崩飞，喇叭口还在汩汩冒泡，蓄着第二波"
+     },
+     "salesman_watch": {
+      "holder": "raincoat_salesman",
+      "state": "已合上"
+     }
+    },
+    "facts_new": [
+     {
+      "id": "f_big_eruption",
+      "text": "传声管喷出泡沫火山，大厅全白，人人顶着泡沫爆炸头，胶布弹在灰雨衣脑门上，塔顶灯光变成金色。",
+      "known_by": [
+       "captain_hu",
+       "old_zhou",
+       "raincoat_salesman"
+      ]
+     },
+     {
+      "id": "f_kitchen_collapse",
+      "text": "打气筒连环散架，压力表震脱飞进阿噗怀里，指针卡在绿区，锅里的汤全没了。",
+      "known_by": [
+       "apu",
+       "chef_lin"
+      ]
+     },
+     {
+      "id": "f_golden_beam",
+      "text": "塔顶透镜被汤沫裹住，光束转金，香气扫遍港口，码头有人抬头嗅了嗅。",
+      "known_by": []
+     }
+    ],
+    "facts_learned": []
+   },
+   "seq": 45,
+   "scene_id": "s05"
+  },
+  {
+   "kind": "line",
+   "actor_id": "captain_hu",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "thought": "灯！塔顶的灯怎么变金了？汤窜上去糊了透镜？灯要是灭了，今晚雾里的船全得撞礁，这是老子唯一不能赌的东西。可评审脑门上还粘着胶布，老周眼睛瞪得溜圆，现在一慌就是生锈铁锚。先把笑焊回去，就说是最高潮，等这口气喘匀了再想办法摸上塔去看。",
+   "action": "顶着一头泡沫爆炸头猛地仰脸，死盯着还在汩汩冒泡的喇叭口，脸上的笑垮了半秒。左手拇指把怀表盖弹得咔哒、咔哒、咔哒停不下来，右手还端着那杯冒奶沫的假陈酿。随即一扭头，把笑重新焊死，冲灰雨衣和老周高高举起杯子。",
+   "dialogue": "塔顶的灯——（咔哒）……金了！海神收了汤魂，灯都给您镀了金！贵客，这就是敬海神的最高潮！",
+   "audience": "present",
+   "cover": "",
+   "cue": "你话音刚落，喇叭口就炸了：胶布啵地弹飞，正好打中灰雨衣的脑门。满屋子都是奶白汤沫，你头上顶着泡沫爆炸头，那杯假陈酿也被灌满了。你的第一反应不是看评审，而是猛地抬头盯着传声管喊『塔顶的灯——』。灯是你的底线，窗外那道光刚刚变了颜色。喊完马上把笑焊回脸上，对着评审和老周硬撑：这就是敬海神的最高潮。拇指要弹怀表。短，快，别解释。",
+   "attempt": null,
+   "seq": 46,
+   "scene_id": "s05"
+  },
+  {
+   "kind": "line",
+   "actor_id": "chef_lin",
+   "location": "galley_kitchen",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "galley_kitchen",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "thought": "嘣、咕——、锅空了，墙里铜管在往上蹿东西，门外还有爆响和尖叫。我手里这一盅就是全部，没有第二碗。外面肯定出大事了，评审还坐在那儿！谁动了我的锅炉？阿噗那破奶盖机，老抠门那句『皇家增压慢萃』，两个人合伙的。先护住汤，冲出去看清楚再算账。",
+   "action": "她猛地回头，看见空荡荡的锅和满墙乱钉的鱼骨卡扣，脸一下子白了。她把描金汤盅死死搂在胸口，用手肘护住盅口，汤勺咬在牙间又吐出来插回围裙。她瞪了阿噗怀里那块压力表一眼，转身一脚踹开弹簧门往大厅冲。",
+   "dialogue": "我的锅……空了？！阿噗，你和你的奶盖机给我等着！胡铁锚——！",
+   "audience": "present",
+   "cover": "",
+   "cue": "背后一声嘣，平底锅当啷乱响，锅炉『咕——』一声，锅里空了，铜管轰隆隆往上窜东西，门外传来一声闷爆。你双手捧着的那一盅，就是你的全部。踹开弹簧门冲进大厅，看见满屋全白。你第一个认定是老抠门偷偷动了锅炉省钱，冲他吼『胡铁锚！你根本没请铜匠！』等他狡辩完，你话赶话要说出『你们知不知道那是最后一——』，但绝对不能把『最后一份底膏』说完。护住汤盅，泡沫随时会糊过来。",
+   "attempt": null,
+   "move": {
+    "from": "galley_kitchen",
+    "to": "bistro_hall"
+   },
+   "seq": 47,
+   "scene_id": "s05"
+  },
+  {
+   "kind": "line",
+   "actor_id": "apu",
+   "location": "galley_kitchen",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "bistro_hall",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "thought": "指针是绿的！绿的！四号方案没输，是那个软木塞不争气，还有那锅……锅是自己想去大厅的吧？表就是铁证，抱着它冲出去，给老大作证、给自己作证，首席轮机长不能就这么飞了！",
+   "action": "一把搂紧怀里还在发烫的压力表，啪地推起糊满白雾的护目镜，看了一眼歪插在副进气口上的管头，又低头看看绿得发亮的指针，眨了眨眼，拔腿就追着林姐往弹簧门冲，围裙兜里叮当掉出一颗小螺母。",
+   "dialogue": "理论上……不应该往这边喷啊？——林姐等等！指针还是绿的！我有证据！",
+   "audience": "present",
+   "cover": "",
+   "cue": "压力表翻着跟头砸进你怀里，指针还卡在绿区正中。在你眼里，四号方案根本没失败，指针是绿的！抱着压力表跟着林姐冲进大厅，想邀功也想替老大作证。老大说『阀门本来就是好好的』，你要热血上头地抢着附和：『对！我早上拿大力钳擦它的时候还是好——』说到这里就断掉，千万别说完。你以为是软木塞的问题，你怀里的表就是你的证据。",
+   "attempt": null,
+   "move": {
+    "from": "galley_kitchen",
+    "to": "bistro_hall"
+   },
+   "seq": 48,
+   "scene_id": "s05"
+  },
+  {
+   "kind": "line",
+   "actor_id": "chef_lin",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "bistro_hall",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "bistro_hall",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "thought": "泡沫糊满天花板，评审脑门粘着胶布，老抠门顶着爆炸头还在傻笑举杯——那是我的汤！从传声管喷出来的！他根本没请铜匠，拿胶布糊了我的锅炉。怀里这一盅是全世界最后一碗，绝不能让任何人知道。稳住，大师架子，评审在看。",
+   "action": "她一脚踏进满地奶白泡沫，脚下一滑又硬生生站稳，描金汤盅死死搂在胸口，手肘护住盅口。目光扫过糊满泡沫的天花板、评审脑门上的胶布、顶着爆炸头举杯的胡铁锚，又落到还在汩汩冒泡的传声管喇叭口上。她一把抽出围裙里的长柄铜汤勺，在最近的圆桌桌沿砸出三短一长。",
+   "dialogue": "叮叮叮——铛！胡铁锚！你根本没请铜匠！胶布？你拿胶布糊我的锅炉？满天花板挂的是我三天三夜的汤！你们知不知道那是最后一——（猛地咬住嘴唇，挺直脊背，冲评审方向挤出学院派微笑，语速越来越快）……最后一道、一道开胃仪式！对，泡沫开场，先锋派！正菜在这儿，一滴没少！",
+   "audience": "present",
+   "cover": "",
+   "cue": "你冲进大厅：满屋奶白泡沫，天花板全糊了，评审脑门上粘着胶布，老抠门顶着爆炸头还在举杯傻笑。你锅里的汤就是从这根管子喷出来的，所以一定是他偷偷动了锅炉省钱。你死死搂着唯一那一盅，连名带姓吼他，第一句就揭他『你根本没请铜匠！』。话赶话之间你差点说出底膏的事，只能说到『你们知不知道那是最后一——』就硬生生打住，绝不能说完。评审就坐在旁边，越想端住大师架子，语速越快、越乱。",
+   "attempt": null,
+   "seq": 49,
+   "scene_id": "s05"
+  },
+  {
+   "kind": "line",
+   "actor_id": "captain_hu",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "bistro_hall",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "bistro_hall",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "thought": "小林当着评审和老周的面扒我底裤！十二枚银币、三枚零八个铜板，这几个字要是从她嘴里再蹦一个出来，金船锚就沉底了。先顶回去，请没请都得说请了，嘴比脑子快。塔顶那金灯还悬在我心口，可现在一步都挪不开。",
+   "action": "顶着一头泡沫爆炸头猛转身，左手拇指在怀表盖上『咔哒』狠弹一下，右手还高举着那杯冒奶沫的假陈酿，胸膛一挺，脸上的笑焊得死死的，额角那粒汗顺着泡沫滑了下来。",
+   "dialogue": "我请了——（咔哒）阀门本来就是好好的！",
+   "audience": "present",
+   "cover": "",
+   "cue": "小林当着评审和老周的面喊你没请铜匠，等于当众扒你的底。你本能先咔哒弹一下怀表，嘴比脑子快：『我请了——（咔哒）阀门本来就是好好的！』谎话自己绊自己也不能停，笑必须焊死。只说这一两句，别自己把话圆完，阿噗马上会接你的话。",
+   "attempt": null,
+   "seq": 50,
+   "scene_id": "s05"
+  },
+  {
+   "kind": "line",
+   "actor_id": "apu",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "bistro_hall",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "bistro_hall",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "thought": "老大说阀门本来好好的！对，这时候我得给他作证，首席轮机长就是要关键时刻站出来！表是绿的，铁证！林姐会信的，评审也会信的。",
+   "action": "一脚踩进泡沫里滑了半步，硬生生站稳，啪地推起糊满白雾的护目镜，双手把还在发烫的压力表高高举过头顶，绿指针对准全场转了一圈，围裙兜里叮当掉出一颗小螺母。",
+   "dialogue": "对！老大说得对！我早上拿大力钳擦它的时候还是好——……你们看！指针是绿的！绿的！",
+   "audience": "present",
+   "cover": "",
+   "cue": "老大说阀门本来好好的，你热血上头要替他作证，抱着绿指针压力表脱口而出：『对！我早上拿大力钳擦它的时候还是好——』说到『好』字就停，后半句卡在嘴边，自己还没意识到刚漏了什么。护目镜推一下，把表高高举给大家看。",
+   "attempt": null,
+   "seq": 51,
+   "scene_id": "s05"
+  },
+  {
+   "kind": "inject",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "bistro_hall",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "bistro_hall",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "truth": "传声管喇叭口蓄着的第二波泡沫『噗——』地整团喷出，不偏不倚同时糊住林胡椒、胡铁锚、阿噗三张正在抢话的嘴，三人各自那半句秘密全被闷成一串咕噜声，谁也没听清别人说了什么。阿噗头顶多挂了一圈海带。林胡椒怀里的描金汤盅被她手肘护着，盅盖上只落了一点沫，盅里的汤完好。",
+   "perceived": {
+    "bistro_hall": "喇叭口『噗——』地又喷出一大团奶白泡沫，正好糊在吵成一团的林大厨、胡老船长和小师父脸上，三张嘴同时只剩咕噜咕噜的冒泡声。小师父头顶挂上了一圈海带，手里还高举着那块绿指针的表。林大厨死死搂着那只描金汤盅。满屋深海鲜香又浓了一层。"
+   },
+   "changes": {
+    "positions": {},
+    "props": {
+     "speaking_tube_mouth": {
+      "state": "第二波喷完，喇叭口挂着滴答的汤沫，暂时安静"
+     }
+    },
+    "facts_new": [
+     {
+      "id": "f_second_wave",
+      "text": "第二波泡沫从喇叭口喷出，同时糊住了林胡椒、胡铁锚、阿噗的嘴，三人的半句秘密谁也没听清。",
+      "known_by": [
+       "captain_hu",
+       "chef_lin",
+       "apu",
+       "old_zhou",
+       "raincoat_salesman"
+      ]
+     }
+    ],
+    "facts_learned": []
+   },
+   "seq": 52,
+   "scene_id": "s05"
+  },
+  {
+   "kind": "line",
+   "actor_id": "old_zhou",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "bistro_hall",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "bistro_hall",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "thought": "天爷，这是正式开锅！彩排那一坨跟这比就是个小浪花。胶布崩飞正点在评审脑门，那叫海神盖章；塔灯都镀了金。小师父举着绿指针的表，头顶海带，那是给海神报压力的；林大厨满身泡沫还死护着汤盅，那是护住汤魂的根。这阵仗我回码头能吹到入土。杯里这层奶沫白捡的，一滴不能浪费。",
+   "action": "满头泡沫爆炸头，锡酒杯『啪嗒』磕在木碟上，猛拍大腿，倒吸一口长长的凉气。一手死死护住杯上的奶沫，另一只手哆嗦着先指小师父头顶的海带和那块高举的绿指针表，再指林大厨怀里搂得死紧的描金汤盅，眼眶发红。",
+   "dialogue": "嘶——神乎其技啊！老夫跑船四十年，没见过海神显灵这么大阵仗！小师父这一手叫『海带缠冠，青针报压』，林大厨这一手叫『怒涛不动，金盅锁魂』——海神亲手给灯镀金，这是认了本店的祖宗啊！",
+   "audience": "present",
+   "cover": "",
+   "cue": "你刚亲眼看完全过程：胡老船长一声『以风暴角之名——开汤！』，喇叭口先崩飞一圈胶布正中贵客脑门，接着泡沫火山铺满天花板，窗外塔顶的灯由白转金；林大厨、胡老船长、小师父刚冲到一块，第二团泡沫又『噗』地封住三张嘴，小师父头顶还挂了圈海带，高举着那块绿指针的表。你满头泡沫，杯里的麦芽水也成了奶沫。这是你四十年跑船都没见过的阵仗，一定是敬海神的最高潮。让锡杯『啪嗒』磕在碟上，猛拍大腿倒吸凉气，喊出『嘶——神乎其技啊！老夫跑船四十年，没见过海神显灵这么大阵仗！』再顺手用你的老舵手见识，把小师父举表、林大厨护盅这两个画面各封一个玄乎的名号。说完就收，不要提问。",
+   "attempt": null,
+   "seq": 53,
+   "scene_id": "s05"
+  },
+  {
+   "kind": "line",
+   "actor_id": "apu",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "bistro_hall",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "bistro_hall",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "thought": "刚才差点把大力钳说漏嘴了，还好泡沫糊住了嘴，没人听清！现在就靠这块表翻盘：全程绿区，铁证如山，喷成这样是锅炉自己想上楼，跟四号方案没关系。护目镜全是雾，那个灰乎乎、站得最稳的大个子肯定是老大，先给他看！",
+   "action": "吐出一口奶白泡沫，甩掉头顶半圈海带，啪地推起糊满白雾的护目镜。他踩着泡沫一溜小跑冲到大厅中央，双手把压力表直直怼到灰雨衣推销员鼻子底下。围裙兜里叮当掉出一颗小螺母和半块干贝，他也不低头看。",
+   "dialogue": "老大你看！全程绿区！一格都没掉过——这锅不是我炸的，是汤自己热血上头，要上楼给海神敬酒！",
+   "audience": "present",
+   "cover": "",
+   "cue": "喷发后死寂十秒，你顶着满头奶白泡沫，怀里紧紧抱着刚震脱的压力表，指针稳稳停在绿区。这是你洗清嫌疑的唯一证据：裂阀的事千万不能被林姐知道，现在只要证明锅炉『全程绿区』，喷成这样就不是你的锅！冲到大厅中央，把压力表高高举到灰雨衣贵客面前喊：『老大你看！全程绿区！』越理直气壮越好。推护目镜，兜里掉点东西，邀功要邀得热血上头。",
+   "attempt": null,
+   "seq": 54,
+   "scene_id": "s06"
+  },
+  {
+   "kind": "line",
+   "actor_id": "raincoat_salesman",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "bistro_hall",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "bistro_hall",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "thought": "表到点，指针在绿区，格子全对上了。顶棚漏雨已经记过。泡沫？条款里没这一项。签完就走，隔壁码头锅炉房还等着。",
+   "action": "面无表情地低头，透过脑门上垂下来的那条胶布对一眼压力表，又弹开银怀表盖核了核，啪地合上。从公文包里抽出免检回执，拧开钢笔沙沙签名，盖住滴着汤沫的吧台，『啪』一声拍下。",
+   "dialogue": "三分钟……绿区……按条款，合格。免检回执，一式一份。签收栏，船长。",
+   "audience": "present",
+   "cover": "",
+   "cue": "你满头泡沫，脑门上还粘着刚弹过来的胶布，但你只认表格。一个戴护目镜的水獭把压力表举到你面前，指针在绿区。对着你的银怀表核对：三分钟到点，绿区，按条款就是合格。面无表情地念出来：『三分钟……绿区……按条款，合格。』然后从公文包抽出免检回执，签字，『啪』一声拍在吧台上。整个大厅一片狼藉，你一个字都不评论：条款里没有『泡沫』这一项。",
+   "attempt": null,
+   "seq": 55,
+   "scene_id": "s06"
+  },
+  {
+   "kind": "line",
+   "actor_id": "raincoat_salesman",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "bistro_hall",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "bistro_hall",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "thought": "嘴角这团东西黏糊糊的，不体面。抹掉，找口酒冲一冲，签收完马上走。……等等。这是什么。条款里没有这一项。",
+   "action": "面无表情地用食指抹掉嘴角那团奶白汤沫，在雨衣袖口蹭了蹭。顺手端起吧台上那杯灌满奶沫的酒，抿了一口，准备咽下去冲味。下一秒整个人定住：钢笔停在半空，眉头没来得及皱，眼珠一动不动，脑门上那条胶布轻轻晃了一下。",
+   "dialogue": "这酸甜回甘……",
+   "audience": "present",
+   "cover": "",
+   "cue": "表签完了，流程走完，本该转身就走。但你嘴角黏着一团奶白汤沫，很不体面。用手指抹掉，顺手端起吧台上那杯被汤沫灌满的酒抿一口：只是想冲掉嘴里的怪味。结果这是你这辈子吃过最好吃的东西，比你签过的任何一份保单都让你动摇。整个人僵住，脱口而出半句『这酸甜回甘……』，然后卡住，你的风险评估系统当场死机。不要解释，也不要夸完，就僵在那儿。",
+   "attempt": null,
+   "seq": 56,
+   "scene_id": "s06"
+  },
+  {
+   "kind": "attempt",
+   "actor_id": "captain_hu",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "bistro_hall",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "bistro_hall",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "thought": "酸甜回甘？！醋是酸的，焦糖是甜的，这一口全尝出来了！再让他喝第二口，配方就写进黑皮本子了。先把杯子抢回来，嘴上找补成总督的口味。他刚说合格、要船长签字，赶紧签了把他的手占住，别让他再碰杯。老周就在旁边看着，笑不能垮。",
+   "action": "顶着一头泡沫爆炸头扑到吧台边，左手拇指把怀表盖弹得咔哒、咔哒、咔哒停不下来，右手连杯带沫从灰雨衣指缝里一把抽走，藏到身后。脸上的笑焊得死死的，冷汗顺着泡沫往下淌。他又空出一根手指，去够吧台上那支钢笔。",
+   "dialogue": "总督……总督的口味！想当年风暴角断了淡水，老总督拿……拿海水里泡的野苹果——（咔哒）不对，是陈年海葡萄！酿了三十年，酸那是海，甜那是……海神的眼泪！第二口要折寿的！签字是吧？船长来，船长来！",
+   "audience": "present",
+   "cover": "",
+   "cue": "他抿了那杯『总督陈酿』！苹果醋兑焦糖！你亲耳听见他说『酸甜回甘』：醋是酸的，焦糖是甜的，评审一口就尝出了配方！拇指在怀表盖上停不下来，咔哒咔哒咔哒。脸上还要焊死传奇船长的笑，满头冷汗强行圆：『总督……总督的口味！』再顺嘴编半句航海典故往回找补，越说越心虚，越编越绊自己。老周就在旁边看着，绝不能露怯。",
+   "attempt": {
+    "summary": "从评审手里抢走那杯假陈酿，不让他喝第二口，同时抓起钢笔去签那张回执",
+    "target": "灰雨衣推销员手里的酒杯和吧台上的钢笔"
+   },
+   "seq": 57,
+   "scene_id": "s06"
+  },
+  {
+   "kind": "outcome",
+   "actor_id": "captain_hu",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "bistro_hall",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "bistro_hall",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "verdict": "partial",
+   "rule_ids": [],
+   "truth": "老胡成功把那杯泡沫陈酿从推销员指缝里抽走藏到身后，推销员没能喝第二口。但钢笔是推销员自己的，回执由他这个查勘方签发，根本不需要老胡签字：老胡的手指刚碰到笔杆，推销员就条件反射地把笔抽回，插进胸袋，又把已签好的免检回执往吧台中央推了推。老胡脱口而出的『海水里泡的野苹果』离苹果醋只差一步，推销员完全没往心里去。他此刻满脑子都是嘴里那口汤的余味，以及自己的风险判断为什么动摇了。他正僵着，嘴唇发抖，离夺门而逃只差一句话。",
+   "perceived": {
+    "bistro_hall": "胡老船长顶着泡沫爆炸头扑到吧台前，怀表盖咔哒咔哒响个不停，一把把那杯满是奶白泡沫的陈酿从灰雨衣手里抽走，背到身后。他满脸冷汗，笑容却纹丝不动，嘴里滔滔不绝：先说是『野苹果』，又改口成『陈年海葡萄』，酸的是海，甜的是海神的眼泪，喝第二口要折寿。他伸手去够吧台上的钢笔，灰雨衣先一步把笔抽回来插进胸袋，手指在那张已经签好字的回执上按了按，推到吧台中央。灰雨衣的手还悬在半空，像刚才那只杯子还在手里一样。他盯着自己的指尖，喉结上下滚了一下，嘴唇在发抖，一个字也没说。"
+   },
+   "changes": {
+    "positions": {},
+    "props": {
+     "fake_vintage": {
+      "at": "bistro_hall",
+      "holder": "captain_hu",
+      "state": "被老胡藏在身后，满杯奶白泡沫，杯沿缺了推销员抿过的一口"
+     },
+     "pocket_watch": {
+      "at": "bistro_hall",
+      "holder": "captain_hu",
+      "state": "表盖被拇指连弹，咔哒声停不下来"
+     },
+     "exemption_receipt": {
+      "at": "bistro_hall",
+      "holder": null,
+      "state": "已签字，平放在吧台中央，『免检』二字朝上"
+     }
+    },
+    "facts_new": [
+     {
+      "id": "f_hu_snatched_cup",
+      "text": "老胡把陈酿从灰雨衣手里抢走藏在身后，嘴上先说『野苹果』，又改口成『陈年海葡萄』，还说第二口要折寿。",
+      "known_by": [
+       "captain_hu",
+       "old_zhou",
+       "raincoat_salesman"
+      ]
+     },
+     {
+      "id": "f_pen_withdrawn",
+      "text": "老胡伸手去拿钢笔，灰雨衣先把笔抽回插进胸袋，把签好的回执推到吧台中央，不需要老胡签字。",
+      "known_by": [
+       "captain_hu",
+       "old_zhou",
+       "raincoat_salesman"
+      ]
+     },
+     {
+      "id": "f_salesman_shaken",
+      "text": "推销员满脑子都是那口汤的余味，根本没注意老胡说漏的『野苹果』，正因为自己的风险判断被一口汤动摇而方寸大乱。",
+      "known_by": [
+       "raincoat_salesman"
+      ]
+     }
+    ],
+    "facts_learned": []
+   },
+   "seq": 58,
+   "scene_id": "s06"
+  },
+  {
+   "kind": "attempt",
+   "actor_id": "raincoat_salesman",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "bistro_hall",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "bistro_hall",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "bistro_hall"
+   },
+   "thought": "二十年……二十年没有一样东西能让我的笔停下来。那口东西是什么？哪一栏都填不进去。表格签了，流程走完了，必须走，现在就走，再尝一口我这本子就废了。",
+   "action": "悬着的手猛地缩回，攥成拳。他一把合上公文包，咔嗒扣死，银怀表塞进雨衣口袋，脑门上那条胶布也不摘，起身时高脚凳被带得晃了一下。他盯着地板上的泡沫，大步走向大门，一眼没回头。",
+   "dialogue": "这……这风险……这不在条款里……",
+   "audience": "present",
+   "cover": "",
+   "cue": "你的手还悬在半空，舌头上那口东西还在回味。这不在任何条款里，你的风险判断二十年没动摇过，现在却被一口不知道是什么的东西撬开了缝，再待一秒你就要失态。结巴出一句『这……这风险……这不在条款里……』，抓起公文包冲进暴雨，用力摔上大门，一眼都别回头。",
+   "attempt": {
+    "summary": "抓起公文包冲出大门进入暴雨，用力摔上门",
+    "target": "大门"
+   },
+   "seq": 59,
+   "scene_id": "s06"
+  },
+  {
+   "kind": "outcome",
+   "actor_id": "raincoat_salesman",
+   "location": "offstage",
+   "positions": {
+    "apu": "bistro_hall",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "bistro_hall",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "verdict": "success",
+   "rule_ids": [],
+   "truth": "推销员被那一口『陈酿兑浓汤』的余味彻底打乱了风险判断，又羞于承认，只想尽快离开。他没摘脑门上的胶布，扣好公文包、揣起银怀表，冲进暴雨，反手用力摔上大门。门板一震，松垮挂绳上的翻转木招牌啪嗒翻了个面，朝外那面变成『今日打烊』。屋里没有一个人往门口看，都盯着吧台上那张回执，或者盯着天花板。推销员没有说出自己的身份，所以谁也不知道他是卖保险的。",
+   "perceived": {
+    "bistro_hall": "灰雨衣男人那只悬在半空的手猛地攥成拳头缩了回去。他咔嗒一声扣死公文包，把银怀表塞进雨衣口袋，脑门上还贴着那条胶布。起身时高脚凳被带得晃了一下。他低头盯着满地泡沫，结结巴巴丢下一句『这……这风险……这不在条款里……』，一眼没回头，大步冲进门外的暴雨。大门『砰』地摔上，震得吧台上的锡杯一跳，门框上的雨水和泡沫一起簌簌往下掉。门后似乎还有一声轻轻的木头啪嗒响，被雨声盖住了。吧台中央只剩那张签好的回执，『免检』两个字朝上。"
+   },
+   "changes": {
+    "positions": {
+     "raincoat_salesman": "offstage"
+    },
+    "props": {
+     "door_sign": {
+      "name": "门口翻转木招牌",
+      "at": "bistro_hall",
+      "holder": null,
+      "state": "被摔门震翻了个面，朝外一面写着『今日打烊』，挂绳更松，谁都没注意到"
+     },
+     "salesman_watch": {
+      "name": "推销员的银怀表",
+      "at": "offstage",
+      "holder": "raincoat_salesman",
+      "state": "塞在雨衣口袋里，随主人消失在雨夜"
+     },
+     "duct_tape": {
+      "name": "老胡的万能胶布",
+      "at": "offstage",
+      "holder": "raincoat_salesman",
+      "state": "一截还贴在推销员脑门上，被带出门外"
+     }
+    },
+    "facts_new": [
+     {
+      "id": "f_salesman_fled",
+      "text": "灰雨衣男人留下一句『这风险……这不在条款里……』，抓起公文包冲进暴雨，大门被他用力摔上。",
+      "known_by": [
+       "captain_hu",
+       "chef_lin",
+       "apu",
+       "old_zhou"
+      ]
+     },
+     {
+      "id": "f_sign_flipped_closed",
+      "text": "摔门的震动让门口招牌翻了面，朝外的一面变成『今日打烊』。",
+      "known_by": []
+     },
+     {
+      "id": "f_receipt_left",
+      "text": "吧台中央留下一张已签字的回执，『免检』二字朝上，签字人已经离开。",
+      "known_by": [
+       "captain_hu",
+       "chef_lin",
+       "apu",
+       "old_zhou"
+      ]
+     }
+    ],
+    "facts_learned": []
+   },
+   "seq": 60,
+   "scene_id": "s06"
+  },
+  {
+   "kind": "line",
+   "actor_id": "captain_hu",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "bistro_hall",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "bistro_hall",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "thought": "免检……免检！金船锚评审连评都懒得评，直接把咱们免了！他临走那句酸甜回甘，苹果醋兑焦糖八成全尝出来了，黑皮本子上准写着生锈铁锚。全雾港水手明天就要拿我下酒，赎大帆船的梦算是彻底沉了。老周就坐在旁边，酒的事一个字都不能漏。",
+   "action": "顶着一头泡沫爆炸头，一把抓起吧台中央的回执凑到鼻尖，眯眼盯着那两个字。左手拇指把怀表盖弹得咔哒、咔哒、咔哒越弹越急，脸上焊死的笑一寸一寸往下塌。他慢慢扭头，先看林胡椒，再看阿噗，回执在手里抖个不停。",
+   "dialogue": "免……免检。（咔哒）免——检……他连评都不评了，直接把咱们给免了！",
+   "audience": "present",
+   "cover": "",
+   "cue": "评审摔门走了，吧台中央那张签好字的回执『免检』二字朝上。你一把抓起来，凑到眼前念出『免检』两个字，声音越念越虚。在你看来，这等于金船锚评审直接免了本店的评审资格；他走前那句『酸甜回甘』更像是连苹果醋兑焦糖都尝出来了。怀表盖再咔哒几下，跟林大厨、阿噗对一眼，三个人一起抱头喊出：『完了——生锈铁锚！』注意老周就坐在旁边，你的笑可以崩，但别说出酒是假的。",
+   "attempt": null,
+   "seq": 61,
+   "scene_id": "s06"
+  },
+  {
+   "kind": "line",
+   "actor_id": "chef_lin",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "bistro_hall",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "bistro_hall",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "thought": "免检？连尝都不尝就走了，学院派的最高羞辱！他喝了一口泡沫就说『酸甜回甘』，那是我的汤！他尝到了，然后跑了，这就是判决。天花板上滴下来的是我最后一口底膏，三天三夜全挂在上面。这事死也不能让老抠门和小捣蛋鬼知道，他们知道了我就再也抬不起头了。",
+   "action": "她一把从胡铁锚手里抢过回执，鼻尖几乎贴上那两个字，脸色从白转青，描金汤盅还死死搂在胸口。她猛地抬头，一滴奶白汤沫正从天花板落下，啪地砸在她眉心。她僵住，喉咙一紧，抽出长柄铜汤勺在吧台沿上胡乱砸了一串，不是三短一长，节奏全乱了。",
+   "dialogue": "完了，生锈铁锚！他尝了一口，说酸甜回甘，然后跑了！……看什么看？我的后厨只有艺术，没有凑合！底料我、我还有的是！阿噗，去把门打开，把人给我追回来！",
+   "audience": "present",
+   "cover": "",
+   "cue": "『完了——生锈铁锚！』一喊完，你抬头看见天花板在往下滴汤。那是你今晚唯一的一锅，最后一份底膏全在上面。这件事打死也不能让胡老板和阿噗知道。你咬着牙，用你的口癖硬撑排面：『我的后厨只有艺术，没有凑合……底料我、我还有的是！』说到一半嘴硬得发颤，可以拿汤勺乱敲点什么来掩饰。别解释，别认错。",
+   "attempt": null,
+   "seq": 62,
+   "scene_id": "s06"
+  },
+  {
+   "kind": "line",
+   "actor_id": "old_zhou",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "bistro_hall",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "bistro_hall",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "thought": "三个人哭丧着脸，外行！评审尝了一口就嘴唇发抖、钢笔都停了，那是被绝学镇住了魂。『免检』——免的是检验，意思是这店不用他评，他评不起！连指南都管不了的店，这不就是金船锚之上？杯里这口奶沫白捡的，今晚我是见证人，回码头头一个吹。",
+   "action": "满头泡沫爆炸头，锡酒杯『啪嗒』磕在木碟上，猛拍大腿，倒吸一口长长的凉气，把糊满泡沫的麦芽水高高举起，冲着还在摇晃的大门和吧台上那张回执来回指。",
+   "dialogue": "嘶——评审被吓跑了！胡老船长这一招，连指南都不敢打分啊！『免检』——这是认栽了，外行看热闹，这叫“不在条款里”的店！",
+   "audience": "present",
+   "cover": "",
+   "cue": "你从头看到尾：灰雨衣评审抿了一口胡老船长的总督陈酿，整个人僵住，说了句『这风险不在条款里』，然后头也不回地逃进雨里。他们三个在抱头哀嚎，你却觉得这是天大的喜事：评审是被绝学震住，不敢久留。锡杯『啪嗒』磕在木碟上，猛拍大腿，倒吸一口凉气，举起糊满泡沫的麦芽水，用你的捧哏腔说：『嘶——评审被吓跑了！胡老船长这一招，连指南都不敢打分啊！』只回应这一下就够了，不要长篇。",
+   "attempt": null,
+   "seq": 63,
+   "scene_id": "s06"
+  },
+  {
+   "kind": "line",
+   "actor_id": "apu",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "bistro_hall",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "bistro_hall",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "thought": "林姐让我去追人……可老大和林姐的脸都塌了，生锈铁锚？那是全港笑柄啊！可表明明是绿的，一格都没掉！不对劲，但表是我唯一的证据，死也不能撒手。阀门？什么阀门，我什么都没说过。",
+   "action": "刚迈半步又定住，扭头看见老大和林姐塌下去的脸，和他们对视一眼，三人同时抱头。他一手抱头一手死死把压力表夹在胳肢窝，顶着满头泡沫原地蹦起来大喊，喊完无辜地眨眨眼，低头盯着怀里的绿指针，围裙兜里叮当掉出半块干贝。",
+   "dialogue": "完了——生锈铁锚！……理论上，绿区不应该是这个结局啊？",
+   "audience": "present",
+   "cover": "",
+   "cue": "你抱着那块全程绿区的压力表，刚刚还觉得自己铁证如山。现在船长念出『免检』，林姐喊『生锈铁锚』，周爷爷却在拍大腿叫好，你的脑子转不过来了。林姐命令你去开门追人，可你一扭头先看见老大和林姐的脸都塌了。这一拍你不出门，就站在原地。你和他们对视一眼，三个人同时抱头，你跟着大喊『完了——生锈铁锚！』。喊完再顶着泡沫无辜地眨眨眼，低头看怀里的表，嘀咕一句类似『理论上……绿区不应该是这个结局啊？』。最后你依然要死死护住这块表，绝不提阀门的事。只演一个动作加一两句话，短促一点。",
+   "attempt": null,
+   "seq": 64,
+   "scene_id": "s06"
+  },
+  {
+   "kind": "line",
+   "actor_id": "apu",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "bistro_hall",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "bistro_hall",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "thought": "首席轮机长的头衔还没落实，得赶紧表现，干活要比谁都卖力。表千万不能撒手，那是我的功劳证据。阀门的事……刚才泡沫糊住了嘴，没人听清，不提不提。喇叭口还敞着，那是我拔的塞子。塞子刚才飞上天花板了，八成滚到灶台底下去了，摸回来塞上，收尾工程就算圆满！",
+   "action": "顶着往下滴泡沫的爆炸头，一手把压力表死死夹在胳肢窝，一手抓抹布猛擦4号桌。一弯腰，围裙兜里叮里咣啷掉出一把小扳手和半块干贝。他手忙脚乱单手去捡，干贝滑进泡沫里捞了两回才捞着，硬塞回兜。抬头瞥见立柱上黑洞洞的喇叭口，眼睛一亮，啪地推起护目镜，转身就往弹簧门冲，肩膀把门顶得嘭嘭响。",
+   "dialogue": "等等！还差最后一道收尾工序！船长，林姐，三十秒，我去取回镇店法器！",
+   "audience": "present",
+   "cover": "",
+   "cue": "雨停了，深夜打烊。你顶着还在往下滴的泡沫爆炸头，怀里死死抱着那块指针卡在绿区的压力表（这是你的功劳证据），全员在擦桌子。你心里有鬼：阀门是你拧裂的，首席轮机长头衔还没正式落实，得表现！弯腰擦桌时围裙兜里叮里咣啷掉出小扳手和半块干贝，你手忙脚乱地捡。然后你想起传声管喇叭口还敞着：钻回后厨从灶台底下摸出那个软木塞，冲回大厅，『啵』一声塞回喇叭口，像完成一项机甲工程似地宣布收尾。动作要大、要元气，别解释今晚发生过什么。",
+   "attempt": null,
+   "move": {
+    "from": "bistro_hall",
+    "to": "galley_kitchen"
+   },
+   "seq": 65,
+   "scene_id": "s07"
+  },
+  {
+   "kind": "line",
+   "actor_id": "captain_hu",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "bistro_hall",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "thought": "等等……免检，免检！他没说生锈铁锚，他签的是免检！官方盖章说锅炉不用检、不用修，那十二枚银币就省下了，账上三枚零八个铜板一个都不用动。今晚泡沫喷了满屋，老周说是神迹，评审吓跑了还给了张免检，这哪是赔，这是大赚！小林要是呛我，就说那是上一秒的船长。回头把这张纸贴到裂阀上，比铜匠的手艺还硬气。",
+   "action": "一手拿抹布有一下没一下地擦着吧台上的汤沫，眼睛却死死钉住吧台中央那张回执。左手拇指弹怀表盖：咔哒、咔哒、咔哒，三下之后突然停住。塌了半晚上的脸一点一点重新撑起来，眼珠子放光，抹布往肩上一甩，啪地把回执按在掌心，冲林胡椒高高举起。",
+   "dialogue": "免……检。免检！小林，你看清楚，这是官方认证：咱这锅炉压根不用修！评审一口没尝完就给盖了章，这是全雾港头一份的免死金牌！",
+   "audience": "present",
+   "cover": "",
+   "cue": "你一边用抹布擦吧台，一边盯着吧台中央那张已签字的『免检』回执，刚才还在心里哀嚎完了、要上生锈铁锚黑榜了。账上就3枚银币零8个铜板，请铜匠要十二枚。拇指弹怀表盖：咔哒、咔哒、咔哒——三下，眼睛忽然一亮，把『免检』转念成天大的好消息：『免……检。免检！小林，这意思是咱这锅炉官方认证，不用修了！』林胡椒要是呛你，你就脸不红心不跳地回『那是上一秒的船长』。然后你要攥着回执往后厨走，准备拿胶布把它贴在裂阀上当执照——一分钱都不掏。",
+   "attempt": null,
+   "seq": 66,
+   "scene_id": "s07"
+  },
+  {
+   "kind": "line",
+   "actor_id": "chef_lin",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "bistro_hall",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "thought": "老抠门翻脸比翻锅还快。下一句他准要说『那就再熬一锅等下一个评审』，柜子最深处那只空罐子要是被翻出来，我就完了。先抢话头，架子端足，把这事堵死。",
+   "action": "顶着一头还在往下滴汤沫的爆炸头，长柄铜汤勺仍攥在手里没放下，冷冷斜了一眼他举得高高的回执，勺头往吧台沿上一敲，只敲了一下就停住。另一只手把描金汤盅往胸口又搂紧了些。",
+   "dialogue": "上一秒你还在哭生锈铁锚。……少给我拿张破纸当圣旨。我的后厨有的是，轮不到你来操心下一锅！",
+   "audience": "present",
+   "cover": "",
+   "cue": "你顶着一头还在往下滴的汤沫爆炸头，看着老抠门把那张纸举得跟圣旨一样。半小时前他还在吧台后面哀嚎要上生锈铁锚黑榜。冷冷呛他一句，原话就是：『上一秒你还在哭生锈铁锚。』手里的汤勺先别放下。你心里最怕他接下来说『那就再熬一锅给下一个评审』，所以嘴上要抢先端足主厨的架子，比如说一句『我的后厨有的是』之类的硬话。底膏的事一个字都不许漏。",
+   "attempt": null,
+   "seq": 67,
+   "scene_id": "s07"
+  },
+  {
+   "kind": "line",
+   "actor_id": "captain_hu",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "bistro_hall",
+    "chef_lin": "bistro_hall",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "thought": "上一秒哭，这一秒赚，船长的脸跟风向一样说转就转。这张纸是官方盖章，锅炉不用检、不用修，十二枚银币省了，账上那三枚零八个铜板一个都不用动。现在下舱，当着臭小子的面把它贴到裂阀上，从此谁再提铜匠，我就拿圣旨堵他的嘴。",
+   "action": "把回执往胸口一拍，抹布往肩上一甩，左手拇指咔哒弹了一下就收住，脸上的笑重新焊死，大步跨过满地泡沫，用肩膀去顶后厨的弹簧门。",
+   "dialogue": "那是上一秒的船长，小林。这一秒的船长手里攥着官方认证，下舱挂旗去喽！",
+   "audience": "present",
+   "cover": "",
+   "cue": "小林在呛你。面不改色，整句接住：『那是上一秒的船长。』然后把回执当执照用：你知道后厨那个裂开的减压阀，贴上这张『官方认证』，就省下十二枚银币。抓起吧台上剩下的胶布，大摇大摆进后厨，当着阿噗的面把免检回执啪地贴在裂阀上，再编一个响亮的航海名头给它，比如『挂旗执照』之类。一枚铜板都不许掏。",
+   "attempt": null,
+   "move": {
+    "from": "bistro_hall",
+    "to": "galley_kitchen"
+   },
+   "seq": 68,
+   "scene_id": "s07"
+  },
+  {
+   "kind": "attempt",
+   "actor_id": "captain_hu",
+   "location": "galley_kitchen",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "galley_kitchen",
+    "chef_lin": "bistro_hall",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "thought": "免检，官方钢印，锅炉不用修，十二枚银币一个都不用出，账上那三枚零八个铜板也不用动。臭小子兜里还揣着我传给他的那半卷胶布，要过来，把这张纸往裂阀上一贴，以后谁再提修锅炉，我就指着这张纸说话。他亲眼看着贴上去，往后修锅炉这件事就有人替我扛了。",
+   "action": "一手把回执高举过头，另一只手朝阿噗摊开掌心勾了勾手指，下巴一扬，冲着还在嘶嘶冒气的减压铜阀。左手拇指在怀表盖上咔哒一下，脸上的笑焊得死死的。",
+   "dialogue": "首席轮机长，战备物资，呈上来！今晚这口锅要挂上官方钢印，这张纸贴上去，比什么手艺都硬！",
+   "audience": "present",
+   "cover": "",
+   "cue": "你已经下到后厨，裂阀就在眼前，还在嘶嘶冒气。回执攥在手里，可你的胶布刚才被泡沫冲没了。臭小子兜里还揣着你亲手授的那半卷『船长万能战备物资』，管他要来，当着他的面把回执啪地贴在裂阀上，像挂执照、升国旗一样隆重。全程一枚铜板都不许提，『铜匠』两个字更不许出口。可以咔哒弹一下怀表，再把这张纸吹成比铜匠手艺还硬的官方钢印。台词要短，你人还留在后厨。",
+   "attempt": {
+    "summary": "向阿噗讨回那半卷胶布，准备把免检回执贴在还在漏气的裂阀上",
+    "target": "阿噗"
+   },
+   "seq": 69,
+   "scene_id": "s07"
+  },
+  {
+   "kind": "outcome",
+   "actor_id": "captain_hu",
+   "location": "galley_kitchen",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "galley_kitchen",
+    "chef_lin": "bistro_hall",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "verdict": "partial",
+   "rule_ids": [],
+   "truth": "老胡从吧台抄起免检回执，带进后厨高高举起，伸手向阿噗讨要胶布。阿噗围裙兜里还有那半卷胶布，但要等阿噗自己掏出来交上去，现在还没到老胡手里。减压阀裂口一直在嘶嘶漏气，回执下角被气流掀得一翘一翘。老胡其实没细看回执，那是锅炉保险的免检回执，不是维修执照。阀门依然开裂，什么都没修好。",
+   "perceived": {
+    "galley_kitchen": "老胡一手把那张签了字的回执举过头顶，另一只手朝阿噗勾手指。他扬着下巴冲减压阀，大声讨要『战备物资』，说要给这口锅挂上官方钢印。他左手拇指咔哒弹了一下怀表盖，脸上的笑一动不动。减压阀还在嘶嘶冒气，吹得回执下角一下下往上翘。阿噗鼓鼓的围裙兜里露出半卷胶布的边。"
+   },
+   "changes": {
+    "positions": {},
+    "props": {
+     "exemption_receipt": {
+      "at": "galley_kitchen",
+      "holder": "captain_hu",
+      "state": "被老胡高举过头，『免检』二字朝外，下角被减压阀漏出的气吹得一翘一翘"
+     },
+     "pocket_watch": {
+      "at": "galley_kitchen",
+      "holder": "captain_hu",
+      "state": "表盖刚被拇指咔哒弹了一下"
+     }
+    },
+    "facts_new": [
+     {
+      "id": "f_hu_wants_receipt_on_valve",
+      "text": "老胡当着阿噗的面讨要胶布，宣布要把免检回执贴在裂阀上，当作『官方钢印』。",
+      "known_by": [
+       "captain_hu",
+       "apu"
+      ]
+     },
+     {
+      "id": "f_apu_holds_tape_remnant",
+      "text": "阿噗围裙兜里还揣着老胡授给他的半卷胶布。",
+      "known_by": [
+       "apu",
+       "captain_hu"
+      ]
+     }
+    ],
+    "facts_learned": []
+   },
+   "seq": 70,
+   "scene_id": "s07"
+  },
+  {
+   "kind": "attempt",
+   "actor_id": "apu",
+   "location": "galley_kitchen",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "galley_kitchen",
+    "chef_lin": "bistro_hall",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "thought": "首席轮机长！老大当面叫的，这一秒必须交接得像升旗一样隆重。胶布交出去，表夹死不能掉。然后马上趴下把软木塞摸回来，眼睛千万别往那个阀上瞟，大力钳的事烂在肚子里。",
+   "action": "啪地立正，胳肢窝死死夹住压力表，单手从围裙兜里掏出半卷胶布，换成双手高举过头，郑重地一步一顿走到胡铁锚跟前，弯腰九十度呈上。兜里叮当掉出一颗小螺母。交完立刻转身扑倒，肚皮贴地，一只胳膊伸进灶台底下乱摸，眼睛只盯着地面。",
+   "dialogue": "首席轮机长阿噗，战备物资交接！老大，钢印您来盖——收尾工序，我来！",
+   "audience": "present",
+   "cover": "",
+   "cue": "船长当着你的面喊你『首席轮机长』讨战备物资，这是头衔落实的关键一秒！双手把那半卷胶布从兜里掏出来，像交接军旗一样隆重呈上，胳肢窝里的压力表绝不能掉。交完立刻趴下去，从灶台底下把那颗软木塞摸出来，这是你的『收尾工序』。阀门裂口是你拧的这件事，一个字都不许漏，眼神别往阀门上多停。动作要快、要有仪式感，台词短，热血。",
+   "attempt": {
+    "summary": "趴在地上伸手到灶台底下摸那颗软木塞",
+    "target": "传声管软木塞"
+   },
+   "seq": 71,
+   "scene_id": "s07"
+  },
+  {
+   "kind": "outcome",
+   "actor_id": "apu",
+   "location": "galley_kitchen",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "galley_kitchen",
+    "chef_lin": "bistro_hall",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "verdict": "success",
+   "rule_ids": [],
+   "truth": "阿噗双手把半卷胶布呈给胡铁锚，老胡接住了。阿噗胳肢窝里仍死死夹着压力表，兜里掉出一颗小螺母，在地板上滚了两圈。他扑倒在地，胳膊伸进灶台底下一通乱摸，指尖碰到那颗被阀门射飞、沾着汤沫的传声管软木塞，把它抠了出来攥在手里。全程他的眼睛都没往减压阀那边看。减压阀的裂口还在，阀口少了木塞，正在细细地嘶嘶漏气。锅里已经空了，这一点没有再引发什么动静。",
+   "perceived": {
+    "galley_kitchen": "阿噗啪地立正，胳肢窝夹着压力表，像升旗一样双手高举半卷胶布，一步一顿走到老胡跟前，弯腰九十度呈上，喊着『首席轮机长阿噗，战备物资交接！』。他兜里叮当掉出一颗小螺母。交完胶布，他一个猛扑趴到地上，半条胳膊伸进灶台底下乱摸，摸了一阵，举起一颗湿漉漉、挂着奶白汤沫的软木塞。减压阀那边一直有细细的嘶嘶漏气声。"
+   },
+   "changes": {
+    "positions": {},
+    "props": {
+     "duct_tape_remnant": {
+      "name": "阿噗上交的半卷胶布",
+      "at": "galley_kitchen",
+      "holder": "captain_hu",
+      "state": "被郑重呈到老胡手里，胶面还粘着一点围裙线头"
+     },
+     "tube_cork": {
+      "name": "传声管软木塞",
+      "at": "galley_kitchen",
+      "holder": "apu",
+      "state": "从灶台底下摸出来，攥在阿噗手里，湿漉漉地挂着汤沫，还没塞回大厅的喇叭口"
+     },
+     "boiler_gauge": {
+      "name": "锅炉压力表",
+      "at": "galley_kitchen",
+      "holder": "apu",
+      "state": "仍被阿噗夹在胳肢窝下，指针卡死在绿区"
+     },
+     "relief_valve": {
+      "name": "『怒海二号』减压铜阀",
+      "at": "galley_kitchen",
+      "holder": null,
+      "state": "阀口没了木塞，裂口仍在，细细地嘶嘶漏气"
+     },
+     "small_nut": {
+      "name": "阿噗掉落的小螺母",
+      "at": "galley_kitchen",
+      "holder": null,
+      "state": "滚在后厨地板上"
+     }
+    },
+    "facts_new": [
+     {
+      "id": "f_tape_handed_over",
+      "text": "阿噗把半卷胶布双手呈给老胡，老胡现在拿着胶布。",
+      "known_by": [
+       "apu",
+       "captain_hu"
+      ]
+     },
+     {
+      "id": "f_cork_recovered",
+      "text": "阿噗从灶台底下摸回了传声管软木塞，攥在手里。",
+      "known_by": [
+       "apu",
+       "captain_hu"
+      ]
+     }
+    ],
+    "facts_learned": []
+   },
+   "seq": 72,
+   "scene_id": "s07"
+  },
+  {
+   "kind": "attempt",
+   "actor_id": "captain_hu",
+   "location": "galley_kitchen",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "galley_kitchen",
+    "chef_lin": "bistro_hall",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "thought": "胶布到手，纸也到手，裂阀就在眼前。当着臭小子的面贴上去，挂旗一样隆重，再起个名号，以后谁提铜匠我就指着它。下角还在翘？多缠两圈，翘就是风在给它敬礼，漏？我听不见。十二枚银币，揣兜里了。",
+   "action": "把那杯假陈酿往灶台上一搁，左手拇指咔哒弹了一下怀表盖就合上揣兜，双手捧起回执，冲减压阀立正鞠了一躬，把纸啪地拍在嘶嘶冒气的裂口上，扯开胶布绕着阀体一圈、两圈、三圈死缠，下角一翘就再补一圈，缠完退后一步，冲它敬了个歪歪扭扭的水手礼，脸上的笑焊得纹丝不动。",
+   "dialogue": "首席轮机长，立正！从今晚起，这口阀就叫『雾港总督免检御阀』！（啪地按实）嘶嘶声？那是它在唱国歌。往后谁再敢提『铜匠』俩字，先冲这道圣旨磕三个头！",
+   "audience": "present",
+   "cover": "",
+   "cue": "胶布已经到你手里了，裂阀就在眼前嘶嘶冒气。现在当着臭小子的面，用胶布把这张『免检』回执端端正正贴在裂缝减压阀上。贴的时候要像挂船旗一样隆重，最好再顺手给它起个响亮的名号，让以后谁再提『铜匠』两个字都张不开嘴。回执下角还在被漏气吹得一翘一翘的，你就多缠两圈，绝不承认它还在漏。省下的十二枚银币，就是你今晚的战利品。",
+   "attempt": {
+    "summary": "用胶布把免检回执缠贴在裂开漏气的减压阀上，想让它看起来不漏了",
+    "target": "『怒海二号』减压铜阀"
+   },
+   "seq": 73,
+   "scene_id": "s07"
+  },
+  {
+   "kind": "outcome",
+   "actor_id": "captain_hu",
+   "location": "galley_kitchen",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "galley_kitchen",
+    "chef_lin": "bistro_hall",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "verdict": "partial",
+   "rule_ids": [
+    "rule_stingy_substitute"
+   ],
+   "truth": "胶布把免检回执三圈半死死缠在裂开的减压阀上，纸面被蒸汽熏得半透明，暂时压住了裂口，嘶嘶声变成断断续续的细哨音。裂缝一点没补上，阀门仍在慢漏，汽从胶布缝里一丝丝渗出来。按铁公鸡平替定律，眼下看着凑合，阀门实际没修。回执上『免检』二字朝外，正好贴成一枚『执照』。",
+   "perceived": {
+    "galley_kitchen": "老胡朝减压阀鞠了一躬，把『免检』回执啪地拍上去，用胶布绕了三圈又补了半圈，缠成一个鼓鼓的纸胶布疙瘩，『免检』两个字端端正正朝外。原来的嘶嘶声变成时有时无的细哨音，胶布缝里偶尔钻出一缕白汽，把纸角吹得轻轻颤。老胡退后一步，敬了个歪扭的水手礼。"
+   },
+   "changes": {
+    "positions": {},
+    "props": {
+     "relief_valve": {
+      "state": "裂口被免检回执加胶布缠了三圈半，嘶嘶声变成断续细哨音，胶布缝里仍渗着细汽，裂缝原封未修"
+     },
+     "exemption_receipt": {
+      "at": "galley_kitchen",
+      "holder": null,
+      "state": "被胶布缠贴在减压阀上，『免检』二字朝外，纸面被蒸汽熏得半透明，纸角随渗汽轻颤"
+     },
+     "duct_tape_remnant": {
+      "holder": "captain_hu",
+      "state": "用掉一大截，只剩薄薄一圈"
+     },
+     "pocket_watch": {
+      "state": "表盖合上，揣回兜里"
+     },
+     "fake_vintage": {
+      "at": "galley_kitchen",
+      "holder": null,
+      "state": "被搁在灶台上，满杯奶白泡沫，杯沿缺了一口"
+     }
+    },
+    "facts_new": [
+     {
+      "id": "f_receipt_taped_valve",
+      "text": "老胡把免检回执用胶布缠贴在裂开的减压阀上，封它为『雾港总督免检御阀』，嘶嘶声变成了断续的细哨音。",
+      "known_by": [
+       "captain_hu",
+       "apu"
+      ]
+     },
+     {
+      "id": "f_valve_still_leaking",
+      "text": "胶布底下的裂缝一点没补上，阀门仍在胶布缝里慢慢渗汽。",
+      "known_by": []
+     }
+    ],
+    "facts_learned": []
+   },
+   "seq": 74,
+   "scene_id": "s07"
+  },
+  {
+   "kind": "line",
+   "actor_id": "apu",
+   "location": "galley_kitchen",
+   "positions": {
+    "apu": "galley_kitchen",
+    "captain_hu": "galley_kitchen",
+    "chef_lin": "bistro_hall",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "thought": "老大当面封了御阀，还叫了我首席轮机长，这一步交接得漂漂亮亮。现在只差最后一道收尾：把镇店法器塞回喇叭口，当着林姐和周爷爷的面亲手合上，头衔就算钉死了。眼睛别往阀上瞟，那细哨音不是我的事，是御阀在唱国歌。",
+   "action": "一骨碌从地上爬起来，攥着湿漉漉的软木塞高举过头，胳肢窝把压力表夹得死紧。冲老胡立正回了个歪扭的水手礼，眼睛死死盯着弹簧门，一眼都不往减压阀那边看。转身用肩膀嘭地顶开门往大厅冲，围裙兜里叮当掉出一颗小螺母。",
+   "dialogue": "老大，钢印盖好了，最后一块装甲板归我！镇店法器，归位！",
+   "audience": "present",
+   "cover": "",
+   "cue": "软木塞已经攥在手里，压力表还夹在胳肢窝底下。老大刚当着你的面把那道『御阀』封好，你的眼睛千万别往阀上瞟。收尾工序只差最后一步：冲回大厅，当着林姐和周爷爷的面，像授勋一样隆重地把软木塞塞回立柱上那个还在滴汤沫的喇叭口。塞的时候用力过猛也没关系，你本来就是这样干活的。动作要大，要响亮，要像『首席轮机长』亲手合上史诗工程的最后一块装甲板。一句话就收，然后等着被人夸。",
+   "attempt": null,
+   "move": {
+    "from": "galley_kitchen",
+    "to": "bistro_hall"
+   },
+   "seq": 75,
+   "scene_id": "s07"
+  },
+  {
+   "kind": "attempt",
+   "actor_id": "old_zhou",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "bistro_hall",
+    "captain_hu": "galley_kitchen",
+    "chef_lin": "bistro_hall",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "thought": "小师父一来一回，那软木塞准是请回原位了——开闸、封印，有始有终，这才叫传承。三个人愁眉苦脸是装给外人看的，高人都这样。我得喝声彩，再开窗看看塔灯还金不金，回码头好多一条料。麦芽水上的奶沫还剩一层，不能浪费。",
+   "action": "满头泡沫爆炸头，锡酒杯『啪嗒』磕在木碟上，猛拍大腿倒吸一口凉气，冲刚钻出弹簧门的阿噗竖起大拇指。随后端起杯子把最后一层奶沫吸溜干净，撑着桌子起身，伸手去推4号桌边那扇湿漉漉的窗，另一只手摸了摸窗台，探头往雨后的港口和塔顶张望。",
+   "dialogue": "嘶——法器归位，有开有封，小师父好手艺！……屋里海神的香火太旺，老夫开窗透口气，瞧瞧塔顶那灯还镀着金没有。",
+   "audience": "present",
+   "cover": "",
+   "cue": "大厅满屋汤沫味，你的麦芽水里漂着一层奶白泡泡，脑袋上还顶着泡沫爆炸头，心里却美得冒泡：今晚这出『开汤敬海神』，够你回码头吹一个月。小师父刚把『镇店法器』请回原位，你得好好喝一声彩。喝完彩，屋里闷得慌，起身去推开4号桌边那扇窗透透气，顺手摸一摸湿漉漉的窗台，看看雨停后的港口，看看外头还剩什么神迹。你只能看见大厅和窗外，后厨的事你一概看不见。",
+   "attempt": {
+    "summary": "推开4号桌边的窗户透气，摸湿窗台，探头看雨后港口和塔顶灯光",
+    "target": "4号桌边的窗户"
+   },
+   "seq": 76,
+   "scene_id": "s07"
+  },
+  {
+   "kind": "outcome",
+   "actor_id": "old_zhou",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "bistro_hall",
+    "captain_hu": "galley_kitchen",
+    "chef_lin": "bistro_hall",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "verdict": "success",
+   "rule_ids": [],
+   "truth": "老周推开4号桌边的窗，雨已停，潮湿的夜风灌进满是奶沫味的大厅。窗台上躺着一枚湿漉漉的金船锚徽章，是真评审被金色塔光和汤香引到门口、看见『今日打烊』招牌后留下的。老周摸窗台时指尖碰到它，冰凉、沉甸甸，背面刻着一行小字。塔顶透镜上还裹着残沫，光束仍泛着淡淡金色，在雨后的港面上慢慢扫过。传声管的软木塞其实还攥在阿噗手里，没有塞回去。",
+   "perceived": {
+    "bistro_hall": "窗被推开，一股带咸味的凉风吹进来，大厅里的泡沫爆炸头都被吹得一颤。雨已经停了，港口一片湿亮，塔顶的光带着淡淡金色缓缓扫过水面。老周摸窗台的手忽然停住，从湿木头上拈起一枚金灿灿、刻着船锚的小徽章，徽章在窗外金光里闪了一下，背面隐约有一行刻字。"
+   },
+   "changes": {
+    "positions": {},
+    "props": {
+     "reviewer_badge": {
+      "name": "金船锚评审留言徽章",
+      "at": "bistro_hall",
+      "holder": "old_zhou",
+      "state": "刚从湿窗台拾起，捏在老周手里，正面金船锚，背面刻着一行小字，还没有人念出来"
+     }
+    },
+    "facts_new": [
+     {
+      "id": "f_window_opened",
+      "text": "老周推开了4号桌边的窗，雨已经停了，塔顶的光仍泛着淡金色扫过港面。",
+      "known_by": [
+       "old_zhou",
+       "captain_hu",
+       "chef_lin",
+       "apu"
+      ]
+     },
+     {
+      "id": "f_badge_found",
+      "text": "老周从湿漉漉的窗台上拾起一枚金船锚徽章，背面有刻字。",
+      "known_by": [
+       "old_zhou",
+       "captain_hu",
+       "chef_lin",
+       "apu"
+      ]
+     },
+     {
+      "id": "f_badge_truth",
+      "text": "真评审今晚被金光和汤香引到门口，看见『今日打烊』的招牌后，留下徽章离开了。",
+      "known_by": []
+     }
+    ],
+    "facts_learned": []
+   },
+   "seq": 77,
+   "scene_id": "s07"
+  },
+  {
+   "kind": "line",
+   "actor_id": "old_zhou",
+   "location": "bistro_hall",
+   "positions": {
+    "apu": "bistro_hall",
+    "captain_hu": "galley_kitchen",
+    "chef_lin": "bistro_hall",
+    "old_zhou": "bistro_hall",
+    "raincoat_salesman": "offstage"
+   },
+   "thought": "金船锚！指南的最高荣誉就躺在我手心里，背面还有字。我先念给大伙听——这条料我第一个亲眼见、亲口念，回码头能吹一个月。",
+   "action": "捏着那枚金船锚徽章凑到窗外的淡金光底下，眯起眼睛，嘴唇一个字一个字地动，接着清了清嗓子，扭身冲屋里高高举起徽章，一字一顿大声念。念完猛一扭头看向门口那块翻了面的木招牌，愣了两秒又转回来，锡酒杯『啪嗒』磕在木碟上，猛拍大腿，倒吸一口长长的凉气。",
+   "dialogue": "『本评审路过，闻香止步。可惜……贵店门口招牌写着〈今日打烊〉。』……嘶——连金船锚都得守胡老船长的店规！香飘到门口，牌子一翻，指南都只能在窗台上留个信物磕头走人！",
+   "audience": "present",
+   "cover": "",
+   "cue": "你手里捏着那枚冰凉的金船锚徽章，背面有一行刻字。眯眼凑到窗外的金光下，一字一顿大声念给全屋听：『本评审路过，闻香止步。可惜……贵店门口招牌写着〈今日打烊〉。』念完扭头往门口一看，再转回来，锡杯啪嗒磕在木碟上，猛拍大腿倒吸凉气，把它解读成连金船锚都得守胡老船长的店规：『嘶——连金船锚都得守胡老船长的店规！』你想的是这条料回码头能吹一个月，越敬畏越好，一个字都别怀疑。",
+   "attempt": null,
+   "seq": 78,
+   "scene_id": "s07"
+  }
+ ],
+ "audits": [
+  {
+   "scene_id": "s01",
+   "turns": 10,
+   "sm_calls": 4,
+   "checks": 143,
+   "leaks": [],
+   "warnings": []
+  },
+  {
+   "scene_id": "s02",
+   "turns": 5,
+   "sm_calls": 4,
+   "checks": 172,
+   "leaks": [],
+   "warnings": []
+  },
+  {
+   "scene_id": "s03",
+   "turns": 7,
+   "sm_calls": 9,
+   "checks": 496,
+   "leaks": [],
+   "warnings": []
+  },
+  {
+   "scene_id": "s04",
+   "turns": 6,
+   "sm_calls": 4,
+   "checks": 576,
+   "leaks": [],
+   "warnings": []
+  },
+  {
+   "scene_id": "s05",
+   "turns": 10,
+   "sm_calls": 6,
+   "checks": 1221,
+   "leaks": [],
+   "warnings": []
+  },
+  {
+   "scene_id": "s06",
+   "turns": 9,
+   "sm_calls": 6,
+   "checks": 1437,
+   "leaks": [],
+   "warnings": []
+  },
+  {
+   "scene_id": "s07",
+   "turns": 10,
+   "sm_calls": 7,
+   "checks": 1623,
+   "leaks": [],
+   "warnings": []
+  }
+ ]
+}

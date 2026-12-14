@@ -1,0 +1,323 @@
+[
+ {
+  "kind": "attempt",
+  "actor_id": "apu",
+  "location": "galley_kitchen",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "offstage"
+  },
+  "thought": "软木塞噗噗往外冒，指针还在掉，林姐随时回头！船长说了顶一下、加把劲、别让气压掉。锅炉侧面这个小口子从来没人用过，肯定是原厂隐藏增压口！打气筒终于等到实战了，踩满它，指针一拉上去，首席轮机长就是我的！",
+  "action": "一巴掌把冒头的软木塞按回裂缝，啪地推好护目镜，哗啦掀开围裙，缠满橡皮筋和自行车链条的双筒脚踏风琴打气筒当啷落地。他把管头对准锅炉侧面那个积灰的小进气口死死怼上去，双脚踩上踏板，眼睛钉在压力表上，咬着牙往死里踩，围裙兜里又掉出两枚鱼骨卡扣。",
+  "dialogue": "包在我身上！我昨晚刚升级了三号增压方案！林姐别回头——隐藏增压口，启动！",
+  "audience": "present",
+  "cover": "",
+  "cue": "你塞进阀门裂缝的软木塞正被蒸汽一点点顶出来，噗噗直响，压力表指针又往红线下面滑，林姐背对着你在收汁，随时可能回头。老大交代过『顶一下、加把劲，别让气压掉』，首席轮机长的头衔就在眼前。是时候掀开围裙，把双筒脚踏风琴打气筒拿出来实战了。你在锅炉侧面发现一个没人用过的小进气口，心想这肯定是『隐藏增压口』。先拍胸脯喊一句升级方案，再把打气筒接上去，双脚往死里踩，盯紧指针。",
+  "attempt": {
+   "summary": "把双筒脚踏风琴打气筒接上锅炉侧面的小进气口，拼命踩踏往里打气，想把掉下去的气压顶回来",
+   "target": "怒海二号锅炉侧面小进气口"
+  },
+  "seq": 13,
+  "scene_id": "s02"
+ },
+ {
+  "kind": "outcome",
+  "actor_id": "apu",
+  "location": "galley_kitchen",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "offstage"
+  },
+  "verdict": "backfire",
+  "rule_ids": [
+   "rule_boiler_temper",
+   "rule_stingy_substitute",
+   "rule_speaking_tube",
+   "rule_cartoon_resilience"
+  ],
+  "truth": "阿噗把软木塞按回减压阀裂缝，又把双筒脚踏风琴打气筒怼进锅炉副进气口，往腔内猛灌冷空气。这正是锅炉最忌讳的事。冷空气压住了减压阀的嘶漏，表座又是松的，压力表指针被震得『嘣』地弹回绿区，其实是假性回绿。腔内的骨汤遇冷空气瞬间起泡，膨胀了十倍，顺着墙内暗管窜进伴行的黄铜传声管。大厅喇叭口的软木塞早被拔掉，传声管两端都敞着，于是奶白泡沫从一楼喇叭口『噗——』地喷成一团云，正好落进老周的热麦芽水杯里。塔顶喇叭口只渗出一点细沫，没人看见。后厨是隔音舱，林胡椒和阿噗听不到大厅的动静，只看见表针回绿、嘶嘶声变小。打气筒的橡皮筋和链条暂时撑住了，但已经绷到极限。零伤亡。",
+  "perceived": {
+   "galley_kitchen": "阿噗脚下的打气筒呼哧呼哧地响，锅炉侧面那个积灰小口『咕』地一吸。减压阀尖锐的嘶嘶声骤然变小，压力表指针抖了两下，『嘣』地一声弹回绿区，稳稳停住。锅炉肚子里传出一阵闷闷的『咕噜噜』，像有人在墙里打嗝，随后安静下来。林胡椒背对锅炉盯着收汁，只听见嘶声停了、表针那一响，满意地哼了一声：『这才像我的后厨。』",
+   "bistro_hall": "立柱旁的黄铜传声管先是低低地『咕噜噜』闷响，墙里像有什么东西在往上爬。接着喇叭口『噗——』地喷出一大团雪白绵密的泡沫云，带着浓郁的海鲜骨汤香气，在半空中翻了个圈，不偏不倚地落在4号桌老周的热麦芽水上，堆成一座高高的奶盖小山。喇叭口边缘还在往外滴细沫，嘶嘶冒着微弱的白气。"
+  },
+  "changes": {
+   "positions": {},
+   "props": {
+    "pedal_pump": {
+     "at": "galley_kitchen",
+     "holder": "apu",
+     "state": "管头插在锅炉副进气口上，橡皮筋绷到发白，自行车链条咯吱作响，暂时还撑着"
+    },
+    "boiler_gauge": {
+     "at": "galley_kitchen",
+     "holder": null,
+     "state": "指针假性弹回绿区，看起来稳稳停住；表座螺丝依旧松动"
+    },
+    "relief_valve": {
+     "at": "galley_kitchen",
+     "holder": null,
+     "state": "裂缝被一枚软木塞按住，嘶嘶声暂时压低，裂口其实仍在"
+    },
+    "fishbone_clasp": {
+     "at": "galley_kitchen",
+     "holder": "apu",
+     "state": "又有两枚掉在锅炉脚边，兜里只剩寥寥几枚"
+    },
+    "tube_cork": {
+     "at": "galley_kitchen",
+     "holder": null,
+     "state": "被阿噗按进减压阀裂缝里当塞子用；大厅传声管喇叭口仍然敞开（tube_plugged == false）"
+    }
+   },
+   "facts_new": [
+    {
+     "id": "f_foam_erupted_hall",
+     "text": "大厅传声管喇叭口喷出了奶白泡沫云，落在老周的麦芽水上。",
+     "known_by": [
+      "captain_hu",
+      "old_zhou"
+     ]
+    },
+    {
+     "id": "f_gauge_green",
+     "text": "后厨压力表指针弹回了绿区，减压阀的嘶嘶声变小了。",
+     "known_by": [
+      "apu",
+      "chef_lin"
+     ]
+    },
+    {
+     "id": "f_apu_used_intake",
+     "text": "阿噗把打气筒接在锅炉侧面的小进气口上打气，以为那是隐藏增压口。",
+     "known_by": [
+      "apu"
+     ]
+    }
+   ],
+   "facts_learned": []
+  },
+  "seq": 14,
+  "scene_id": "s02"
+ },
+ {
+  "kind": "line",
+  "actor_id": "old_zhou",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "offstage"
+  },
+  "thought": "天爷，管子里喷出来的是骨汤沫子！小师父拔了镇管的塞子，三分钟不到这塔就开了口，给我这杯最便宜的麦芽水加了顶奶盖——这是胡老船长认了我这位老熟客啊。不花一个铜板白喝一口传说中的浓汤沫，今晚值了。我得让他当面讲讲，回头码头上我就是头一个见识过这门绝学的人。",
+  "action": "锡杯“啪嗒”磕在木碟上，猛拍大腿倒吸一口凉气。先盯着那座颤巍巍的奶白小山看，又扭头去看还在滴沫冒白气的喇叭口，接着伸出一根手指小心蘸了点泡沫送进嘴里，眼眶一热，双手撑桌半站起来，直勾勾望着胡铁锚。",
+  "dialogue": "嘶——神乎其技啊！外行看热闹，老夫当年在远洋船上听人提过一嘴：上汤之前，先引蒸汽穿塔敬海神，海神收了头香，汤沫才肯落座！胡老船长，小师父拔的那个塞子就是开闸的令牌吧？您给老夫讲讲，这门绝学叫个啥名号？",
+  "audience": "present",
+  "cover": "",
+  "cue": "刚才立柱旁那根黄铜传声管在墙里闷响了一阵，接着『噗——』地喷出一大团雪白绵密、带着浓郁海鲜骨汤香的泡沫云，在半空翻了个圈，正好落在你的热麦芽水上，堆成一座奶盖小山。四十年驳船生涯你什么没见过？可这个你没见过！先让锡杯『啪嗒』磕在木碟上，猛拍大腿倒吸一口凉气，再当着胡老船长的面把它认定成『连上汤前都要先引蒸汽敬海神』的失传秘术。想想刚才小师父从这根管子上拔走的那个『绝密零件』，你觉得自己全看懂了。最后用崇拜的眼神逼胡老船长开口讲讲这门绝学，一个字也别怀疑。",
+  "attempt": null,
+  "seq": 15,
+  "scene_id": "s02"
+ },
+ {
+  "kind": "attempt",
+  "actor_id": "captain_hu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "offstage"
+  },
+  "thought": "完了完了，阀门又漏了，汤都顺着暗管爬到一楼了！传出去就得请铜匠，十二枚银币，账上才三枚零八个铜板。可老周眼睛都亮了，这是送上门的台阶。顺坡下驴，吹成镇店规矩，再拿胶布把缝一缠，就说是封坛收尾。后厨？打死不进去看。",
+  "action": "左手拇指把怀表盖弹得咔哒、咔哒、咔哒停不下来，脸上的笑焊得纹丝不动。大步走到立柱旁，一脚把地上的小扳手踢到柱子背后，摸出半卷胶布，煞有介事地朝喇叭口鞠了一躬，然后在边缘那道细缝上一圈一圈缠起来，嘴里念念有词。",
+  "dialogue": "老周啊，好眼力！这叫『七号开汤敬海神』，本店祖传规矩，凡贵客进门，汤魂先穿塔上天，海神点了头，泡沫才落进头号贵客杯里！全雾港，就你老周喝过这第一口！（啪地按实胶布）好，封坛，仪式礼成！",
+  "audience": "present",
+  "cover": "",
+  "cue": "传声管刚当着老周的面喷出一大团汤沫，你心里第一个念头是：阀门又漏了，要是传出去就得掏十二枚银币请铜匠，账上可只有三枚零八个铜板！可老周正拍着大腿崇拜地盯着你，你绝不能露怯。左手拇指咔哒咔哒狂弹怀表盖，顺坡下驴，当众宣布『本店规矩，每逢贵客进门，必先开汤敬海神！』，牛皮吹得越大越好，吹出去的话收不回来也不管。然后摸出你的万能胶布，在喇叭口边缘那道小缝上缠一圈，假装是仪式收尾，自以为补好了。你绝不进后厨查看，后厨那摊子越少人知道越好。",
+  "attempt": {
+   "summary": "用半卷万能胶布缠住传声管喇叭口边缘的小缝，想把还在滴沫冒白气的地方封住",
+   "target": "黄铜传声管一楼喇叭口"
+  },
+  "seq": 16,
+  "scene_id": "s02"
+ },
+ {
+  "kind": "outcome",
+  "actor_id": "captain_hu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "offstage"
+  },
+  "verdict": "partial",
+  "rule_ids": [
+   "rule_stingy_substitute"
+  ],
+  "truth": "老胡用万能胶布在大厅传声管喇叭口边缘的细缝上缠了一圈，按实后表面看起来封住了，滴沫和白气暂时止住。但胶布粘性一般，只封住了边缘的小缝，喇叭口本身仍然敞开（tube_plugged 仍为 false），暗管里的泡沫隐患一点没解决。胶布被管壁余温烘得微微发软起皱，按铁公鸡平替定律，现在看着凑合，到关键展示时刻必然崩开。剩下的半卷胶布还在老胡手里。小扳手被他一脚踢到了立柱背后。后厨隔音，对此毫无察觉。",
+  "perceived": {
+   "bistro_hall": "胡老船长弹着怀表盖，大步走到立柱旁，顺脚把地上一个亮闪闪的小东西踢到了柱子后面。他朝铜管喇叭口郑重鞠了一躬，念念有词，用胶布在喇叭口边缘一圈圈缠好，最后啪地按实，宣布『封坛，仪式礼成』。喇叭口边缘不再滴沫，白气也收住了，只剩一缕淡淡的奶香飘在4号桌上空。老周杯里的麦芽水上，那团泡沫云还没散。"
+  },
+  "changes": {
+   "positions": {},
+   "props": {
+    "duct_tape": {
+     "at": "bistro_hall",
+     "holder": "captain_hu",
+     "state": "在喇叭口边缘缠掉一圈后剩下的小半卷，粘性一般"
+    },
+    "pocket_watch": {
+     "at": "bistro_hall",
+     "holder": "captain_hu",
+     "state": "表盖弹簧很灵，刚被弹得咔哒咔哒停不下来"
+    },
+    "small_wrench": {
+     "at": "bistro_hall",
+     "holder": null,
+     "state": "被老胡踢到立柱背后，从大厅视角看不见"
+    },
+    "speaking_tube_mouth": {
+     "name": "大厅传声管喇叭口",
+     "at": "bistro_hall",
+     "holder": null,
+     "state": "边缘细缝缠了一圈胶布，暂时不滴沫；喇叭口本身仍敞开（tube_plugged == false），胶布受热微微发软起皱"
+    }
+   },
+   "facts_new": [
+    {
+     "id": "f_opening_ritual",
+     "text": "老胡当众宣布『七号开汤敬海神』是本店祖传规矩：凡贵客进门，汤魂先穿塔上天，泡沫落进头号贵客杯里。",
+     "known_by": [
+      "captain_hu",
+      "old_zhou"
+     ]
+    },
+    {
+     "id": "f_tube_taped",
+     "text": "老胡用胶布缠住了大厅传声管喇叭口边缘的细缝，自以为补好了。",
+     "known_by": [
+      "captain_hu",
+      "old_zhou"
+     ]
+    }
+   ],
+   "facts_learned": []
+  },
+  "seq": 17,
+  "scene_id": "s02"
+ },
+ {
+  "kind": "line",
+  "actor_id": "apu",
+  "location": "galley_kitchen",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "offstage"
+  },
+  "thought": "全绿了！林姐都说『这才像我的后厨』了，今年头一回！隐藏增压口果然是原厂秘密武器，我就知道。脚不能停，打气筒一松劲指针又得掉；但头衔得趁热要，船长最吃热乎的。探半个脑袋喊一嗓子，林姐那边我用后背挡着，软木塞的事她不会知道。",
+  "action": "一只脚还勾在打气筒踏板上咯吱咯吱地踩，上半身拧成麻花，用脑袋顶开弹簧门探出半张脸，护目镜糊满白雾，冲着大厅一片模糊人影使劲挥扳手，围裙兜里又叮当掉出一枚鱼骨卡扣。",
+  "dialogue": "老大！全绿！三号增压方案一击命中，原厂隐藏增压口被我挖出来了！首席轮机长的帽子，现在就能给我戴上吗？",
+  "audience": "present",
+  "cover": "",
+  "cue": "压力表全绿了！指针稳稳停在绿区，林姐背对着你哼了一句『这才像我的后厨』，这是她今年对你说过最接近夸奖的话。你现在浑身发烫，觉得首席轮机长的头衔已经到手一半，必须马上去找老大报喜。你从双向弹簧门探出半个脑袋就行，脚可别真离开后厨，林姐的锅还得有人盯着打气筒。护目镜上全是蒸汽，什么都看不太清，但你满脑子都是邀功：喊一嗓子『老大！全绿！』，再顺口吹吹你的三号增压方案和那个『隐藏增压口』。你是来讨头衔的，大方点要，别客气。",
+  "attempt": null,
+  "seq": 18,
+  "scene_id": "s02"
+ },
+ {
+  "kind": "attempt",
+  "actor_id": "captain_hu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "offstage"
+  },
+  "thought": "臭小子这时候探头，眼睛一扫喇叭口就得嚷嚷修，修就得请铜匠，十二枚银币，账上才三枚零八个铜板！后背堵住喇叭口，胶布塞给他当宝贝，宗师派头打发回后厨。老周看着呢，这一推得推出师门传承的味道。",
+  "action": "一个侧身横跨到立柱前，后背严严实实挡住缠着胶布、还飘着奶香的喇叭口，左手拇指把怀表盖弹得咔哒、咔哒响，右手郑重地把小半卷胶布『啪』地拍进阿噗怀里，顺势按住他脑门往弹簧门里推，脸上的笑焊得纹丝不动。",
+  "dialogue": "首席轮机长！船长的万能战备物资，当年风暴角就靠它缠住了主桅，现在传给你！别回头，后厨才是你的战场，去！",
+  "audience": "present",
+  "cover": "",
+  "cue": "臭小子偏偏这时候从弹簧门探出头来报喜！你身后就是刚缠好胶布、还飘着奶香的喇叭口，老周的杯子上那座泡沫山也还没散。绝不能让阿噗看见这摊子，不然他准嚷嚷着要修，修就得请铜匠，十二枚银币啊。侧过身子用后背挡住喇叭口，脸上照样焊着传奇船长的笑。把手里剩下那半卷胶布拍进他怀里，就说是『船长的万能战备物资』，再一把把他推回后厨。老周就在旁边看着，你这一手得像宗师打发关门弟子，不能像掌柜捂窟窿。怀表盖照弹不误。",
+  "attempt": {
+   "summary": "用后背挡住喇叭口不让阿噗看见，并把他推回后厨",
+   "target": "apu"
+  },
+  "seq": 19,
+  "scene_id": "s02"
+ },
+ {
+  "kind": "outcome",
+  "actor_id": "captain_hu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "offstage"
+  },
+  "verdict": "success",
+  "rule_ids": [],
+  "truth": "老胡侧身横跨到立柱前，后背正好盖住缠了胶布、还飘着奶香的喇叭口。阿噗的护目镜糊满蒸汽，视野本来就是一片白，只看见老大笑得纹丝不动，根本没注意到喇叭口和桌上的残沫。老周早已把带泡沫的麦芽水喝了下去，大厅里没剩什么显眼的痕迹。半卷胶布被拍进阿噗怀里，阿噗被按着脑门推回弹簧门内。门来回晃了两下，合上了。阿噗把『万能战备物资』和『首席轮机长』当成了正式授勋，热血直冲脑门。老胡后背贴着的胶布受了体温和管内余热，又软了一点、皱了一点，喇叭口仍然敞开着。后厨是隔音舱，大厅里的话一句也没传进去。",
+  "perceived": {
+   "bistro_hall": "胡老船长一个侧身挡在立柱前，怀表盖咔哒、咔哒响个不停，他郑重地把半卷胶布拍进小师父怀里，说是风暴角缠过主桅的战备物资，当场传给『首席轮机长』，接着按住小师父的脑门把他推回了弹簧门。门晃了两下就合上了，船长脸上的笑一直没动过。",
+   "galley_kitchen": "弹簧门『嘭』地一响，阿噗倒退着冲回后厨，怀里死死抱着半卷胶布，护目镜上还挂着蒸汽，围裙兜里叮当掉出半块干贝。压力表指针仍然稳稳停在绿区，锅里的汤咕嘟咕嘟地平稳收着汁。"
+  },
+  "changes": {
+   "positions": {
+    "apu": "galley_kitchen"
+   },
+   "props": {
+    "duct_tape": {
+     "at": "galley_kitchen",
+     "holder": "apu",
+     "state": "老胡授予阿噗的『船长万能战备物资』小半卷，粘性一般，阿噗把它当成了勋章"
+    },
+    "speaking_tube_mouth": {
+     "state": "被老胡后背挡着；边缘胶布受热进一步发软起皱，喇叭口仍然敞开（tube_plugged == false）"
+    },
+    "pocket_watch": {
+     "state": "还在被弹得咔哒咔哒停不下来"
+    }
+   },
+   "facts_new": [
+    {
+     "id": "f_tape_bestowed",
+     "text": "老胡把半卷胶布当作『船长万能战备物资』授给阿噗，并当众称他为『首席轮机长』。",
+     "known_by": [
+      "captain_hu",
+      "apu",
+      "old_zhou"
+     ]
+    },
+    {
+     "id": "f_apu_saw_nothing",
+     "text": "阿噗探头报喜时什么都没看见，以为大厅一切正常。",
+     "known_by": [
+      "captain_hu"
+     ]
+    }
+   ],
+   "facts_learned": []
+  },
+  "seq": 20,
+  "scene_id": "s02"
+ }
+]

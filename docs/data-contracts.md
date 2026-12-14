@@ -1,393 +1,456 @@
-# SoulReel 领域数据契约与多视角 Schema 规范（Data Contracts v0.3）
+# SoulReel 文件格式（Data Contracts v0.4）
 
-> **状态**：`Design Draft v0.3`（待人工评审与跨模型复核，冻结后映射为 `packages/core/domain` 中的 `zod` 严格校验器）
-> **核心原则**：**纯文本人类可读、编剧源码运行期只读、分场景感官显式建模、多机位投影严格溯源**
+> **状态**：`v0.4`。已按 POC 实际用到的结构修订；构建时落成 `zod` 校验器。POC 为省事把过程产物存成了 JSON，正式实现按本文用 YAML。
+> **上游**：[`../PLAN.md`](../PLAN.md)　**流程说明**：[`architecture.md`](architecture.md)
+
+所有文件都是人能直接读写的 YAML、Markdown 或 JSON。下面的例子取自示范世界《雾港7号灯塔餐吧》。
+
+| 类别 | 文件 | 谁写 | 运行时 |
+| --- | --- | --- | --- |
+| 设定 | `world.yaml`、`cast/*.md`、`playbook.yaml` | 人 | 只读 |
+| 已播记录 | `canon/episode-log.yaml` | `accept` 命令 | 只追加 |
+| 过程产物 | `premise.yaml`、`outline.yaml`、`scenes/*`、`critique-N.yaml` | 流程各阶段，人可手改 | 写入 `runs/<run-id>/` |
+| 成稿 | `script.md`、`script.json` | 打磨阶段 | 写入 `runs/<run-id>/`，签收后复制到集目录 |
+| 评测与配置 | `eval/rubric.yaml`、`soulreel.config.yaml` | 人 | 只读 |
 
 ---
 
-## 1. 静态世界资产契约（Authoring Files · 运行期只读）
+## 1. 设定文件
 
-存放于 `worlds/<world-id>/`，纯 YAML + Markdown，不含任何运行时动态账本或 API 凭据。
-
-### 1.1 世界圣经：`world.yaml`
-
-定义空间拓扑（含 `connected_to` 连通图供常规移动确定性校验）、喜剧/物理铁律与视觉一致性锚点：
+### 1.1 `world.yaml`：世界
 
 ```yaml
-schema_version: "0.3"
+schema_version: "0.4"
 id: "lighthouse-bistro"
 name: "雾港7号灯塔餐吧"
-license: "CC-BY-4.0"
-logline: "一座半淹没奇幻海港边的破旧灯塔小餐吧里，爱面子又抠门的前船长、暴躁完美主义主厨与热心改装狂学徒，在吃瓜老水手的旁观仰视下，把日常经营折腾成后台鸡飞狗跳、前台高深莫测的灾难喜剧。"
+logline: "破旧灯塔小餐吧里，死要面子又抠门的前船长、暴躁完美主义主厨和热心改装狂学徒，每天把日常经营折腾成后台鸡飞狗跳、前台高深莫测的喜剧。"
 
 tone:
-  genre: ["单元剧情景喜剧", "多视角反差爽剧/喜剧", "奇幻海港日常"]
-  comedy_pillars:
-    - "前后台视角反差：主角后台狼狈救火，旁观者前台脑补成绝世高人风范"
-    - "信息差雪球：每个人都想瞒住自己的小篓子，结果拼成惊天大篓子"
-    - "弹性复位：单集里浓汤糊满天花板也只是烟熏爆炸头，下集照常开门迎客"
-  dialogue_style: "短促有动作画面感、口癖鲜明、潜台词与表面台词反差强烈"
-
-visual_style:
-  art_direction: "温暖手绘绘本水彩肌理融合定格动画微缩模型光影（黄铜蒸汽暖琥珀灯光与迷雾深海蓝高反差）"
-  aspect_ratio: "16:9"
-  color_palette: ["黄铜暖琥珀 #D98A2B", "迷雾深海蓝 #1E3A5F", "海皇浓汤奶白 #F6EFE2", "警戒珊瑚红 #D94E34"]
+  genre: ["单元剧情景喜剧", "奇幻海港日常"]
+  dialogue_style: "短促、有动作画面感、口癖鲜明、表面话和心里话反差大"
 
 locations:
   - id: "bistro_hall"
-    name: "一楼灯塔餐吧大厅"
-    description: "八角形橡木老吧台、发条点唱机、四张圆桌；立柱旁有直通塔顶并连通暗管的黄铜传声管，双向弹簧门通往后厨。"
+    name: "一楼大厅"
+    description: "橡木吧台、点唱机、四张圆桌；立柱旁有黄铜传声管，弹簧门通后厨。"
     connected_to: ["galley_kitchen", "lantern_deck"]
-    visual_anchor: "Octagonal cozy wooden tavern inside vintage lighthouse ground floor, brass speaking tube horn on wooden pillar, warm Edison bulbs, rainy portholes"
+    sees_into: []                # 从这里能直接看到的其他地点；空表示关门后互相看不见
+    visual_anchor: "Octagonal cozy wooden tavern inside vintage lighthouse ground floor, brass speaking tube on pillar"
   - id: "galley_kitchen"
-    name: "半地下蒸汽后厨"
-    description: "布满铜管的船舱式隔音后厨，中央蹲着铆钉高压浓汤锅炉，双向弹簧门通往大厅（关门时大厅看不见后厨内部操作）。"
+    name: "半地下后厨"
+    description: "布满铜管的隔音后厨，中央是高压浓汤锅炉。"
     connected_to: ["bistro_hall"]
-    visual_anchor: "Compact steampunk ship-galley kitchen, oversized riveted brass soup boiler with pressure gauge, hanging cast-iron pans"
-  - id: "lantern_deck"
-    name: "塔顶巨型透镜灯室"
-    description: "螺旋铁梯尽头的环海玻璃灯室，手摇水银菲涅尔透镜与传声管顶层扩音喇叭口。"
-    connected_to: ["bistro_hall"]
-    visual_anchor: "Top of vintage lighthouse glass lantern room at dusk, giant rotating crystal Fresnel lens, brass speaking tube trumpet"
+    sees_into: []
+    visual_anchor: "Compact steampunk ship-galley kitchen, oversized riveted brass soup boiler"
 
-rules:
+rules:                           # 世界铁律：场务判定后果的依据
   - id: "rule_boiler_temper"
-    name: "高压锅炉暴脾气定律"
-    trigger_hint: "用非正规手段敲击、堵阀或用土制工具向蒸汽锅炉强行灌气增压时"
-    consequence: "必定触发 backfire（喜剧反噬）：后厨压力表假性飙升，同时浓汤泡沫顺暗管倒灌喷发。"
-  - id: "rule_speaking_tube"
-    name: "黄铜传声管跨场喷发与断章取义定律"
-    trigger_hint: "传声管未塞软木塞（tube_plugged == false）且发生暗管泡沫倒灌或吧台急促争执时"
-    consequence: "在一楼大厅传声管口直接喷出浓汤泡沫云（大厅可见结果但看不见后厨病因），或向塔顶传去漏掉主语的半截话。"
-  - id: "rule_stingy_substitute"
-    name: "铁公鸡平替必翻车定律"
-    trigger_hint: "用不花钱的土法材料替代正规零件承受高压或招待贵客时"
-    consequence: "初看凑合，关键展示节点必连环散架（backfire）。"
+    name: "锅炉暴脾气"
+    when: "用非正规手段敲击、堵阀或强行给锅炉灌气"
+    then: "必定翻车：压力表假性回升，浓汤泡沫顺暗管倒灌喷发。"
   - id: "rule_cartoon_resilience"
-    name: "单元剧不死金身定律"
-    trigger_hint: "任何蒸汽喷发、碰撞或滑倒"
-    consequence: "零真实伤亡，一律表现为滑稽烟熏妆或满脸奶白汤沫，擦把脸继续嘴硬。"
+    name: "不死金身"
+    when: "任何喷发、碰撞、滑倒"
+    then: "没有真实伤亡，只有滑稽的烟熏脸或满脸汤沫。"
+
+lore:                            # 常识：全部角色都知道，每次都完整提供
+  - "餐吧唯一的招牌是林胡椒的深海皇冠浓汤，其余只有炸小银鱼和硬烤饼。"
+  - "《雾港美食指南》每年派匿名评审暗访，评上金船锚身价百倍，评上生锈铁锚沦为笑柄。"
+
+visual_style:                    # 仅供后期视频使用，前期不参与剧本生成
+  art_direction: "手绘水彩质感，黄铜暖光与深海蓝对比"
+  aspect_ratio: "16:9"
 ```
 
----
-
-### 1.2 角色与旁观者灵魂档案：`cast/<character-id>.soul.md`
-
-`v0.3` 新增 **`tier: "core" | "foil"`** 与 **`lens_bias`（主观视角认知滤镜）**，使每个人物既是世界里的实体，又是一台带独特性格色彩的“叙事摄影机”：
-
-- `tier: "core"`：核心主役，参与微拍主动轮转并可发起 `intent`。
-- `tier: "foil"`：在场旁观/烘托席角色，占据真实空间位置，仅在高潮点按需触发轻量反应脉冲，并为 `bystander_witness` 爽感视角提供极具反差感的认知滤镜。
+### 1.2 `cast/<id>.md`：角色
 
 ```markdown
 ---
-schema_version: "0.3"
-id: "old_zhou"
-name: "老周（4号桌退休舵手）"
-tier: "foil"
-role: "bystander_witness"
+schema_version: "0.4"
+id: "captain_hu"
+name: "胡铁锚（老胡）"
+tier: "core"                     # core 主角 | foil 常驻配角（主要负责围观和烘托）
 default_location: "bistro_hall"
-model_slot: "foil:default"
-color_theme: "#6A8D73"
-visual_anchor: "Weathered old harbor sailor in oilskin vest sitting at corner wooden table with a tin mug, wide awestruck eyes, thick white eyebrows"
-lens_bias: "狂热迷信『传奇老船长必有深海秘术』的吃瓜捧哏王。看不见后厨的狼狈，习惯把胡船长一切心虚的小动作和意外事故脑补成深不可测的大师级仪式感与厨道绝活。"
+bias: "破产掌柜的求生滤镜：每一秒都觉得钱在流走、谎话要穿帮，脸上还得保持传奇船长的淡定。"
 relationships:
-  captain_hu:
-    attitude: "把老胡当年吹过的风暴角牛皮奉为神明传说，对他的一举一动充满敬畏"
-    address_as: "胡老船长"
+  chef_lin:
+    attitude: "靠她的汤撑门面，又怕她罢工或逼自己花钱"
+    address_as: "林大厨 / 小林啊"
+visual_anchor: "Stout middle-aged retired sea captain, braided salt-and-pepper beard, brass pocket watch"
 ---
 
-# 旁观者性格与烘托定位（Foil Persona & Awe Filter）
-在雾港跑了四十年驳船的退休老水手，暴雨天最爱缩在灯塔餐吧靠窗4号桌蹭暖气。他完全不知道餐吧快破产了，反而坚信胡铁锚隐居在此开小馆是为了锤炼传说中的“航海古法厨艺”。
+# 欲望
+把餐吧吹成雾港名店，赚钱赎回当年赔掉的大帆船；任何时候都不能丢"传奇老船长"的派头。
 
-# 标志性旁观反应与口癖（Habits & Reaction Voice）
-- 看到任何离奇意外都会倒吸一口凉气、手里的锡酒杯啪嗒抖一下。
-- 口癖：“嘶——神乎其技啊！”、“外行看热闹，老夫当年在远洋船上听说过这招……”
+# 缺陷
+极度抠门，死要面子。东西坏了第一反应是藏起来、缠上胶带、编一段航海典故糊弄过去。
+
+# 习惯与口癖
+- 一心虚就用拇指弹怀表盖，"咔哒、咔哒"。
+- 爱用航海术语包装寒酸现状："这不叫漏雨，这叫全天候甲板浪花氛围！"
+
+# 秘密与底线
+- 秘密：账上只剩 3 枚银币零 8 个铜板。
+- 底线：暴风雨夜绝不熄塔顶的灯；外人欺负自己人时第一个站出来。
+
+# 台词示例
+- 拒绝花钱时："请铜匠？十二枚银币那是抢劫！老水手修阀门只靠智慧、麻绳和一点点勇气！"
+```
+
+正文是自由的 Markdown，整篇交给扮演该角色的模型和编剧；建议包含欲望、缺陷、习惯与口癖、秘密与底线、台词示例这几部分。整份档案只有本人（和编剧、场务）能看到，其他角色看不到。
+
+### 1.3 `playbook.yaml`：节目配方
+
+说明"这个节目的一集长什么样"，是点子和大纲阶段的主要依据。
+
+```yaml
+schema_version: "0.4"
+format:
+  target_runtime_min: 11
+  scene_count: [6, 8]
+  script_chars: [2800, 3800]     # 全集成稿的大致字数（含动作行）
+  max_locations: 3
+  max_speaking_roles: 5          # 含单集客串
+  max_guests: 1
+
+structure:                       # 每集的骨架
+  - id: "setup"
+    desc: "日常被一件小事打破，主角出于缺陷做了一个省事的错误决定"
+  - id: "escalate"
+    desc: "为了掩盖上一个篓子捅出更大的篓子，至少升级两次"
+  - id: "collide"
+    desc: "各人瞒着的事在同一时刻撞在一起"
+  - id: "payoff"
+    desc: "荒诞的方式收场，结果与主角的努力无关或相反"
+  - id: "reset"
+    desc: "一切恢复原样，主角没有吸取教训"
+
+engines:                         # 喜剧引擎：点子出题时至少选一个
+  - id: "front_back_gap"
+    desc: "后台狼狈救火，前台的人看到的却是高深莫测"
+  - id: "snowball_secret"
+    desc: "每个人都想瞒住自己的小篓子，合起来成了大篓子"
+  - id: "literal_order"
+    desc: "一句随口的命令被字面执行到底"
+
+running_gags:
+  - id: "pocket_watch"
+    desc: "老胡心虚就弹怀表盖"
+  - id: "zhou_awe"
+    desc: "老周把一切意外解读成宗师秘术"
+
+never:                           # 禁区
+  - "真实伤亡或永久性的损失"
+  - "角色突然变聪明、互相坦白、认真道歉"
+  - "把世界状态带到下一集"
+```
+
+### 1.4 `canon/episode-log.yaml`：已播记录
+
+只由 `accept` 追加，用于点子去重。
+
+```yaml
+schema_version: "0.4"
+episodes:
+  - id: "ep01"
+    title: "金船锚神秘暗访日"
+    logline: "评审暗访当天锅炉阀门断了，老胡让阿噗用打气筒顶着。"
+    core_gag: "土法增压导致浓汤从传声管喷出，被旁人当成厨艺绝活"
+    engine_ids: ["front_back_gap", "snowball_secret"]
+    gags_used: ["pocket_watch", "zhou_awe"]
+    guests: ["走错门的保险推销员"]
 ```
 
 ---
 
-### 1.3 世界书词条：`lorebook/*.yaml`
+## 2. 过程产物
 
-保持 `constant`（进入 `Zone S` 静态缓存前缀）与 `triggered`（进入 `Zone D` 瞬态尾部）双模式，并采用按**已提交演员逻辑回合**计数的确定性 `delay / sticky / cooldown` 时间语义：
+### 2.1 `premise.yaml`：点子
+
+候选文件 `premises.yaml` 是同样结构的列表，每项另带 `score` 和 `critic_note`。
 
 ```yaml
-schema_version: "0.3"
-entries:
-  - id: "lore_gold_anchor_guide"
-    title: "《雾港美食指南》金船锚星级暗访"
-    enabled: true
-    mode: "triggered"          # constant (进 Zone S) | triggered (进 Zone D)
-    priority: 95
-    token_weight: 130
-    triggers:
-      keywords: ["金船锚", "美食指南", "评审", "暗访", "星级"]
-      locations: []
-      state_tags: ["inspector_rumor_active"]
-    timing:
-      delay: 0                 # 至少已完成多少逻辑回合后才允许首次激活
-      sticky: 3                # 激活后持续生效的演员逻辑回合数（含当轮）
-      cooldown: 2              # sticky 结束后冷却抑制回合数
-    content: |
-      《雾港美食指南》每年派出穿深灰长雨衣、携银壳计时怀表的匿名评审员微服私访。
-      获评“金船锚”即可客流翻十倍；若被贴上“生锈铁锚”黑榜，当月就会沦为全港笑柄。
+schema_version: "0.4"
+id: "p07"
+seed:
+  flaw_of: "captain_hu"
+  engine_ids: ["front_back_gap"]
+logline: "评审暗访当天锅炉阀门断了，老胡舍不得花钱，让阿噗用打气筒顶着。"
+trigger: "后厨锅炉的减压阀裂了，而传闻评审今天会来"
+wants:
+  captain_hu: "一分钱不花把今天混过去，还不能丢面子"
+  chef_lin: "用最后一份底料做出完美的汤"
+  apu: "证明自己的改装发明有用"
+escalation: "土法增压引发泡沫倒灌 → 走错门的推销员被当成评审 → 总喷发"
+ending: "推销员被汤的味道震住落荒而逃，三人以为得罪了评审；真评审在窗外留下预约徽章"
+guests:
+  - id: "raincoat_salesman"
+    name: "灰雨衣推销员"
+    persona: "一本正经的锅炉保险推销员，满口风险条款"
+    secret: "他只是走错了门"
 ```
 
----
-
-### 1.4 单集蓝图：`episodes/epXX/episode.yaml`
-
-新增 `foil_cast`（本集在场旁观席）与 **`recommended_lenses`（预设推荐审片/出片机位清单）**：
+### 2.2 `outline.yaml`：大纲
 
 ```yaml
-schema_version: "0.3"
-id: "ep01"
-world_id: "lighthouse-bistro"
+schema_version: "0.4"
+episode_id: "ep01"
 title: "金船锚神秘暗访日"
-premise: "传闻金船锚毒舌评审今日冒雨暗访，偏偏后厨主锅炉减压阀断裂、浓汤只剩最后一份底料；老胡抠门让阿噗用打气筒土法增压，后台鸡飞狗跳，而在大厅4号桌旁观老水手和走错门的推销员眼里，却演变成一场深不可测的厨神震撼秀。"
+premise_id: "p07"
+guests: [ … 同 premise … ]
 
-core_cast: ["captain_hu", "chef_lin", "apu"]
-foil_cast: ["old_zhou"]
-inherit_memories: []
+initial_state:
+  time: "傍晚，暴雨将至"
+  positions:
+    captain_hu: "bistro_hall"
+    apu: "bistro_hall"
+    old_zhou: "bistro_hall"
+    chef_lin: "galley_kitchen"
+  props:
+    steam_boiler: { name: "怒海二号锅炉", at: "galley_kitchen", holder: null, state: "减压阀裂开漏气" }
+    broken_valve: { name: "半截断阀", at: "bistro_hall", holder: "apu", state: "滚烫，藏在围裙兜里" }
+  facts:
+    - { id: "f_broke", text: "账上只剩 3 枚银币", known_by: ["captain_hu"] }
+    - { id: "f_valve", text: "锅炉减压阀断了", known_by: ["apu"] }
+    - { id: "f_last_base", text: "浓汤底料只剩最后一份", known_by: ["chef_lin"] }
 
-recommended_lenses:
-  - lens_id: "lens_omniscient"
-    label: "上帝全知群像视角"
-    lens_type: "omniscient"
-  - lens_id: "lens_bystander_zhou"
-    label: "旁观者爽感视角（4号桌老水手老周）"
-    lens_type: "bystander_witness"
-    anchor_actor_id: "old_zhou"
-  - lens_id: "lens_1st_captain_hu"
-    label: "第一人称求生视角（胡船长）"
-    lens_type: "first_person"
-    anchor_actor_id: "captain_hu"
-  - lens_id: "lens_3rd_chef_lin"
-    label: "限知跟拍悬疑视角（林胡椒）"
-    lens_type: "third_person_limited"
-    anchor_actor_id: "chef_lin"
+scenes:
+  - id: "s02"
+    structure_id: "escalate"
+    location: "bistro_hall"      # 这场戏的主要地点
+    time: "傍晚，暴雨"
+    positions:                   # 开场时本场涉及的每个人在哪；一场戏可以同时涉及两个地点
+      captain_hu: "bistro_hall"
+      apu: "bistro_hall"
+      old_zhou: "bistro_hall"
+      chef_lin: "galley_kitchen"
+      raincoat_salesman: "offstage"   # 尚未登场的客串固定写 offstage
+    purpose: "老胡拒绝花钱，密令阿噗用打气筒救火"
+    change: "阿噗带着打气筒进了后厨；林胡椒误以为两人在算计小费"
+    goals:                       # 每条只给对应角色看
+      captain_hu: "不花钱，不露怯，尤其当着老周的面"
+      apu: "拿到许可去用自己的发明"
+      chef_lin: "问清楚气压为什么掉了"
+    info_gap:
+      - "林胡椒和老周听不到老胡对阿噗说了什么"
+      - "老周不知道阀门断了"
+    must_happen: ["老胡对阿噗的指令是悄悄话"]
+    must_not: ["任何人说出阀门断了的事实"]
+    gags: ["pocket_watch"]
+    strategy: "writer"           # 可选，仅在 scene_strategy 为 mixed 时生效：writer | staged
+
+ending:
+  payoff: "推销员丢下免检回执逃走，三人抱头哀嚎"
+  reset: "店里一片狼藉但照常营业，老胡仍然没换阀门"
 ```
 
----
+### 2.3 `scenes/sNN.events.jsonl`：演出记录（仅 `staged` 策略）
 
-## 2. 运行时结构化 I/O 契约（Simulation Structured Outputs）
-
-### 2.1 总导演微拍规划：`DirectorPlan`
+每行一条事件。这是知情过滤的依据。
 
 ```typescript
-export interface DirectorPlan {
-  director_reasoning: string;          // 私有调度思考（仅入账本调试轨）
-  beat_action: "continue" | "advance_beat" | "wrap_episode";
-  next_beat_id?: string;
-  ambient_event?: {
-    location_id: string;
-    sensory_by_location: Record<string, string>; // 按房间显式指定感官描写
-    state_patches?: WorldStatePatch[];
-  } | null;
-  micro_beat_queue: Array<{            // 1..3 步主役微拍队列
-    actor_id: string;
-    director_cue: string;              // 仅该角色本步可见的潜台词/错位指令
-  }>;
-  pulse_foil_ids?: string[];           // 可选：本微拍或高潮后脉冲唤醒哪些同场 Foil 旁观角色给出一句烘托反应
-}
-```
-
-### 2.2 核心角色单步表演：`CharacterPerformance`
-
-明确区分**免裁判常规相邻移动（`move_to`）**与**需裁判介入的涉险意图（`intent`）**，并规范自言自语/隐蔽小动作的 `whisper` 掩码语义：
-
-```typescript
-export interface CharacterPerformance {
-  inner_thought: string;               // [private] 真实心理算盘，严禁泄露给其他任何人
-  emotion:
-    | "calm" | "scheming" | "panicked" | "furious"
-    | "smug" | "enthusiastic" | "awkward" | "shocked";
-  move_to: string | null;              // 常规相邻房间移动（如从 bistro_hall 推门进 galley_kitchen）；不移动填 null
-  action: string;                      // 镜头感动作神态（若 intent!=null，必须只写「尝试过程」，严禁预设成功结果！）
-  dialogue: string;                    // 台词文本（纯动作无台词填 ""）
-  visibility:
-    | { scope: "scene" }               // 同房间在场全员完整可见可听
-    | {
-        scope: "whisper";
-        targets: string[];             // 同场耳语接收者列表；若填 [] 表示背身隐蔽小动作/自言自语，同场所有人均只见 public_mask！
-        public_mask: string;           // 同房间非目标人物（含旁观者）实际看到的外部肢体掩码，不含任何泄密台词
-      }
-    | { scope: "soliloquy" };          // 面向观众的内心独白画外音，同场他人在世界内不可听见
-  intent: {                            // 纯对话/常规相邻移动填 null；涉险/争夺/违规操作机关时填写并触发 RuleArbiter
-    type: "interact_prop" | "contest" | "trigger_mechanism" | "blocked_move" | "custom";
-    target_id?: string;
-    summary: string;
-  } | null;
-}
-```
-
-### 2.3 在场旁观席轻量反应脉冲：`FoilReaction`
-
-仅在高潮/反噬节点按需唤醒，不发起 `intent`、不打断主线：
-
-```typescript
-export interface FoilReaction {
-  inner_impression: string;            // 旁观者基于自身 lens_bias 对眼前奇观的脑补解读（如迪化仰视或错愕吐槽）
-  emotion: "awestruck" | "shocked" | "confused" | "amused" | "impressed";
-  action: string;                      // 旁观席外部烘托动作（如手里的酒杯抖落、倒吸凉气拍大腿）
-  dialogue: string;                    // 简短旁观感叹台词（可为空 ""）
-}
-```
-
-### 2.4 规则裁判分场景裁决：`ArbiterVerdict`
-
-```typescript
-export interface ArbiterVerdict {
-  arbiter_reasoning: string;
-  matched_rule_ids: string[];
-  outcome: "success" | "partial" | "backfire" | "blocked";
-  canonical_truth: string;             // 上帝全知视角下的完整因果事实摘要
-  sensory_by_location: Record<string, string>;
-  // 关键设计！key 为受波及的 location_id，value 为身处该房间的人唯一能感知到的现象描写。
-  // 身在 bistro_hall 的人只收到 sensory_by_location["bistro_hall"]，绝不夹带 galley_kitchen 的未目击病因！
-  state_patches: WorldStatePatch[];
-}
-```
-
----
-
-## 3. 多机位视角契约（`LensSpec` & `Multi-POV Script IR v0.3`）
-
-### 3.1 叙事机位规格：`LensSpec`
-
-```typescript
-export type LensSpec =
-  | {
-      lens_id: string;
-      label: string;
-      lens_type: "omniscient";
-    }
-  | {
-      lens_id: string;
-      label: string;
-      lens_type: "bystander_witness";
-      // 既可绑定世界内的 Foil 角色（带性格脑补滤镜），也可事后任意指定某个房间的虚拟路人固定机位！
-      anchor:
-        | { kind: "actor"; actor_id: string }
-        | { kind: "spatial_camera"; location_id: string; observer_archetype: string };
-    }
-  | {
-      lens_id: string;
-      label: string;
-      lens_type: "first_person" | "third_person_limited";
-      anchor_actor_id: string;
-    }
-  | {
-      lens_id: string;
-      label: string;
-      lens_type: "rashomon_montage";
-      segments: Array<{
-        segment_title: string;
-        seq_from: number;
-        seq_to: number;
-        sub_lens: Exclude<LensSpec, { lens_type: "rashomon_montage" }>;
-      }>;
-    };
-```
-
-### 3.2 多视角标准剧本中间表示：`Multi-POV Script IR v0.3`（`script.ir.json`）
-
-一份 `Script IR v0.3` 同时承载：
-1. **`canonical_ledger_slice`（结构化世界与分场景认知基准流）**：支撑工作台前端离线 `0 Token` 毫秒级任意切视角与双栏真相反差对比；
-2. **`lens_projections`（编译好的多视角成稿轨道）**：支撑一键导出特定视角（如「旁观者爽剧版」vs「第一人称求生版」vs「群像舞台版」）的可读剧本与带机位景别（`camera_pov`）的 `Storyboard JSON`。
-
-```typescript
-export interface ScriptIRv03 {
-  ir_version: "0.3";
-  world: {
-    id: string;
-    name: string;
-    visual_style: WorldVisualStyle;
-    locations: Record<string, LocationMeta>;
-    cast: Record<string, CastPublicMeta>; // 含 tier: "core" | "foil" 与 lens_bias
-  };
-  episode: {
-    id: string;
-    title: string;
-    premise: string;
-    run_id: string;
-    take_id: string;
-    parent_take_id: string | null;
-    fork_seq: number | null;
-  };
-  // 1. 客观与分场景认知基准轨道（供工作台 0ms 确定性实时切任意视角）
-  canonical_scenes: Array<{
-    scene_id: string;
-    scene_number: number;
-    time_of_day: string;
-    beats: Array<{
-      beat_id: string;
-      beat_title: string;
-      goal: string;
-      entries: CanonicalScriptEntry[];
-    }>;
-  }>;
-  // 2. 多机位叙事投影成稿轨道（同一事件链的不同视角讲法与镜头机位）
-  lens_projections: Record<string, CompiledLensProjection>;
-  stats: {
-    total_turns: number;
-    total_tokens: number;
-    cache_hit_ratio?: number | null;
-  };
-}
-
-export interface CanonicalScriptEntry {
-  entry_id: string;                    // 稳定语义 ID，如 "ep01_seq008"
+interface StageEvent {
   seq: number;
-  kind: "ambient" | "dialogue_turn" | "attempt_turn" | "verdict_outcome" | "foil_reaction";
-  primary_location_id: string;         // 事件发起主场景
-  move_transition?: {                  // 若本步发生了合法相邻移动，显式记录起止点，杜绝瞬移歧义
-    actor_id: string;
-    from_location: string;
-    to_location: string;
-  } | null;
-  speaker_id?: string;
-  emotion?: string;
-  visibility: {
-    scope: "scene" | "whisper" | "soliloquy";
-    targets?: string[];
-    public_mask?: string;
-  };
-  action?: string;
+  scene_id: string;
+  kind: "line" | "attempt" | "outcome" | "inject";
+  actor_id?: string;             // inject 由场务产生，没有行动者
+  location: string;              // 事件发生的地点（角色移动前所在的地点）
+  positions: Record<string, string>;   // 事件发生时所有人的位置快照，知情过滤靠它判断"谁在场"
+
+  // 角色表演（line、attempt）
+  thought?: string;              // 心里话：只有本人可见
+  action?: string;               // 动作。attempt 时只写尝试过程，不写结果
   dialogue?: string;
-  sensory_by_location: Record<string, string>; // 每个受影响场景的在场者实际看到的表象描写
-  verdict?: {
-    outcome: "success" | "partial" | "backfire" | "blocked";
-    matched_rule_ids: string[];
-    canonical_truth: string;
-  };
-  world_state: WorldState;             // 当步提交后的完整状态快照（含全员精确位置）
-  xray?: {
-    inner_thought?: string;
-    director_cue?: string;
-    activated_lore_ids?: string[];
-    intent_summary?: string;
-    arbiter_reasoning?: string;
-  };
+  audience?: "present" | string[];   // present 表示同一地点的所有人；数组表示悄悄话的听者，空数组表示背着所有人
+  cover?: string;                // audience 为数组时必填：同一地点的其他人看到的外观
+  cue?: string;                  // 场务给该角色的提示：只有本人可见
+  move?: { from: string; to: string };   // 说完做完之后走到相邻地点；由代码校验是否连通
+  attempt?: { summary: string; target?: string } | null;
+
+  // 后果或外部事件（outcome、inject）
+  verdict?: "success" | "partial" | "backfire" | "blocked";
+  rule_ids?: string[];
+  truth?: string;                // 客观上发生了什么：不给任何角色
+  perceived?: Record<string, string>;   // 按地点：这里的人看到、听到了什么
+  changes?: StateChanges;
 }
 
-export interface CompiledLensProjection {
-  lens_spec: LensSpec;
-  narrative_voice_summary: string;
-  blocks: Array<{
-    block_id: string;
-    source_seq_refs: number[];         // 强制溯源至 canonical entries 的 seq，严禁无源编造！
-    camera_pov:
-      | "omniscient_stage_wide"
-      | "bystander_table_low_angle_awe"
-      | "first_person_subjective"
-      | "third_person_over_shoulder"
-      | "close_up_reaction";
-    visible_location_id: string;
-    narration: string;                 // 按该机位人称与认知边界渲染的画面/心理叙事
-    heard_dialogue?: string | null;    // 该机位实际听见的台词（未听见的耳语在此恒为 null！）
-    observer_internal_take?: string;   // 观察者（如“我”或“旁观者老周”）的主观心理反应/爽感烘托
-  }>;
+interface StateChanges {
+  positions?: Record<string, string>;
+  props?: Record<string, Partial<PropState>>;
+  facts_new?: Fact[];
+  facts_learned?: Array<{ fact_id: string; by: string[] }>;
+}
+
+interface WorldState {
+  positions: Record<string, string>;   // 地点 id，或 "offstage"（不在任何场景里）
+  props: Record<string, PropState>;
+  facts: Fact[];
+}
+interface PropState { name: string; at: string; holder: string | null; state: string }
+interface Fact { id: string; text: string; known_by: string[] }
+```
+
+世界状态在每场戏结束时随演出记录一起落盘，续跑以"场"为单位。
+
+### 2.4 角色单步输出与场务输出
+
+```typescript
+interface CharacterTurn {
+  thought: string;
+  action: string;
+  dialogue: string;              // 没有台词填 ""
+  audience: "present" | string[];
+  cover?: string;
+  move_to?: string | null;       // 走到相邻地点；由代码校验是否连通。移动和到达后做的事分两步
+  attempt?: { summary: string; target?: string } | null;   // 有后果的尝试，交场务判定
+}
+
+type StageManagerStep =
+  | { do: "cue"; queue: Array<{ actor_id: string; cue: string }> }   // 一次排 1～3 个人依次行动
+  | { do: "inject"; location: string; truth: string; perceived: Record<string, string>; changes?: StateChanges }
+  | { do: "end_scene"; reason: string };
+
+interface AttemptRuling {
+  verdict: "success" | "partial" | "backfire" | "blocked";
+  rule_ids: string[];
+  truth: string;
+  perceived: Record<string, string>;
+  changes: StateChanges;
 }
 ```
 
-完整且已通过 JSON 语法与认知隔离交叉核验的三视角黄金样片见 [`../worlds/lighthouse-bistro/episodes/ep01/golden-sample/beat-02.script.ir.json`](../worlds/lighthouse-bistro/episodes/ep01/golden-sample/beat-02.script.ir.json)。
+### 2.5 `critique-N.yaml`：批评
+
+```yaml
+round: 1
+scores:                          # 维度见 eval/rubric.yaml，1～5 分
+  premise: 4
+  character: 4
+  escalation: 3
+  funny: 2
+  ending: 4
+continuity_errors:
+  - { scene_id: "s04", issue: "林胡椒提到了打气筒，但她没看见也没人告诉她" }
+notes:
+  - { scene_id: "s03", lines: [12, 18], issue: "三句都在重复解释误会，没有新信息", suggest: "删到一句，换成动作" }
+verdict: "revise"                # revise | pass
+```
+
+---
+
+## 3. 成稿
+
+### 3.1 `script.md`
+
+人读的剧本。场景标题、动作行、角色名加台词，括号内是表演提示。
+
+```markdown
+# 金船锚神秘暗访日
+
+## 第 2 场　一楼大厅　傍晚，暴雨
+
+后厨传来一声尖利的漏气哨。弹簧门被撞开，林胡椒提着铜汤勺冲出来。
+
+**林胡椒**（敲勺）：气压怎么掉到红线了？
+
+阿噗趁乱把一截滚烫的断阀塞进老胡手心。老胡手一抖，脸上纹丝不动。
+
+**老胡**（弹怀表盖，咔哒）：那是我特意调的"风暴角间歇式呼吸火候"。
+```
+
+### 3.2 `script.json`
+
+给下游用的结构化版本，内容与 `script.md` 一一对应。
+
+```typescript
+interface Script {
+  schema_version: "0.4";
+  world_id: string;
+  episode_id: string;
+  title: string;
+  scenes: Array<{
+    id: string;
+    location: string;
+    time: string;
+    present: string[];
+    elements: Array<
+      | { type: "action"; text: string }
+      | { type: "dialogue"; speaker: string; text: string; parenthetical?: string }
+    >;
+  }>;
+  meta: {
+    run_id: string;
+    scene_strategy: "writer" | "direct" | "staged" | "mixed";
+    models: Record<string, string>;   // 角色 → "连接名/模型名"，不含任何密钥
+  };
+}
+```
+
+---
+
+## 4. 评测与配置
+
+### 4.1 `eval/rubric.yaml`：评分表
+
+```yaml
+schema_version: "0.4"
+scale: [1, 5]
+dimensions:
+  - id: "premise"
+    name: "点子新鲜度"
+    anchors:
+      1: "老套，一句话就能猜到全集"
+      3: "设定合理但没有意外"
+      5: "点子本身就让人想看，且只可能发生在这个世界"
+  - id: "character"
+    name: "角色像不像"
+  - id: "escalation"
+    name: "冲突升级"
+  - id: "funny"
+    name: "好不好笑"
+  - id: "ending"
+    name: "结尾与复位"
+  - id: "continuity"
+    name: "连续性"
+    hard: true                   # 有硬错误直接不过线
+  - id: "producible"
+    name: "可拍性"
+```
+
+每个维度都要写 1、3、5 三档描述；这里只展开了一个作为示例。分数只留档参考，不作为过线条件：POC 里模型打的绝对分几乎没有区分度。
+
+### 4.2 `soulreel.config.yaml`：模型与预算
+
+```yaml
+connections:                     # 一个连接 = 一个地址 + 一种协议 + 一个密钥变量
+  main:
+    protocol: "openai-compatible"
+    base_url: "https://example.invalid/v1"
+    api_key_env: "SOULREEL_MAIN_API_KEY"     # 只写环境变量名
+  local_claude:
+    protocol: "claude-cli"       # 调用本机的 claude 命令行，不需要密钥
+  mock:
+    protocol: "mock"
+
+roles:
+  showrunner:    { connection: "main", model: "<强模型>" }
+  writer:        { connection: "main", model: "<强模型>" }
+  critic:        { connection: "main", model: "<强模型>" }
+  judge:         { connection: "main", model: "<强模型>" }
+  stage_manager: { connection: "main", model: "<中等模型>" }
+  scribe:        { connection: "main", model: "<中等模型>" }
+  character:     { connection: "main", model: "<便宜模型>" }
+
+scene_strategy: "writer"         # writer（默认）| direct | staged（实验性）| mixed（实验性）
+
+budget:
+  max_turns_per_scene: 14
+  max_requests_per_run: 200
+  max_tokens_per_run: 600000
+  request_timeout_ms: 60000
+  max_polish_rounds: 1
+  script_chars_tolerance: 0.1     # 成稿字数允许超出 playbook 上限的比例，超过则报错并要求压缩
+```
+
+预算数字是初始值，按实测调整（POC 里角色扮演一集约 127 次请求）。连接之间不自动回退。

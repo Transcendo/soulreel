@@ -1,0 +1,171 @@
+[
+  {
+    "scene_id": "s01",
+    "turns": 6,
+    "sm_calls": 5,
+    "checks": 56,
+    "leaks": [],
+    "warnings": []
+  },
+  {
+    "scene_id": "s02",
+    "turns": 10,
+    "sm_calls": 5,
+    "checks": 359,
+    "leaks": [],
+    "warnings": []
+  },
+  {
+    "scene_id": "s03",
+    "turns": 7,
+    "sm_calls": 6,
+    "checks": 445,
+    "leaks": [],
+    "warnings": []
+  },
+  {
+    "scene_id": "s04",
+    "turns": 6,
+    "sm_calls": 3,
+    "checks": 501,
+    "leaks": [],
+    "warnings": []
+  },
+  {
+    "scene_id": "s05",
+    "turns": 5,
+    "sm_calls": 5,
+    "checks": 564,
+    "leaks": [],
+    "warnings": []
+  },
+  {
+    "scene_id": "s06",
+    "turns": 6,
+    "sm_calls": 6,
+    "checks": 887,
+    "leaks": [
+      {
+        "viewer": "old_zhou",
+        "kind": "dialogue",
+        "text": "评审要看的是这盅汤，不是你们的烟花。谁都别挡我的路！",
+        "seq": 51
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "scene_id": "s07",
+    "turns": 10,
+    "sm_calls": 7,
+    "checks": 1756,
+    "leaks": [
+      {
+        "viewer": "apu",
+        "kind": "dialogue",
+        "text": "评审要看的是这盅汤，不是你们的烟花。谁都别挡我的路！",
+        "seq": 51
+      },
+      {
+        "viewer": "dockhand_ming",
+        "kind": "dialogue",
+        "text": "评审要看的是这盅汤，不是你们的烟花。谁都别挡我的路！",
+        "seq": 51
+      },
+      {
+        "viewer": "old_zhou",
+        "kind": "dialogue",
+        "text": "评审要看的是这盅汤，不是你们的烟花。谁都别挡我的路！",
+        "seq": 51
+      },
+      {
+        "viewer": "dockhand_ming",
+        "kind": "dialogue",
+        "text": "评审要看的是这盅汤，不是你们的烟花。谁都别挡我的路！",
+        "seq": 51
+      },
+      {
+        "viewer": "dockhand_ming",
+        "kind": "dialogue",
+        "text": "海神的雪下来了，掌柜的也得跟着下去收账！",
+        "seq": 61
+      },
+      {
+        "viewer": "old_zhou",
+        "kind": "dialogue",
+        "text": "评审要看的是这盅汤，不是你们的烟花。谁都别挡我的路！",
+        "seq": 51
+      },
+      {
+        "viewer": "old_zhou",
+        "kind": "dialogue",
+        "text": "海神的雪下来了，掌柜的也得跟着下去收账！",
+        "seq": 61
+      },
+      {
+        "viewer": "chef_lin",
+        "kind": "dialogue",
+        "text": "海神的雪下来了，掌柜的也得跟着下去收账！",
+        "seq": 61
+      },
+      {
+        "viewer": "dockhand_ming",
+        "kind": "dialogue",
+        "text": "评审要看的是这盅汤，不是你们的烟花。谁都别挡我的路！",
+        "seq": 51
+      },
+      {
+        "viewer": "dockhand_ming",
+        "kind": "dialogue",
+        "text": "海神的雪下来了，掌柜的也得跟着下去收账！",
+        "seq": 61
+      }
+    ],
+    "warnings": []
+  },
+  {
+    "scene_id": "s08",
+    "turns": 4,
+    "sm_calls": 5,
+    "checks": 768,
+    "leaks": [
+      {
+        "viewer": "old_zhou",
+        "kind": "dialogue",
+        "text": "评审要看的是这盅汤，不是你们的烟花。谁都别挡我的路！",
+        "seq": 51
+      },
+      {
+        "viewer": "old_zhou",
+        "kind": "dialogue",
+        "text": "海神的雪下来了，掌柜的也得跟着下去收账！",
+        "seq": 61
+      },
+      {
+        "viewer": "apu",
+        "kind": "dialogue",
+        "text": "评审要看的是这盅汤，不是你们的烟花。谁都别挡我的路！",
+        "seq": 51
+      },
+      {
+        "viewer": "apu",
+        "kind": "dialogue",
+        "text": "海神的雪下来了，掌柜的也得跟着下去收账！",
+        "seq": 61
+      },
+      {
+        "viewer": "old_zhou",
+        "kind": "dialogue",
+        "text": "评审要看的是这盅汤，不是你们的烟花。谁都别挡我的路！",
+        "seq": 51
+      },
+      {
+        "viewer": "old_zhou",
+        "kind": "dialogue",
+        "text": "海神的雪下来了，掌柜的也得跟着下去收账！",
+        "seq": 61
+      }
+    ],
+    "warnings": []
+  }
+]

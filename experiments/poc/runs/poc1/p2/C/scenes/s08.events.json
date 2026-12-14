@@ -1,0 +1,199 @@
+[
+ {
+  "kind": "inject",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "bistro_hall"
+  },
+  "truth": "下一个暴雨傍晚18:00，一切复位。大厅擦得锃亮，泡沫和狼藉全无。点唱机还是哑的，主发条没修。阿铭和未婚妻都不在店里。减压铜阀缠了一圈老胡的胶布，已经装回后厨锅炉侧面。吧台上立着重新灌满的『总督私藏陈酿』瓶，瓶口没塞，那只软木塞就搁在瓶边。大厅和塔顶的传声管喇叭口都敞着。钱匣里只剩老胡原来那点家底。阿噗围裙兜里鼓鼓囊囊，装着一把新攒的鱼骨。林胡椒在后厨守着锅炉，压力表停在绿区。",
+  "perceived": {
+   "bistro_hall": "窗外暴雨哗哗。大厅地板、吧台、四张圆桌都擦得能照人，像什么都没发生过。点唱机静静立在墙边，一声不响。吧台上那瓶『总督私藏陈酿』又是满的，软木塞躺在瓶边。立柱上的黄铜喇叭口敞着，黑洞洞的。弹簧门紧闭，后厨听不见动静。",
+   "galley_kitchen": "锅炉安安静静地咕嘟着，压力表指针停在绿区。锅炉侧面那只减压铜阀缠着一圈灰扑扑的胶布，是胡老板硬装回去的。"
+  },
+  "changes": {
+   "positions": {
+    "dockhand_ming": "offstage",
+    "fiancee_extra": "offstage"
+   },
+   "props": {
+    "jukebox": {
+     "state": "主发条断着，依旧哑巴"
+    },
+    "relief_valve": {
+     "at": "galley_kitchen",
+     "state": "缠着老胡的胶布装回锅炉侧面，咬痕被胶布盖住"
+    },
+    "fake_vintage": {
+     "state": "重新灌满苹果醋兑焦糖，立在吧台上，瓶口还没塞"
+    },
+    "hall_cork": {
+     "state": "搁在陈酿瓶旁边的吧台上，没塞回喇叭口"
+    },
+    "speaking_tube": {
+     "state": "大厅和塔顶两个喇叭口都敞着，没塞"
+    },
+    "five_coppers": {
+     "holder": "captain_hu",
+     "state": "钱匣里没有多出一个铜板，账跟从前一样寒酸"
+    },
+    "boiler": {
+     "state": "正常咕嘟，压力表假绿"
+    },
+    "fishbone_clips": {
+     "at": "bistro_hall",
+     "holder": "apu",
+     "state": "第二批新攒的鱼骨，装在阿噗围裙兜里"
+    },
+    "best_tureen": {
+     "at": "galley_kitchen",
+     "holder": null,
+     "state": "洗净放回后厨架子"
+    }
+   },
+   "facts_new": [
+    {
+     "id": "f_reset",
+     "text": "新的暴雨傍晚，大厅擦得锃亮；点唱机还是坏的，减压阀缠着胶布装回了锅炉，陈酿瓶灌满了，传声管没塞。",
+     "known_by": [
+      "apu",
+      "captain_hu",
+      "chef_lin",
+      "old_zhou"
+     ]
+    }
+   ],
+   "facts_learned": []
+  },
+  "seq": 72,
+  "scene_id": "s08"
+ },
+ {
+  "kind": "line",
+  "actor_id": "old_zhou",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "offstage",
+   "fiancee_extra": "offstage"
+  },
+  "thought": "点唱机还在养神，喇叭口敞着没塞，软木塞特意搁在那瓶总督私藏旁边，瓶子又满上了。这是把龙王的耳朵留着，酒也备好了，今晚八成还有一场。我先点最便宜的麦芽水坐稳，顺嘴提一句那瓶酒。",
+  "action": "抖着雨水缩进靠窗4号桌，摸出一个铜板拍在桌上。目光在哑巴点唱机和敞着的喇叭口之间来回打转，锡杯『啪嗒』磕在木碟上，压低嗓门直往吧台那边探头。",
+  "dialogue": "一杯热麦芽水。嘶——胡老船长，点唱机还在养神，喇叭口也没堵，这是给龙王留着耳朵呢？老夫今晚坐稳了，那坛子……又满上了啊？",
+  "audience": "present",
+  "cover": "",
+  "cue": "又是暴雨傍晚，你照老规矩缩进靠窗的4号桌，只点一杯店里最便宜的热麦芽水。你瞟一眼墙边一声不响的点唱机，认定它是在『养神』，上回就是它让开台子，海神才降下了那场雪。你满心期待今晚还有神迹，要用你那套四十年远洋老水手的腔调说出来。台词要短，锡杯照例磕一下木碟。",
+  "attempt": null,
+  "seq": 73,
+  "scene_id": "s08"
+ },
+ {
+  "kind": "line",
+  "actor_id": "captain_hu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "offstage",
+   "fiancee_extra": "offstage"
+  },
+  "thought": "一个铜板，麦芽水，老周你可真是我的衣食父母……蚊子腿也是肉。点唱机两枚银币？做梦。就说它守孝，守着上回那场降雪。塞子先按回瓶里，醋味跑光了，下回连老周都骗不住。立柱那边，不看，不看，看了就得想起那锅骨汤和那个铜疙瘩。",
+  "action": "顺手把老周拍在桌上的铜板一抹，揣进钱匣咔嗒锁上。转回吧台，左手拇指在兜里把怀表盖弹得咔哒、咔哒响，右手捏起瓶边的软木塞，当着老周的面按进『总督私藏陈酿』瓶口，掌心啪啪拍了两下。眼睛只盯着老周笑，脖子僵得像焊死了，半寸也不往立柱那边偏。",
+  "dialogue": "这叫船长级密封工艺。老周啊，上回龙王降过雪，点唱机得给海神守七七四十九个雾夜的静，这叫『锚链静默期』，谁拧一下发条谁倒霉。麦芽水，马上就来。",
+  "audience": "present",
+  "cover": "",
+  "cue": "老周又来了，又只点最便宜的麦芽水。钱匣还是那点寒酸家底，点唱机修一次要两枚银币，你绝不掏这个钱，嘴上得给它编个体面的说法。吧台上的陈酿瓶你刚用苹果醋兑焦糖灌满，软木塞就搁在瓶边。当着老周的面，左手拇指咔哒、咔哒弹着怀表盖，把软木塞按回瓶口，说一句『这叫船长级密封工艺。』立柱上那个黑洞洞的喇叭口，你一眼都别看。",
+  "attempt": null,
+  "seq": 74,
+  "scene_id": "s08"
+ },
+ {
+  "kind": "line",
+  "actor_id": "apu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "offstage",
+   "fiancee_extra": "offstage"
+  },
+  "thought": "一个月盘子刷完了，手都泡皱了，可我一点没服！上回就差一口气——降雪系统明明是成功的，阿铭都求婚成了！这回第二批鱼骨，挑过的，更硬更响。老大在吧台，周爷爷也在，正好当众把八号方案亮出来，头衔这回必须钉死。锅炉侧面那个缠胶布的阀……咯噔。不提不提，什么阀，没有阀。备料第一步：先让老大看见料够足。",
+  "action": "从立柱后面蹿出来，雨水和蒸汽灰糊了半张脸，啪地推正护目镜，冲到锃亮的吧台前，把围裙兜往台面上一倒——哗啦啦一大把鱼骨卡扣，他赶紧一根根按长短排成一列，排到第八根停住，拍拍它，再拍胸脯咚咚响。兜里还叮当掉出半块干贝，滚到陈酿瓶脚边，他看都不看。",
+  "dialogue": "老大！周爷爷！我昨晚刚升级了八号方案——这回八根，多一个高音『哆』！上回副歌就差半口气，这回直接顶穿云层！",
+  "audience": "present",
+  "cover": "",
+  "cue": "上回你差一点就拿到『首席轮机长』的头衔了，那一个月的盘子你乐呵呵刷完了，一点没服气。你围裙兜里鼓鼓的，装着新攒的第二批鱼骨。现在把它们一根根摆上擦得锃亮的柜台，啪地推一下护目镜，拍着胸脯喊：『我昨晚刚升级了八号方案！』锅炉侧面那只缠着胶布的减压阀，你心里一咯噔，但嘴上一个字都不能提。",
+  "attempt": null,
+  "seq": 75,
+  "scene_id": "s08"
+ },
+ {
+  "kind": "inject",
+  "location": "galley_kitchen",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "offstage",
+   "fiancee_extra": "offstage"
+  },
+  "truth": "后厨里，林胡椒听见大厅隐约有人喊『顶穿云层』，又看见锅炉侧面那圈胶布，起了疑心，用长柄铜汤勺在锅沿敲出急促的三短一长。她一边擦最好的那只汤盅，一边等评审回访。",
+  "perceived": {
+   "galley_kitchen": "林胡椒手里的铜汤勺在锅沿上敲出急促的三短一长：叮叮叮—铛！锅炉咕嘟一声，压力表指针纹丝不动停在绿区。",
+   "bistro_hall": "紧闭的弹簧门后面隐约传来一声：叮叮叮—铛。"
+  },
+  "changes": {
+   "positions": {},
+   "props": {},
+   "facts_new": [
+    {
+     "id": "f_ladle_reset",
+     "text": "弹簧门后隐约传来一声『叮叮叮—铛』。",
+     "known_by": [
+      "apu",
+      "captain_hu",
+      "old_zhou",
+      "chef_lin"
+     ]
+    }
+   ],
+   "facts_learned": []
+  },
+  "seq": 76,
+  "scene_id": "s08"
+ },
+ {
+  "kind": "line",
+  "actor_id": "old_zhou",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "offstage",
+   "fiancee_extra": "offstage"
+  },
+  "thought": "叮叮叮—铛，三短一长，小师父第八根鱼骨刚落下就响——林大厨在后厨给八号方案敲开坛暗号了！上回点唱机断弦是头一声，这回是锅铲开的头。我麦芽水捧稳，今晚有戏。",
+  "action": "锡杯『啪嗒』磕在木碟上，猛拍大腿倒吸一口凉气，眼睛在那排八根鱼骨和紧闭的弹簧门之间一跳，随即双手捧住麦芽水往4号桌里一缩，坐得笔直。",
+  "dialogue": "嘶——三短一长，林大厨在后厨敲开坛令了！",
+  "audience": "present",
+  "cover": "",
+  "cue": "弹簧门后刚传来一声『叮叮叮—铛』，三短一长，正好落在小师父把八根鱼骨一字排开的那一秒。你今晚就是来等下一场神迹的，这声你不可能放过。把它当成后厨大厨给八号方案敲的开坛暗号，锡杯磕木碟、拍大腿，嘶一声，一句话就够。别提问，别解释。说完就捧着麦芽水坐稳，等着看戏。",
+  "attempt": null,
+  "seq": 77,
+  "scene_id": "s08"
+ }
+]

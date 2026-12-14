@@ -1,0 +1,215 @@
+[
+ {
+  "kind": "line",
+  "actor_id": "apu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "offstage"
+  },
+  "thought": "副歌！副歌到底几个音？我只调了『雾里的锚』那一句，后面全靠蒙不行。老大要动静，副歌就得更响——林姐说了，副进气口一灌能『顶上天』，那就是副歌专用的终极增压！问清楚调子，再把头衔钉死。阀？什么阀，不提不提。",
+  "action": "从弹簧门缝里侧身挤出来，满脸蒸汽灰，护目镜歪挂在一边耳朵上。刚站稳，围裙兜里『叮当』一声掉出小扳手，在地板上转了两圈。他一脚踩住，弯腰捡起来塞回兜里，猫着腰小碎步蹿到船长身边，踮脚凑到他耳根，把护目镜啪地推正，压低嗓子，语速飞快。",
+  "dialogue": "老大！前奏我已经全线贯通了，马上进副歌——副歌是往上拔还是往下沉？给我个音高，我好调增压！……还有，这个，首席轮机长，是不是算正式上任了？",
+  "audience": [
+   "captain_hu"
+  ],
+  "cover": "阿噗满脸黑灰地凑在船长耳边嘀嘀咕咕，手还在空中比划着往上推的手势。",
+  "cue": "你从弹簧门缝里溜进大厅，满脸蒸汽灰，护目镜歪着。一挤出门，围裙兜里的小扳手就叮当掉在地板上，所有人都会看过来。你心里揣着两件事：一是《雾里的锚》马上要进副歌，你不知道副歌该怎么吹，得找船长要个准话；二是这趟活干漂亮了，『首席轮机长』的头衔该落实了吧？刚才在后厨，林姐好像说过一句『副进气口……能顶上天』，这句话你一直在脑子里琢磨。减压阀的事千万别漏嘴。凑到船长身边压低声音问，越急越好，还要装出工程师那股专业劲儿。",
+  "attempt": null,
+  "seq": 31,
+  "scene_id": "s04"
+ },
+ {
+  "kind": "line",
+  "actor_id": "dockhand_ming",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "offstage"
+  },
+  "thought": "那铜管子唱得还行，可副歌要是不够响，我嗓子一抖全露馅。戒指……还在，湿透了。十五分钟。得让船长把副歌往上顶，越响越好，响到没人低头看我手里那根钉子。",
+  "action": "一个箭步冲到胡船长身边，一把揪住他袖子，脸涨得通红，另一只手伸进上衣内袋摸了摸又飞快抽出来，在裤腿上猛搓，眼睛往门口瞟了一下。",
+  "dialogue": "船、船长！副歌……副歌我要单膝跪……那个，音要高！要响！响到……响到她听不见我……我抖。",
+  "audience": "present",
+  "cover": "",
+  "cue": "未婚妻十九点就到，你兜里那枚船钉戒指已经快被手汗泡透了。你一紧张就结巴，到时候跪下来要是声音发抖，全场都会听见。看见老板，你就一把揪住他的袖子，脸涨得通红，求他副歌一定要高、一定要响：『副歌我要单膝跪……那个，音要高！』说话磕磕绊绊，越想说清楚越说不清，一边说手还一边往内袋里摸，确认戒指还在。",
+  "attempt": null,
+  "seq": 32,
+  "scene_id": "s04"
+ },
+ {
+  "kind": "line",
+  "actor_id": "captain_hu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "offstage"
+  },
+  "thought": "副歌要高？要高就给高！阿噗那小子不知道在后头鼓捣啥，反正一个铜板不花，管他吹铜管还是吹锅炉。头衔不要钱，许！瓶塞死死攥着，喇叭口敞着，陈酿跑点气就跑吧，等会儿拿焦糖纸蒙瓶口顶一顶。老周看着呢，笑，接着笑。",
+  "action": "右手重重一拍阿噗的肩膀，把他往弹簧门那边一推，顺手把揪着自己袖子的阿铭的手掰下来按回他胸口内袋上。左手插在裤兜里，拇指把怀表盖弹得咔哒咔哒咔哒，另一根手指死死顶住兜里的软木塞。冲4号桌的老周抬了抬下巴，脸上的笑焊得纹丝不动。",
+  "dialogue": "副歌——往上拔！拔到塔顶，顶上天！臭小子，办成了你就是本船首席轮机长，我当着老周的面封的！阿铭，跪稳了，龙王替你吼。",
+  "audience": "present",
+  "cover": "",
+  "cue": "左边是阿噗来问副歌怎么吹，右边是阿铭揪着你要高音，老周在4号桌上崇拜地盯着你。这时候绝不能露怯，也绝不能花一个子儿。给阿噗一句豪气的场面话把他打发走，比如拍拍他的肩：『副歌给我加把劲，顶上去！办成了，你就是首席轮机长！』头衔不要钱，随便许。你以为这小子只是在后厨吹铜管。另外，你兜里攥着那只软木塞，立柱上的喇叭口光秃秃的。塞上它，音乐就停了，求婚也就砸了；可陈酿瓶不塞，就会跑气露馅。你只能选一边。不管心里怎么算，脸上都得端出传奇船长的淡定，心虚了就弹怀表盖。",
+  "attempt": null,
+  "seq": 33,
+  "scene_id": "s04"
+ },
+ {
+  "kind": "line",
+  "actor_id": "apu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "offstage"
+  },
+  "thought": "顶上天！老大说顶上天，林姐也说副进气口能顶上天——两位大人一字不差！这就是官方认证的副歌增压口啊！首席轮机长，当着周爷爷的面封的，跑不了了！八号方案，冲！阀？什么阀。",
+  "action": "被推得一个趔趄，站稳后愣在原地，眼睛一点点瞪圆，嘴唇无声地动：『顶上去……顶上天……』猛地一攥拳，『对上了！』啪地推正护目镜，拳头把胸口擂得咚咚响，转身就朝弹簧门冲，围裙兜里叮当甩出半块干贝也不回头。",
+  "dialogue": "顶上天——对上了！包在我身上！我昨晚刚升级了八号增压方案！周爷爷你看着，首席轮机长这就上岗！",
+  "audience": "present",
+  "cover": "",
+  "cue": "老大刚当众拍了你肩膀，亲口说了『顶上天』，还封了首席轮机长！这跟林姐在后厨说的『副进气口……能顶上天』一字不差，两位大人给的是同一个答案。你得当场把这两句拼上：眼睛发亮，嘴里喃喃『顶上去……顶上天……对上了！』，然后啪地推正护目镜，拍胸脯报出你昨晚刚升级的『×号方案』，再转身往弹簧门冲。减压阀的事一个字都别漏，也别说出你具体要往哪里灌风。",
+  "attempt": null,
+  "move": {
+   "from": "bistro_hall",
+   "to": "galley_kitchen"
+  },
+  "seq": 34,
+  "scene_id": "s04"
+ },
+ {
+  "kind": "line",
+  "actor_id": "old_zhou",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "offstage"
+  },
+  "thought": "'顶上去''顶上天'，小师父嘴里念的是口诀，胡老船长拍肩那一下是传功！点唱机断弦、铜管奏乐、转舵音，这三步走完，下一步就是'登天'了。副歌一拔高，汤汽就要顺着铜管直冲塔顶。我得盯紧了，这辈子就看这一回。",
+  "action": "锡酒杯『啪嗒』磕在木碟上，剩下那点麦芽水全泼了。他猛拍大腿，倒吸一口凉气，半个身子扑出4号桌，指着还在呼扇的弹簧门，又扭头冲胡船长直竖大拇指，胡子都抖起来了。",
+  "dialogue": "嘶——小师父领了心法了！拍肩传功，一句『顶上天』就是口诀！老夫当年在远洋船上听说过，老船长收关门弟子，最后一课叫『汤汽登天』，锅里憋足了一口气，顺着铜管一路冲上灯塔顶，透镜一转，满港的雾都给劈开！阿铭，你跪下那一刻，整个雾港都看得见！",
+  "audience": "present",
+  "cover": "",
+  "cue": "你从4号桌上看得一清二楚：小师父满脸黑灰从后厨溜出来，跟胡老船长咬耳朵，老船长一拍他肩膀，喊了一句『顶上天』，小师父就两眼放光，嘴里念念有词地往回冲。这就是关门弟子在领秘传心法，你憋不住了。锡杯要『啪嗒』磕在木碟上，猛拍大腿，大声喊出『小师父领了心法了！』，再顺嘴编一段你当年在远洋船上听来的传说。",
+  "attempt": null,
+  "seq": 35,
+  "scene_id": "s04"
+ },
+ {
+  "kind": "attempt",
+  "actor_id": "captain_hu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "offstage"
+  },
+  "thought": "两头只能保一头：龙王的嘴不能捂，醋味也不能跑。塞子回酒瓶，按死。小林嚷着要塞管子，塔顶那只塞子还躺在灯室地上，上去塞那个就算交差，大厅这头照样响。顺便躲开老周的眼珠子喘口气，红玻璃纸还能往灯上一蒙充个迎亲红灯，又一个铜板不花。",
+  "action": "背身挡住老周的视线，从兜里摸出软木塞，左手拇指咔哒弹了一下怀表盖，弯腰把塞子狠狠按进吧台底下那瓶『陈酿』的瓶口，又用掌根拍了两下。起身摸了摸兜里那张红色焦糖玻璃纸，整整领子，冲4号桌一拱手，大步走向螺旋铁梯。",
+  "dialogue": "老周啊，副歌要顶上天，天上得有人接着！我上去给海神点一盏迎亲灯。阿铭，跪的时候往窗外看，红的那道就是给你的！",
+  "audience": "present",
+  "cover": "",
+  "cue": "你兜里攥着那只软木塞。立柱上的喇叭口光秃秃敞着，可一塞上，龙王就闭嘴，阿铭的副歌就没了。吧台底下那瓶『总督陈酿』不塞的话，醋味一跑就露馅，老周还在盯着你。两头只能保一头。你弹一下怀表盖，咔哒，把塞子按回酒瓶，按死。然后你得找个借口离开这个大厅。林大厨交代过塞传声管，塔顶那只塞子还掉在灯室地板上，你上去顺手塞上就算交差了。对老周要说得体面，比如『上去给海神点一盏迎亲灯』。摸摸兜里那张红色焦糖玻璃纸，开始爬螺旋梯。",
+  "attempt": {
+   "summary": "把大厅喇叭口的软木塞按回假陈酿酒瓶口，封住醋味",
+   "target": "『总督私藏陈酿』"
+  },
+  "move": {
+   "from": "bistro_hall",
+   "to": "lantern_deck"
+  },
+  "seq": 36,
+  "scene_id": "s04"
+ },
+ {
+  "kind": "outcome",
+  "actor_id": "captain_hu",
+  "location": "lantern_deck",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "lantern_deck",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "offstage"
+  },
+  "verdict": "success",
+  "rule_ids": [],
+  "truth": "老胡背身挡住老周的视线，把大厅喇叭口的软木塞按死在假陈酿的瓶口。醋味封住了，不会露馅，但大厅这一头的传声管保险被他亲手放弃，喇叭口仍然敞着（tube_plugged == false）。他揣着红色焦糖玻璃纸开始爬88级螺旋铁梯，打算上去塞灯室地板上那只塞子交差。后厨的锅炉照旧在憋压积泡，这一步没有触发任何铁律，只是让暗管喷发时大厅这头再也没有拦截。",
+  "perceived": {
+   "bistro_hall": "胡老船长背身弯腰钻到吧台后面，传来怀表盖『咔哒』一声，接着是两下沉闷的掌根拍击声，看不清他在底下摆弄什么。他起身整整领子，冲4号桌一拱手，高声说副歌要顶上天，自己上去给海神点一盏迎亲灯，又嘱咐阿铭跪下时往窗外看红光。随后他大步踏上螺旋铁梯，靴声一级一级往上远去。立柱喇叭口还敞着，《雾里的锚》照常飘着带骨汤香的白汽。",
+   "lantern_deck": "螺旋铁梯下方传来越来越近的沉重靴声和喘气声，有人正往灯室爬。"
+  },
+  "changes": {
+   "positions": {
+    "captain_hu": "lantern_deck"
+   },
+   "props": {
+    "hall_cork": {
+     "at": "bistro_hall",
+     "holder": null,
+     "state": "被老胡按死在吧台底下假陈酿的瓶口，不再是喇叭口的塞子"
+    },
+    "fake_vintage": {
+     "at": "bistro_hall",
+     "holder": null,
+     "state": "锁在吧台底下，瓶口被大厅喇叭口软木塞按死，醋味封住"
+    },
+    "speaking_tube": {
+     "at": "bistro_hall",
+     "holder": null,
+     "state": "大厅立柱和塔顶两个喇叭口都没塞（tube_plugged == false）；大厅这头的塞子已被挪作酒瓶塞"
+    },
+    "caramel_wrapper": {
+     "at": "lantern_deck",
+     "holder": "captain_hu",
+     "state": "揣在老胡兜里，准备蒙在灯上充当迎亲红灯"
+    }
+   },
+   "facts_new": [
+    {
+     "id": "f_hall_cork_abandoned",
+     "text": "老胡把大厅喇叭口的软木塞按回了假陈酿瓶口，大厅传声管喇叭口继续敞着。",
+     "known_by": [
+      "captain_hu"
+     ]
+    },
+    {
+     "id": "f_hu_climbs",
+     "text": "胡老船长说要『上去给海神点一盏迎亲灯』，爬上了通往塔顶的螺旋铁梯。",
+     "known_by": [
+      "captain_hu",
+      "old_zhou",
+      "dockhand_ming"
+     ]
+    }
+   ],
+   "facts_learned": []
+  },
+  "seq": 37,
+  "scene_id": "s04"
+ }
+]

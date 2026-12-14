@@ -1,0 +1,352 @@
+[
+ {
+  "kind": "inject",
+  "location": "galley_kitchen",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "offstage"
+  },
+  "truth": "最长那只被烫软的鱼骨卡扣又滑出半毫米，第七根铜管漏气走调。一个跑调的长音顺暗管从大厅立柱喇叭口吹出，拖了足足三秒；同时锅炉蒸汽被多分走一截，后厨压力表指针往下掉了一格半，滑向黄区边缘。",
+  "perceived": {
+   "galley_kitchen": "墙里的铜管忽然发出一声又长又歪的呜——，像一头感冒的海牛。锅炉的咕嘟声一下子变得有气无力，压力表指针肉眼可见地往下滑了一格半，贴到了黄区边上。",
+   "bistro_hall": "立柱上的黄铜喇叭口刚吹完《雾里的锚》第一句，第二句起头就猛地拐了调，一个跑调的长音呜——地拖了足足三秒，还喷出一小缕带骨汤香的白汽。"
+  },
+  "changes": {
+   "props": {
+    "pressure_gauge": {
+     "state": "指针掉了一格半，贴在黄区边缘"
+    },
+    "fishbone_clips": {
+     "state": "七只都被烫软，最长那只又滑出半毫米，第七根管漏气走调"
+    },
+    "seven_pipes": {
+     "state": "七根仍夹着鱼骨卡扣、出汽阀半开，第七根走调，分走的蒸汽更多了"
+    }
+   },
+   "facts_new": [
+    {
+     "id": "f_off_key",
+     "text": "大厅喇叭口刚吹出一个跑调长音，同时后厨压力表指针掉了一格半。",
+     "known_by": [
+      "captain_hu",
+      "old_zhou",
+      "dockhand_ming",
+      "chef_lin",
+      "apu"
+     ]
+    }
+   ]
+  },
+  "seq": 21,
+  "scene_id": "s03"
+ },
+ {
+  "kind": "line",
+  "actor_id": "captain_hu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "offstage"
+  },
+  "thought": "完了完了，跑调了！阿铭脸都白了，老周眼珠子瞪着呢。走调？不，这叫'风浪变奏'！先把老周糊弄住，阿铭也得稳住，不然他求婚吓跑了五个铜板还得退。小林在后厨发飙随她去，只要不熄火、不让我掏银币就行。",
+  "action": "脸上的笑焊得纹丝不动，反而闭上眼、抬起右手像指挥家一样跟着那个跑调长音在空中缓缓画了个大浪，左手在兜里把怀表盖弹得咔哒咔哒咔哒停不下来。音一停，猛地睁眼，冲4号桌的老周竖起一根手指。",
+  "dialogue": "听见没？这叫『风暴角转舵音』！祭海曲唱到第二句必须拐一道大浪，龙王才知道船要靠岸了——阿铭，擦什么汗，这是给你转舵呢！",
+  "audience": "present",
+  "cover": "",
+  "cue": "立柱喇叭口刚才吹出一声跑调的长音，拖了足足三秒，还喷出一缕带骨汤香的白汽。阿铭的脸刷地白了，正在猛擦汗。你冷汗直冒，左手拇指咔哒、咔哒狂弹怀表盖。你不能让老周看出这是事故：脸上焊死传奇船长的淡定，嘴上抢先编一段航海典故，把走调说成故意安排的。只说一两句，节奏要快，别解释过头。",
+  "attempt": null,
+  "seq": 22,
+  "scene_id": "s03"
+ },
+ {
+  "kind": "line",
+  "actor_id": "old_zhou",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "offstage"
+  },
+  "thought": "转舵音！我就说第二句那一拐不对劲——不是跑调，是降了半音！老水手讲过，祭海曲降半音就是告诉龙王风暴要来了，得先压一压浪头。胡老船长闭眼画浪那一下，分明是在用手给铜管掌舵。我得凑近点听下一句，看他怎么把调再拐回来。",
+  "action": "锡酒杯『啪嗒』磕在木碟上，麦芽水泼了一桌。他猛拍大腿，倒吸一口凉气，拖着椅子往立柱那边挪了半步，耳朵侧着对准喇叭口，鼻子还使劲嗅了嗅那缕白汽，另一只手学着胡船长的样子在空中歪歪扭扭画了个浪。",
+  "dialogue": "嘶——降半音，风暴将至！老夫当年听说，转舵音一拐，锅里的骨汤就得跟着憋一口气，憋足了才能把下一句顶上天！胡老船长，下一句……您打算从哪儿把舵掰回来？",
+  "audience": "present",
+  "cover": "",
+  "cue": "你刚听到那首『失传的汽笛祭海曲』第二句猛地拐了调，长长呜了三秒，喇叭口还飘出一缕骨汤白汽。胡老船长正弹着怀表盖，一脸高深。锡酒杯啪嗒磕在木碟上，猛拍大腿，倒吸一口凉气，用你的口癖把这个走调解读成宗师手法：『嘶——降半音，风暴将至！』可以顺着胡老船长的话再往玄里吹一句。",
+  "attempt": null,
+  "seq": 23,
+  "scene_id": "s03"
+ },
+ {
+  "kind": "line",
+  "actor_id": "chef_lin",
+  "location": "galley_kitchen",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "offstage"
+  },
+  "thought": "一格半！我的收汁就靠这口气压，评审就坐在3号桌。准是老抠门在墙那头接管子偷我的汤汽，给他的祭海曲凑排场，喇叭口没塞，说不定还在偷听我的配方。先吼住他，再回来救锅。",
+  "action": "抄起长柄铜汤勺在锅沿狠敲：叮叮叮——铛！一脚踹开弹簧门，半个身子探进大厅，汤勺直指立柱上的黄铜喇叭口。吼完松手，门板呼地弹回，她转身扑回锅前，盯着压力表。",
+  "dialogue": "胡铁锚！谁偷我汤汽，我就把他那块破怀表炖进水手粥！传声管上下两头，都给我塞上！",
+  "audience": "present",
+  "cover": "",
+  "cue": "墙里的铜管刚发出一声又长又歪的呜——，锅炉咕嘟声一下子没了力气，压力表指针肉眼可见掉了一格半，贴到黄区边上。你的评审就坐在大厅！你第一个念头：准是老抠门胡铁锚在偷你的汤汽，给大厅搞那个汽笛排场，说不定还借着没塞的传声管偷听你的配方。先用铜汤勺在锅沿敲『叮叮叮—铛！』，然后一把推开弹簧门冲大厅吼：『胡铁锚！谁偷我汤汽我就把他的破怀表炖进水手粥！传声管上下两头，都给我塞上！』吼完放门弹回来，转身回到锅前。",
+  "attempt": null,
+  "seq": 24,
+  "scene_id": "s03"
+ },
+ {
+  "kind": "line",
+  "actor_id": "captain_hu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "offstage"
+  },
+  "thought": "小林在后厨吼，先冲门缝应一声'塞！'哄住她，手死也不碰瓶塞，一拔醋味就满屋了。老周问舵往哪掰，就说喇叭口是龙王的耳朵，塞上就是捂龙王的嘴，必须敞着。阿铭的五个铜板也稳住了。",
+  "action": "侧身朝还在呼扇的弹簧门缝扯着嗓子喊了一句，右手却插进裤兜，把软木塞按得更深。随即转回身，冲老周潇洒一挥手，指了指立柱上冒白汽的喇叭口，左手拇指在兜里把怀表盖弹得咔哒咔哒咔哒。",
+  "dialogue": "“小林啊！塞！马上塞！”（压低嗓门，冲老周眨眼）“老周啊，厨子不懂规矩——祭海曲唱到半截，喇叭口就是龙王的耳朵，谁敢塞上，那是捂龙王的嘴！舵嘛，下一句自己会掰回来。”",
+  "audience": "present",
+  "cover": "",
+  "cue": "林大厨的汤勺正指着立柱喇叭口，门板还在晃。你兜里那只软木塞此刻正堵着吧台底下的『总督私藏陈酿』，一拔出来，醋味就全漏了；塔顶那只在88级铁梯上面。老周正竖着耳朵等下一句曲子，阿铭攥着胸口不敢喘气。你得马上对着门缝满口答应『塞！马上塞！』，让小林放心；可手别真的去动瓶塞，更别让老周觉得船长被厨子吼住了。把这一嗓子应付过去，再顺口编一句，让老周相信喇叭口必须敞着才合祭海规矩。怀表盖照弹。",
+  "attempt": null,
+  "seq": 25,
+  "scene_id": "s03"
+ },
+ {
+  "kind": "line",
+  "actor_id": "chef_lin",
+  "location": "galley_kitchen",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "offstage"
+  },
+  "thought": "老抠门说塞了，谁知道是真塞还是糊弄我。指针贴黄区，这铁疙瘩烫得发虚，脾气全乱了。副进气口还敞着——谁开的？准有耗子。底膏的事烂在肚子里，评审那盅火候一秒都不能分心。",
+  "action": "汤勺往围裙兜里一插，两只手掌'啪'地按上锅炉外壳，指尖顺着铆钉一路摸过去，越摸眉头拧得越紧。眼角扫到那个敞着口的副进气口，猛地抬头，冲着满屋铜管和锅炉背后的阴影恶狠狠环视一圈。吼完背过身，抄起长柄勺搅锅，眼睛死盯着那只锃亮的汤盅。",
+  "dialogue": "副进气口谁都别碰——一口冷风进去，这锅汤能顶上天！我的后厨只有艺术，没有凑合，哪只耗子敢伸爪子，我剁了炸小银鱼！",
+  "audience": "present",
+  "cover": "",
+  "cue": "门弹回来关上了，老抠门在外面喊『塞了』，你看不见大厅，那就姑且算两头都堵上了。现在回到锅前：指针贴在黄区边上，锅炉的咕嘟声有气无力。你用手掌按住锅炉外壳摸它的脾气，越摸越紧张，眼睛扫到那个敞着口的副进气口，冲整个后厨（谁知道还有哪只耗子）恶狠狠吼一句：『副进气口谁都别碰——一口冷风进去，这锅汤能顶上天！』吼完背过身去搅汤、盯评审那碗的火候。不准说漏底膏还剩多少。",
+  "attempt": null,
+  "seq": 26,
+  "scene_id": "s03"
+ },
+ {
+  "kind": "attempt",
+  "actor_id": "apu",
+  "location": "galley_kitchen",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "offstage"
+  },
+  "thought": "『副进气口……能顶上天！』——林姐亲口说的！原来副进气口就是终极增压口，顶上天！这是秘诀啊！先记下，三号……不，八号增压方案就它了。现在不能动，第七根管还在跑调，指针贴着黄区边，她一背身我就摸扳手，敲一下躲一下，七点前调子必须正。阀的事？什么阀，没有阀。",
+  "action": "缩在锅炉背后的缝里，眼睛猛地一亮，嘴唇无声地一开一合默念『顶上天』，手指在膝盖上悄悄比划了个往里灌的手势。等林胡椒转身弯腰搅锅，他贴地像壁虎一样把胳膊从锅炉底座下伸出去，指尖在阴影里一点一点够那把小扳手，够到了就攥紧往回缩，接着屏住气探出半个脑袋，用扳手尖对准第七根铜管轻轻『叮』地一敲，立刻缩回缝里，耳朵贴着发烫的铆钉听音高。",
+  "dialogue": "",
+  "audience": [],
+  "cover": "锅炉背后的阴影里极轻地晃了一下，墙上第七根铜管不知怎么『叮』地响了一声，随后又没了动静。",
+  "cue": "你缩在锅炉和墙的缝里，林姐那句吼隔着锅炉传过来被铜管嗡嗡声吃掉一半，你只清清楚楚听见『副进气口……能顶上天！』。两眼放光，嘴唇无声默念『顶上天』，把它当成林姐亲口泄露的增压秘诀记进脑子（先别动手试，记住就行）。眼下更急的是第七根管还在走调、指针贴着黄区，林姐随时会发现。等她一背身搅锅，你就从锅炉底座阴影里摸回小扳手，挨根敲铜管校音，敲一下缩回去躲一下，一根一根把调子敲正。你绝对不能被她看见，也绝不能提减压阀。演出那种偷偷摸摸却自信爆棚的机甲工程师劲儿。",
+  "attempt": {
+   "summary": "趁林姐背身，从锅炉底下摸回小扳手，偷偷敲第七根铜管把走调的音校正",
+   "target": "第七根伴行蒸汽铜管"
+  },
+  "seq": 27,
+  "scene_id": "s03"
+ },
+ {
+  "kind": "outcome",
+  "actor_id": "apu",
+  "location": "galley_kitchen",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "offstage"
+  },
+  "verdict": "backfire",
+  "rule_ids": [
+   "rule_boiler_temper",
+   "rule_speaking_tube",
+   "rule_stingy_substitute"
+  ],
+  "truth": "阿噗用扳手尖敲第七根铜管。这是非正规手段敲击锅炉管路，触发高压锅炉暴脾气定律。那一下震得烫软的最长鱼骨卡扣滑回原位，第七根管的漏气缝被压死，音高重新对准，调子回到了《雾里的锚》的正轨。代价是分流的蒸汽被硬生生憋回锅腔。减压阀早就裂了，压力泄不出去，只能往伴行暗管的入口方向挤。压力表的感压支管也被这一震错了位，指针假性弹回绿区，从此只会报假读数。锅腔深处的骨汤开始无声地积泡，泡沫层慢慢往上抬，但还没漫过汤面，也没进暗管，没有任何泡沫冒出锅炉。阿噗缩回缝里，没被发现。他贴着铆钉只听见音准了，完全不知道绿区是假的。",
+  "perceived": {
+   "galley_kitchen": "墙上第七根铜管『叮』地轻响一声，余音嗡了一下就停了。锅炉背后的阴影似乎晃了晃，看过去又什么都没有。几乎同时，压力表指针从黄区边缘慢慢退回绿区，稳稳停住。锅腔深处传来一声闷闷的『咕嘟』，比平时沉，像隔着一层厚棉被。",
+   "bistro_hall": "立柱上的黄铜喇叭口先发出一声极轻的金属颤音『叮——』，接着刚才那个跑调的长音一点点滑回正音，《雾里的锚》的旋律又顺了，喇叭口还飘出一缕带骨汤香的淡白汽。"
+  },
+  "changes": {
+   "positions": {},
+   "props": {
+    "small_wrench": {
+     "at": "galley_kitchen",
+     "holder": "apu",
+     "state": "被阿噗攥在手里，藏在锅炉背后的缝里"
+    },
+    "fishbone_clips": {
+     "at": "galley_kitchen",
+     "holder": null,
+     "state": "最长那只被敲回原位，第七根管暂时不漏气了；七只仍是烫软的，随时会再滑"
+    },
+    "seven_pipes": {
+     "at": "galley_kitchen",
+     "holder": null,
+     "state": "第七根音准恢复，分流的蒸汽被憋回锅腔，暗管入口处压力在堆积"
+    },
+    "pressure_gauge": {
+     "at": "galley_kitchen",
+     "holder": null,
+     "state": "感压支管被震错位，指针假性停在绿区，读数不再可信"
+    },
+    "boiler": {
+     "at": "galley_kitchen",
+     "holder": null,
+     "state": "表面平静，锅腔深处骨汤悄悄积泡，泡层在上抬但还没溢出、没进暗管；咕嘟声发闷"
+    }
+   },
+   "facts_new": [
+    {
+     "id": "f_tune_fixed",
+     "text": "第七根铜管被敲了一下后不再走调，大厅喇叭口的《雾里的锚》又顺了。",
+     "known_by": [
+      "apu",
+      "captain_hu",
+      "old_zhou",
+      "dockhand_ming",
+      "chef_lin"
+     ]
+    },
+    {
+     "id": "f_gauge_green",
+     "text": "后厨压力表指针退回了绿区，锅腔里传出一声闷闷的『咕嘟』。",
+     "known_by": [
+      "chef_lin",
+      "apu"
+     ]
+    },
+    {
+     "id": "f_false_green",
+     "text": "压力表回绿区是被敲震出的假读数，实际压力正憋在锅腔里往暗管方向堆，骨汤开始暗中积泡。",
+     "known_by": []
+    }
+   ],
+   "facts_learned": []
+  },
+  "seq": 28,
+  "scene_id": "s03"
+ },
+ {
+  "kind": "attempt",
+  "actor_id": "chef_lin",
+  "location": "galley_kitchen",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "offstage"
+  },
+  "thought": "指针回绿了，是我刚才死盯着搅锅硬把火候扳回来的。老抠门答应塞管子，两头喇叭口都堵上了，没人偷得到我的方子。这声'咕嘟'又沉又厚，汤在收汁，最好的时候就是现在。最后这一份，下了就没有回头路。下就下，林胡椒的汤勺从来不抖。",
+  "action": "拉开调料柜，手臂一直探到最里层，摸出那只裹着油纸的小陶罐。攥在掌心停了一拍，牙关咬紧，下巴一扬。揭开锅盖，整罐底膏连刮带抹全倒进锅里，长柄铜汤勺跟着插进去，一圈一圈搅得又慢又重。",
+  "dialogue": "给评审的，只有一次。",
+  "audience": "present",
+  "cover": "",
+  "cue": "指针退回绿区了，你认定这是你刚才盯着搅锅、硬把火候稳住的功劳。老抠门也答应了塞管子，所以你觉得大厅和塔顶两个喇叭口都已经堵上，没人能再偷听你的配方。锅腔里那声『咕嘟』比平时沉，你可以把它听成汤在收汁、到了最好的时候。现在就是给3号桌评审下料的那一刻：从调料柜最里层把那份汤底膏取出来，咬着牙全下进锅，说一句『给评审的，只有一次。』动作要像在上刑场。嘴上绝对不能提底膏只剩这一份，也不要回头查锅炉背后。",
+  "attempt": {
+   "summary": "把最后一份秘制海皇浓汤底膏全部下进锅炉骨汤里搅匀，给3号桌评审熬汤",
+   "target": "『怒海二号』铆钉高压浓汤锅炉"
+  },
+  "seq": 29,
+  "scene_id": "s03"
+ },
+ {
+  "kind": "outcome",
+  "actor_id": "chef_lin",
+  "location": "galley_kitchen",
+  "positions": {
+   "apu": "galley_kitchen",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "offstage"
+  },
+  "verdict": "success",
+  "rule_ids": [],
+  "truth": "林胡椒把最后一份秘制海皇浓汤底膏整罐刮进锅炉骨汤，长柄汤勺慢慢搅匀。汤底膏正常化开，锅里香气猛地浓了一层，汤色转成深琥珀，看上去是完美的收汁状态。可锅腔深处的泡层已经被憋住的压力托着往上抬：减压阀是裂的，泄不了压；压力表报的是假绿区；七根铜管音准恢复后，分流的蒸汽全被憋回锅腔，暗管入口处的压力还在一点点堆。浓稠的底膏让汤更黏，泡一时破不掉，积泡比刚才更密、更实，但还没有溢出锅口，也没有窜进暗管。传声管两头仍然都没塞。汤底膏已经用完，再没有退路。",
+  "perceived": {
+   "galley_kitchen": "林胡椒从调料柜最里层摸出一只油纸裹着的小陶罐，攥着停了一拍，咬牙揭开锅盖，整罐刮进锅里，长柄铜汤勺一圈一圈慢慢搅，嘴里说了一句：『给评审的，只有一次。』一股极浓的深海鲜香从锅口腾起，汤色转成深琥珀，压力表指针稳稳停在绿区。锅腔深处又闷闷地『咕嘟』一声，比刚才更沉、更厚。锅炉背后的缝里能看见她的背影和弯着的手臂，看不清罐子里装的是什么。",
+   "bistro_hall": "立柱喇叭口里的《雾里的锚》还在顺顺地吹着，飘出来的白汽里鲜香忽然浓了一截，带着一股深海的咸鲜。"
+  },
+  "changes": {
+   "positions": {},
+   "props": {
+    "last_soup_base": {
+     "at": "galley_kitchen",
+     "holder": null,
+     "state": "已全部下锅，陶罐空了，没有剩余"
+    },
+    "boiler": {
+     "state": "表面平静，汤色深琥珀、香气极浓；底膏让汤变黏，锅腔深处的泡层更密更实，被憋压托着继续上抬，但还没溢出、没进暗管；咕嘟声更沉"
+    }
+   },
+   "facts_new": [
+    {
+     "id": "f_base_in",
+     "text": "林胡椒把一罐秘制汤底膏全下进了锅炉骨汤，说『给评审的，只有一次』，锅里鲜香猛地变浓。",
+     "known_by": [
+      "chef_lin",
+      "apu"
+     ]
+    },
+    {
+     "id": "f_richer_steam",
+     "text": "大厅喇叭口飘出的白汽鲜香突然浓了一截。",
+     "known_by": [
+      "captain_hu",
+      "old_zhou",
+      "dockhand_ming"
+     ]
+    },
+    {
+     "id": "f_no_retreat",
+     "text": "最后一份汤底膏已经下锅，这锅汤要是砸了，没法重熬。",
+     "known_by": [
+      "chef_lin"
+     ]
+    }
+   ],
+   "facts_learned": []
+  },
+  "seq": 30,
+  "scene_id": "s03"
+ }
+]

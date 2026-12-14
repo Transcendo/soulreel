@@ -1,0 +1,13 @@
+{
+  "name": "soulreel-poc",
+  "private": true,
+  "type": "module",
+  "description": "P1 小型验证：同一批点子跑 A/B/C 三条线并盲评。模型后端是本机的 claude 命令行。",
+  "scripts": {
+    "smoke": "node run.mjs --run smoke --smoke",
+    "poc": "node run.mjs --run poc1"
+  },
+  "dependencies": {
+    "yaml": "^2.6.0"
+  }
+}

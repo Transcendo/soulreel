@@ -1,0 +1,58 @@
+[
+  {
+    "scene_id": "s01",
+    "turns": 10,
+    "sm_calls": 4,
+    "checks": 143,
+    "leaks": [],
+    "warnings": []
+  },
+  {
+    "scene_id": "s02",
+    "turns": 5,
+    "sm_calls": 4,
+    "checks": 172,
+    "leaks": [],
+    "warnings": []
+  },
+  {
+    "scene_id": "s03",
+    "turns": 7,
+    "sm_calls": 9,
+    "checks": 496,
+    "leaks": [],
+    "warnings": []
+  },
+  {
+    "scene_id": "s04",
+    "turns": 6,
+    "sm_calls": 4,
+    "checks": 576,
+    "leaks": [],
+    "warnings": []
+  },
+  {
+    "scene_id": "s05",
+    "turns": 10,
+    "sm_calls": 6,
+    "checks": 1221,
+    "leaks": [],
+    "warnings": []
+  },
+  {
+    "scene_id": "s06",
+    "turns": 9,
+    "sm_calls": 6,
+    "checks": 1437,
+    "leaks": [],
+    "warnings": []
+  },
+  {
+    "scene_id": "s07",
+    "turns": 10,
+    "sm_calls": 7,
+    "checks": 1623,
+    "leaks": [],
+    "warnings": []
+  }
+]

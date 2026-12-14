@@ -1,0 +1,178 @@
+[
+ {
+  "kind": "line",
+  "actor_id": "dockhand_ming",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "offstage"
+  },
+  "thought": "五个铜板，半个月的汗。歌一响，谁还低头细看戒指？七点，必须七点整。千万别让人看见内袋鼓着个啥。",
+  "action": "浑身湿透撞开门，雨水顺着下巴往下滴。大步走到八角吧台前，攥紧的拳头一张，五个铜板一枚一枚往橡木台面上拍，啪、啪、啪、啪、啪，一下比一下响。拍完右手立刻缩回去死死按住胸口内袋，左手在裤兜上来回搓，眼睛往门口瞟了两回。",
+  "dialogue": "胡、胡船长……《雾里的锚》……七点整放。唱完我就……我就……",
+  "audience": "present",
+  "cover": "",
+  "cue": "暴雨里你攥着五个铜板冲进灯塔餐吧，攒了半个月的工钱。未婚妻七点到，你要的就是《雾里的锚》准时响起，让歌声把场面撑满。走到吧台前，把五个铜板一枚一枚拍下去，拍得越响越好，像是在给自己壮胆。然后结结巴巴点歌：『胡船长，《雾里的锚》……七点整放。唱完我就……』说到这里卡住，后半句死活说不出口。右手一直按着胸口内袋，按得发紧。内袋里装的是什么，一个字都不许说。",
+  "attempt": null,
+  "seq": 1,
+  "scene_id": "s01"
+ },
+ {
+  "kind": "line",
+  "actor_id": "captain_hu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "offstage"
+  },
+  "thought": "五个铜板，今晚第一口热饭！先锁进钱匣再说。那破发条脆得跟饼干似的，七点能不能转起来天知道——到时候实在不行让阿噗躲后面手摇。老周盯着呢，牛必须吹圆。",
+  "action": "手腕一翻把台面上的铜板扫进钱匣，咔嗒锁上，顺势绕出吧台重重拍了拍阿铭湿透的肩膀，眼角余光瞟了一下4号桌的老周，左手拇指在兜里把怀表盖弹得咔哒咔哒响。",
+  "dialogue": "阿铭！七点整，《雾里的锚》，我给你上风暴角级别的伴奏！想当年我在风暴角替大副操办甲板求婚，浪头三丈高，曲子一个音都没断过！",
+  "audience": "present",
+  "cover": "",
+  "cue": "五个铜板啪啪拍在你的吧台上，这是今晚第一笔进账。马上收进钱匣，动作要快，要显得理所当然。老周在4号桌眼巴巴看着，你得拿出传奇老船长操办海上求婚的派头：拍阿铭的肩膀，许他一首『风暴角级别』的伴奏。话要说得大，答应得要满。你心里清楚那台点唱机的发条锈得多厉害，但这会儿脸上一点都不能露出来。",
+  "attempt": null,
+  "seq": 2,
+  "scene_id": "s01"
+ },
+ {
+  "kind": "inject",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "offstage"
+  },
+  "truth": "老胡吹完牛，顺手去拧点唱机的发条想试一句《雾里的锚》。才转半圈，锈脆的主发条『嘣』地一声断了，唱针在铜唱筒上划出一声又长又尖的怪叫，像海鸥被门夹了尾巴，然后彻底没了声音。点唱机现在完全哑了。",
+  "perceived": {
+   "bistro_hall": "老胡刚拧了两下点唱机的发条，机器肚子里『嘣！』一声脆响，紧接着唱针划出一声长长的、走了调的怪叫，『吱——嘎——』。全场都回过头来，声音戛然而止，点唱机再也不出声了。阿铭按着胸口僵在原地，老周手里的锡杯停在半空。"
+  },
+  "changes": {
+   "props": {
+    "jukebox": {
+     "name": "发条点唱机",
+     "at": "bistro_hall",
+     "holder": null,
+     "state": "主发条断了，彻底哑了"
+    }
+   },
+   "facts_new": [
+    {
+     "id": "f_jukebox_broken",
+     "text": "点唱机主发条当众断了，修好要两枚银币。",
+     "known_by": [
+      "captain_hu",
+      "apu",
+      "old_zhou",
+      "dockhand_ming"
+     ]
+    }
+   ]
+  },
+  "seq": 3,
+  "scene_id": "s01"
+ },
+ {
+  "kind": "line",
+  "actor_id": "captain_hu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "offstage"
+  },
+  "thought": "完了完了，两枚银币！账上就三枚零八个铜板。钱匣里的五个铜板死也不吐。先稳住老周的眼神，回头让阿噗钻机器后面手摇，再不行拿胶布缠上。",
+  "action": "不慌不忙抬手按在点唱机顶盖上，像抚摸老马的鬃毛，脸上焊着淡定的微笑朝全场一扫，左手揣兜里把怀表盖弹得咔哒咔哒响，最后冲阿铭眨了一下眼。",
+  "dialogue": "嘘——它在养神。今晚，换远洋真家伙。",
+  "audience": "present",
+  "cover": "",
+  "cue": "全场都盯着你。阿铭按着胸口，脸都白了，老周的锡杯还举在半空。五个铜板已经锁进钱匣，绝不能吐出来；可这一刻你更不能露怯，这时候认怂，老周四十年的崇拜当场就碎了。脸上焊死传奇船长的淡定，一个字都别解释，往神秘里压：说它在『养神』，再当众许诺『今晚，换远洋真家伙』。话越短越像高人。",
+  "attempt": null,
+  "seq": 4,
+  "scene_id": "s01"
+ },
+ {
+  "kind": "line",
+  "actor_id": "old_zhou",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "offstage"
+  },
+  "thought": "嘣一声加一声长啸，这哪是坏了，这是老机器在给海神报信！胡老船长连眉毛都没动一下，还说『养神』、『远洋真家伙』，这里头的讲究深着呢。阿铭这小子祖坟冒青烟了，今晚有大场面看。",
+  "action": "锡杯『啪嗒』一声磕在木碟上，麦芽水溅了半碟。他猛拍大腿，倒吸一口凉气，半个身子探出4号桌，冲着阿铭的后背直挥手，眼睛却死死盯着点唱机上胡船长那只手。",
+  "dialogue": "嘶——神乎其技啊！外行看热闹，老夫当年在远洋船上听说过，老机器开大戏之前先『断弦敬海神』，听这一嗓子才算请动了龙王！阿铭，你小子今晚有耳福了！",
+  "audience": "present",
+  "cover": "",
+  "cue": "那一声『嘣』加一声怪叫，换了别家店就是机器坏了。可这是胡老船长的店，他还说『养神』『远洋真家伙』。你当年在远洋船上听过老水手的讲究：老机器也得敬海神。锡杯『啪嗒』磕在木碟上，拍大腿，把这事当成宗师级的仪式大声捧出来，顺便替阿铭高兴，今晚有耳福了。",
+  "attempt": null,
+  "seq": 5,
+  "scene_id": "s01"
+ },
+ {
+  "kind": "line",
+  "actor_id": "captain_hu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "offstage"
+  },
+  "thought": "两枚银币修发条？那是抢劫！账上就三枚零八个铜板，阿铭那五个铜板进了匣子就是我的。老周眼珠子都快贴到点唱机上了，这牛皮今晚必须圆住。臭小子阿噗最好哄，给他扣顶高帽子，他能把自己当发条使。至于具体怎么整……我哪知道，他总有歪招。",
+  "action": "背过身去，假装弯腰检查点唱机底座，一把揽过阿噗的脖子拽到跟前，左手拇指在兜里把怀表盖弹得咔哒咔哒咔哒停不下来。",
+  "dialogue": "臭小子，听着：七点之前，随便整点动静，先顶一下。办成了，你就是本船的首席轮机长！",
+  "audience": [
+   "apu"
+  ],
+  "cover": "老胡背对大厅，揽着阿噗的脖子凑在点唱机底座前，像是在指点他看什么精密零件，脸上仍挂着从容的微笑。",
+  "cue": "牛吹出去了，老周还当了真，现在骑虎难下。背过身去，左手拇指疯狂弹怀表盖，在心里算账：修发条要两枚银币，那是抢劫！你账上那点钱经不起。阿噗就在旁边，他是全雾港最好哄的免费劳力。压低声音丢给他一句含糊的场面话：『随便整点动静，先顶一下』，再拿『首席轮机长』当饵钓他上钩。别说具体怎么办，你自己也不知道。",
+  "attempt": null,
+  "seq": 6,
+  "scene_id": "s01"
+ },
+ {
+  "kind": "line",
+  "actor_id": "apu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "offstage"
+  },
+  "thought": "首席轮机长！！老大亲口说的！一个铜板都不能花——老大一弹怀表就是心疼钱，我懂。而且……锅炉那个阀我还没补，正好一起整，两件事一个方案全包圆，林姐不会发现的。这只鱼骨卡扣……对，就是它，绝对是天选零件！",
+  "action": "啪地把额头上的黄铜护目镜推正，压低身子凑到船长耳边，拳头在胸口擂得咚咚响；接着猛一转身，围裙兜里叮当掉出一只鱼骨卡扣和半块干贝，干贝骨碌碌滚到吧台脚下。他却一眼不看干贝，直勾勾盯着地上那只鱼骨卡扣，眼睛越瞪越亮，嘴角咧到耳根。",
+  "dialogue": "老大，包在我身上！我昨晚刚升级了七号增压方案！——放心，一个铜板都不花。",
+  "audience": [
+   "captain_hu"
+  ],
+  "cover": "阿噗凑在船长耳边嘀咕了两句，拍了拍胸口，转身时兜里叮叮当当掉出东西，他蹲在地上盯着一只鱼骨卡扣傻笑。",
+  "cue": "船长刚揽着你脖子亲口许诺：七点前『随便整点动静，先顶一下』，办成了你就是首席轮机长！你等这个头衔等了一辈子，在你耳朵里这就是一道正式工程令。阿铭七点整要听《雾里的锚》，老周正崇拜地盯着。你还记得船长平时一提花钱就弹怀表，所以你自己给任务加码：一个铜板都不能花。请啪地推一下护目镜，压低嗓门拍胸脯接令，用上你的口癖『包在我身上！我昨晚刚升级了×号方案！』。然后猛一转身，让围裙兜里叮当掉出一只鱼骨卡扣和半块干贝。你盯着地上那只鱼骨卡扣，眼睛一亮，好像已经看见了它将变成的伟大机关。不要说出具体方案，只让人看到你已经有了主意。",
+  "attempt": null,
+  "seq": 7,
+  "scene_id": "s01"
+ }
+]

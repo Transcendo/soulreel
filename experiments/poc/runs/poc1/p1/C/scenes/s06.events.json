@@ -1,0 +1,338 @@
+[
+ {
+  "kind": "line",
+  "actor_id": "apu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "bistro_hall",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "bistro_hall"
+  },
+  "thought": "刚才差点把大力钳说漏嘴了，还好泡沫糊住了嘴，没人听清！现在就靠这块表翻盘：全程绿区，铁证如山，喷成这样是锅炉自己想上楼，跟四号方案没关系。护目镜全是雾，那个灰乎乎、站得最稳的大个子肯定是老大，先给他看！",
+  "action": "吐出一口奶白泡沫，甩掉头顶半圈海带，啪地推起糊满白雾的护目镜。他踩着泡沫一溜小跑冲到大厅中央，双手把压力表直直怼到灰雨衣推销员鼻子底下。围裙兜里叮当掉出一颗小螺母和半块干贝，他也不低头看。",
+  "dialogue": "老大你看！全程绿区！一格都没掉过——这锅不是我炸的，是汤自己热血上头，要上楼给海神敬酒！",
+  "audience": "present",
+  "cover": "",
+  "cue": "喷发后死寂十秒，你顶着满头奶白泡沫，怀里紧紧抱着刚震脱的压力表，指针稳稳停在绿区。这是你洗清嫌疑的唯一证据：裂阀的事千万不能被林姐知道，现在只要证明锅炉『全程绿区』，喷成这样就不是你的锅！冲到大厅中央，把压力表高高举到灰雨衣贵客面前喊：『老大你看！全程绿区！』越理直气壮越好。推护目镜，兜里掉点东西，邀功要邀得热血上头。",
+  "attempt": null,
+  "seq": 54,
+  "scene_id": "s06"
+ },
+ {
+  "kind": "line",
+  "actor_id": "raincoat_salesman",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "bistro_hall",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "bistro_hall"
+  },
+  "thought": "表到点，指针在绿区，格子全对上了。顶棚漏雨已经记过。泡沫？条款里没这一项。签完就走，隔壁码头锅炉房还等着。",
+  "action": "面无表情地低头，透过脑门上垂下来的那条胶布对一眼压力表，又弹开银怀表盖核了核，啪地合上。从公文包里抽出免检回执，拧开钢笔沙沙签名，盖住滴着汤沫的吧台，『啪』一声拍下。",
+  "dialogue": "三分钟……绿区……按条款，合格。免检回执，一式一份。签收栏，船长。",
+  "audience": "present",
+  "cover": "",
+  "cue": "你满头泡沫，脑门上还粘着刚弹过来的胶布，但你只认表格。一个戴护目镜的水獭把压力表举到你面前，指针在绿区。对着你的银怀表核对：三分钟到点，绿区，按条款就是合格。面无表情地念出来：『三分钟……绿区……按条款，合格。』然后从公文包抽出免检回执，签字，『啪』一声拍在吧台上。整个大厅一片狼藉，你一个字都不评论：条款里没有『泡沫』这一项。",
+  "attempt": null,
+  "seq": 55,
+  "scene_id": "s06"
+ },
+ {
+  "kind": "line",
+  "actor_id": "raincoat_salesman",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "bistro_hall",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "bistro_hall"
+  },
+  "thought": "嘴角这团东西黏糊糊的，不体面。抹掉，找口酒冲一冲，签收完马上走。……等等。这是什么。条款里没有这一项。",
+  "action": "面无表情地用食指抹掉嘴角那团奶白汤沫，在雨衣袖口蹭了蹭。顺手端起吧台上那杯灌满奶沫的酒，抿了一口，准备咽下去冲味。下一秒整个人定住：钢笔停在半空，眉头没来得及皱，眼珠一动不动，脑门上那条胶布轻轻晃了一下。",
+  "dialogue": "这酸甜回甘……",
+  "audience": "present",
+  "cover": "",
+  "cue": "表签完了，流程走完，本该转身就走。但你嘴角黏着一团奶白汤沫，很不体面。用手指抹掉，顺手端起吧台上那杯被汤沫灌满的酒抿一口：只是想冲掉嘴里的怪味。结果这是你这辈子吃过最好吃的东西，比你签过的任何一份保单都让你动摇。整个人僵住，脱口而出半句『这酸甜回甘……』，然后卡住，你的风险评估系统当场死机。不要解释，也不要夸完，就僵在那儿。",
+  "attempt": null,
+  "seq": 56,
+  "scene_id": "s06"
+ },
+ {
+  "kind": "attempt",
+  "actor_id": "captain_hu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "bistro_hall",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "bistro_hall"
+  },
+  "thought": "酸甜回甘？！醋是酸的，焦糖是甜的，这一口全尝出来了！再让他喝第二口，配方就写进黑皮本子了。先把杯子抢回来，嘴上找补成总督的口味。他刚说合格、要船长签字，赶紧签了把他的手占住，别让他再碰杯。老周就在旁边看着，笑不能垮。",
+  "action": "顶着一头泡沫爆炸头扑到吧台边，左手拇指把怀表盖弹得咔哒、咔哒、咔哒停不下来，右手连杯带沫从灰雨衣指缝里一把抽走，藏到身后。脸上的笑焊得死死的，冷汗顺着泡沫往下淌。他又空出一根手指，去够吧台上那支钢笔。",
+  "dialogue": "总督……总督的口味！想当年风暴角断了淡水，老总督拿……拿海水里泡的野苹果——（咔哒）不对，是陈年海葡萄！酿了三十年，酸那是海，甜那是……海神的眼泪！第二口要折寿的！签字是吧？船长来，船长来！",
+  "audience": "present",
+  "cover": "",
+  "cue": "他抿了那杯『总督陈酿』！苹果醋兑焦糖！你亲耳听见他说『酸甜回甘』：醋是酸的，焦糖是甜的，评审一口就尝出了配方！拇指在怀表盖上停不下来，咔哒咔哒咔哒。脸上还要焊死传奇船长的笑，满头冷汗强行圆：『总督……总督的口味！』再顺嘴编半句航海典故往回找补，越说越心虚，越编越绊自己。老周就在旁边看着，绝不能露怯。",
+  "attempt": {
+   "summary": "从评审手里抢走那杯假陈酿，不让他喝第二口，同时抓起钢笔去签那张回执",
+   "target": "灰雨衣推销员手里的酒杯和吧台上的钢笔"
+  },
+  "seq": 57,
+  "scene_id": "s06"
+ },
+ {
+  "kind": "outcome",
+  "actor_id": "captain_hu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "bistro_hall",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "bistro_hall"
+  },
+  "verdict": "partial",
+  "rule_ids": [],
+  "truth": "老胡成功把那杯泡沫陈酿从推销员指缝里抽走藏到身后，推销员没能喝第二口。但钢笔是推销员自己的，回执由他这个查勘方签发，根本不需要老胡签字：老胡的手指刚碰到笔杆，推销员就条件反射地把笔抽回，插进胸袋，又把已签好的免检回执往吧台中央推了推。老胡脱口而出的『海水里泡的野苹果』离苹果醋只差一步，推销员完全没往心里去。他此刻满脑子都是嘴里那口汤的余味，以及自己的风险判断为什么动摇了。他正僵着，嘴唇发抖，离夺门而逃只差一句话。",
+  "perceived": {
+   "bistro_hall": "胡老船长顶着泡沫爆炸头扑到吧台前，怀表盖咔哒咔哒响个不停，一把把那杯满是奶白泡沫的陈酿从灰雨衣手里抽走，背到身后。他满脸冷汗，笑容却纹丝不动，嘴里滔滔不绝：先说是『野苹果』，又改口成『陈年海葡萄』，酸的是海，甜的是海神的眼泪，喝第二口要折寿。他伸手去够吧台上的钢笔，灰雨衣先一步把笔抽回来插进胸袋，手指在那张已经签好字的回执上按了按，推到吧台中央。灰雨衣的手还悬在半空，像刚才那只杯子还在手里一样。他盯着自己的指尖，喉结上下滚了一下，嘴唇在发抖，一个字也没说。"
+  },
+  "changes": {
+   "positions": {},
+   "props": {
+    "fake_vintage": {
+     "at": "bistro_hall",
+     "holder": "captain_hu",
+     "state": "被老胡藏在身后，满杯奶白泡沫，杯沿缺了推销员抿过的一口"
+    },
+    "pocket_watch": {
+     "at": "bistro_hall",
+     "holder": "captain_hu",
+     "state": "表盖被拇指连弹，咔哒声停不下来"
+    },
+    "exemption_receipt": {
+     "at": "bistro_hall",
+     "holder": null,
+     "state": "已签字，平放在吧台中央，『免检』二字朝上"
+    }
+   },
+   "facts_new": [
+    {
+     "id": "f_hu_snatched_cup",
+     "text": "老胡把陈酿从灰雨衣手里抢走藏在身后，嘴上先说『野苹果』，又改口成『陈年海葡萄』，还说第二口要折寿。",
+     "known_by": [
+      "captain_hu",
+      "old_zhou",
+      "raincoat_salesman"
+     ]
+    },
+    {
+     "id": "f_pen_withdrawn",
+     "text": "老胡伸手去拿钢笔，灰雨衣先把笔抽回插进胸袋，把签好的回执推到吧台中央，不需要老胡签字。",
+     "known_by": [
+      "captain_hu",
+      "old_zhou",
+      "raincoat_salesman"
+     ]
+    },
+    {
+     "id": "f_salesman_shaken",
+     "text": "推销员满脑子都是那口汤的余味，根本没注意老胡说漏的『野苹果』，正因为自己的风险判断被一口汤动摇而方寸大乱。",
+     "known_by": [
+      "raincoat_salesman"
+     ]
+    }
+   ],
+   "facts_learned": []
+  },
+  "seq": 58,
+  "scene_id": "s06"
+ },
+ {
+  "kind": "attempt",
+  "actor_id": "raincoat_salesman",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "bistro_hall",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "bistro_hall"
+  },
+  "thought": "二十年……二十年没有一样东西能让我的笔停下来。那口东西是什么？哪一栏都填不进去。表格签了，流程走完了，必须走，现在就走，再尝一口我这本子就废了。",
+  "action": "悬着的手猛地缩回，攥成拳。他一把合上公文包，咔嗒扣死，银怀表塞进雨衣口袋，脑门上那条胶布也不摘，起身时高脚凳被带得晃了一下。他盯着地板上的泡沫，大步走向大门，一眼没回头。",
+  "dialogue": "这……这风险……这不在条款里……",
+  "audience": "present",
+  "cover": "",
+  "cue": "你的手还悬在半空，舌头上那口东西还在回味。这不在任何条款里，你的风险判断二十年没动摇过，现在却被一口不知道是什么的东西撬开了缝，再待一秒你就要失态。结巴出一句『这……这风险……这不在条款里……』，抓起公文包冲进暴雨，用力摔上大门，一眼都别回头。",
+  "attempt": {
+   "summary": "抓起公文包冲出大门进入暴雨，用力摔上门",
+   "target": "大门"
+  },
+  "seq": 59,
+  "scene_id": "s06"
+ },
+ {
+  "kind": "outcome",
+  "actor_id": "raincoat_salesman",
+  "location": "offstage",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "bistro_hall",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "offstage"
+  },
+  "verdict": "success",
+  "rule_ids": [],
+  "truth": "推销员被那一口『陈酿兑浓汤』的余味彻底打乱了风险判断，又羞于承认，只想尽快离开。他没摘脑门上的胶布，扣好公文包、揣起银怀表，冲进暴雨，反手用力摔上大门。门板一震，松垮挂绳上的翻转木招牌啪嗒翻了个面，朝外那面变成『今日打烊』。屋里没有一个人往门口看，都盯着吧台上那张回执，或者盯着天花板。推销员没有说出自己的身份，所以谁也不知道他是卖保险的。",
+  "perceived": {
+   "bistro_hall": "灰雨衣男人那只悬在半空的手猛地攥成拳头缩了回去。他咔嗒一声扣死公文包，把银怀表塞进雨衣口袋，脑门上还贴着那条胶布。起身时高脚凳被带得晃了一下。他低头盯着满地泡沫，结结巴巴丢下一句『这……这风险……这不在条款里……』，一眼没回头，大步冲进门外的暴雨。大门『砰』地摔上，震得吧台上的锡杯一跳，门框上的雨水和泡沫一起簌簌往下掉。门后似乎还有一声轻轻的木头啪嗒响，被雨声盖住了。吧台中央只剩那张签好的回执，『免检』两个字朝上。"
+  },
+  "changes": {
+   "positions": {
+    "raincoat_salesman": "offstage"
+   },
+   "props": {
+    "door_sign": {
+     "name": "门口翻转木招牌",
+     "at": "bistro_hall",
+     "holder": null,
+     "state": "被摔门震翻了个面，朝外一面写着『今日打烊』，挂绳更松，谁都没注意到"
+    },
+    "salesman_watch": {
+     "name": "推销员的银怀表",
+     "at": "offstage",
+     "holder": "raincoat_salesman",
+     "state": "塞在雨衣口袋里，随主人消失在雨夜"
+    },
+    "duct_tape": {
+     "name": "老胡的万能胶布",
+     "at": "offstage",
+     "holder": "raincoat_salesman",
+     "state": "一截还贴在推销员脑门上，被带出门外"
+    }
+   },
+   "facts_new": [
+    {
+     "id": "f_salesman_fled",
+     "text": "灰雨衣男人留下一句『这风险……这不在条款里……』，抓起公文包冲进暴雨，大门被他用力摔上。",
+     "known_by": [
+      "captain_hu",
+      "chef_lin",
+      "apu",
+      "old_zhou"
+     ]
+    },
+    {
+     "id": "f_sign_flipped_closed",
+     "text": "摔门的震动让门口招牌翻了面，朝外的一面变成『今日打烊』。",
+     "known_by": []
+    },
+    {
+     "id": "f_receipt_left",
+     "text": "吧台中央留下一张已签字的回执，『免检』二字朝上，签字人已经离开。",
+     "known_by": [
+      "captain_hu",
+      "chef_lin",
+      "apu",
+      "old_zhou"
+     ]
+    }
+   ],
+   "facts_learned": []
+  },
+  "seq": 60,
+  "scene_id": "s06"
+ },
+ {
+  "kind": "line",
+  "actor_id": "captain_hu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "bistro_hall",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "offstage"
+  },
+  "thought": "免检……免检！金船锚评审连评都懒得评，直接把咱们免了！他临走那句酸甜回甘，苹果醋兑焦糖八成全尝出来了，黑皮本子上准写着生锈铁锚。全雾港水手明天就要拿我下酒，赎大帆船的梦算是彻底沉了。老周就坐在旁边，酒的事一个字都不能漏。",
+  "action": "顶着一头泡沫爆炸头，一把抓起吧台中央的回执凑到鼻尖，眯眼盯着那两个字。左手拇指把怀表盖弹得咔哒、咔哒、咔哒越弹越急，脸上焊死的笑一寸一寸往下塌。他慢慢扭头，先看林胡椒，再看阿噗，回执在手里抖个不停。",
+  "dialogue": "免……免检。（咔哒）免——检……他连评都不评了，直接把咱们给免了！",
+  "audience": "present",
+  "cover": "",
+  "cue": "评审摔门走了，吧台中央那张签好字的回执『免检』二字朝上。你一把抓起来，凑到眼前念出『免检』两个字，声音越念越虚。在你看来，这等于金船锚评审直接免了本店的评审资格；他走前那句『酸甜回甘』更像是连苹果醋兑焦糖都尝出来了。怀表盖再咔哒几下，跟林大厨、阿噗对一眼，三个人一起抱头喊出：『完了——生锈铁锚！』注意老周就坐在旁边，你的笑可以崩，但别说出酒是假的。",
+  "attempt": null,
+  "seq": 61,
+  "scene_id": "s06"
+ },
+ {
+  "kind": "line",
+  "actor_id": "chef_lin",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "bistro_hall",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "offstage"
+  },
+  "thought": "免检？连尝都不尝就走了，学院派的最高羞辱！他喝了一口泡沫就说『酸甜回甘』，那是我的汤！他尝到了，然后跑了，这就是判决。天花板上滴下来的是我最后一口底膏，三天三夜全挂在上面。这事死也不能让老抠门和小捣蛋鬼知道，他们知道了我就再也抬不起头了。",
+  "action": "她一把从胡铁锚手里抢过回执，鼻尖几乎贴上那两个字，脸色从白转青，描金汤盅还死死搂在胸口。她猛地抬头，一滴奶白汤沫正从天花板落下，啪地砸在她眉心。她僵住，喉咙一紧，抽出长柄铜汤勺在吧台沿上胡乱砸了一串，不是三短一长，节奏全乱了。",
+  "dialogue": "完了，生锈铁锚！他尝了一口，说酸甜回甘，然后跑了！……看什么看？我的后厨只有艺术，没有凑合！底料我、我还有的是！阿噗，去把门打开，把人给我追回来！",
+  "audience": "present",
+  "cover": "",
+  "cue": "『完了——生锈铁锚！』一喊完，你抬头看见天花板在往下滴汤。那是你今晚唯一的一锅，最后一份底膏全在上面。这件事打死也不能让胡老板和阿噗知道。你咬着牙，用你的口癖硬撑排面：『我的后厨只有艺术，没有凑合……底料我、我还有的是！』说到一半嘴硬得发颤，可以拿汤勺乱敲点什么来掩饰。别解释，别认错。",
+  "attempt": null,
+  "seq": 62,
+  "scene_id": "s06"
+ },
+ {
+  "kind": "line",
+  "actor_id": "old_zhou",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "bistro_hall",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "offstage"
+  },
+  "thought": "三个人哭丧着脸，外行！评审尝了一口就嘴唇发抖、钢笔都停了，那是被绝学镇住了魂。『免检』——免的是检验，意思是这店不用他评，他评不起！连指南都管不了的店，这不就是金船锚之上？杯里这口奶沫白捡的，今晚我是见证人，回码头头一个吹。",
+  "action": "满头泡沫爆炸头，锡酒杯『啪嗒』磕在木碟上，猛拍大腿，倒吸一口长长的凉气，把糊满泡沫的麦芽水高高举起，冲着还在摇晃的大门和吧台上那张回执来回指。",
+  "dialogue": "嘶——评审被吓跑了！胡老船长这一招，连指南都不敢打分啊！『免检』——这是认栽了，外行看热闹，这叫“不在条款里”的店！",
+  "audience": "present",
+  "cover": "",
+  "cue": "你从头看到尾：灰雨衣评审抿了一口胡老船长的总督陈酿，整个人僵住，说了句『这风险不在条款里』，然后头也不回地逃进雨里。他们三个在抱头哀嚎，你却觉得这是天大的喜事：评审是被绝学震住，不敢久留。锡杯『啪嗒』磕在木碟上，猛拍大腿，倒吸一口凉气，举起糊满泡沫的麦芽水，用你的捧哏腔说：『嘶——评审被吓跑了！胡老船长这一招，连指南都不敢打分啊！』只回应这一下就够了，不要长篇。",
+  "attempt": null,
+  "seq": 63,
+  "scene_id": "s06"
+ },
+ {
+  "kind": "line",
+  "actor_id": "apu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "bistro_hall",
+   "chef_lin": "bistro_hall",
+   "old_zhou": "bistro_hall",
+   "raincoat_salesman": "offstage"
+  },
+  "thought": "林姐让我去追人……可老大和林姐的脸都塌了，生锈铁锚？那是全港笑柄啊！可表明明是绿的，一格都没掉！不对劲，但表是我唯一的证据，死也不能撒手。阀门？什么阀门，我什么都没说过。",
+  "action": "刚迈半步又定住，扭头看见老大和林姐塌下去的脸，和他们对视一眼，三人同时抱头。他一手抱头一手死死把压力表夹在胳肢窝，顶着满头泡沫原地蹦起来大喊，喊完无辜地眨眨眼，低头盯着怀里的绿指针，围裙兜里叮当掉出半块干贝。",
+  "dialogue": "完了——生锈铁锚！……理论上，绿区不应该是这个结局啊？",
+  "audience": "present",
+  "cover": "",
+  "cue": "你抱着那块全程绿区的压力表，刚刚还觉得自己铁证如山。现在船长念出『免检』，林姐喊『生锈铁锚』，周爷爷却在拍大腿叫好，你的脑子转不过来了。林姐命令你去开门追人，可你一扭头先看见老大和林姐的脸都塌了。这一拍你不出门，就站在原地。你和他们对视一眼，三个人同时抱头，你跟着大喊『完了——生锈铁锚！』。喊完再顶着泡沫无辜地眨眨眼，低头看怀里的表，嘀咕一句类似『理论上……绿区不应该是这个结局啊？』。最后你依然要死死护住这块表，绝不提阀门的事。只演一个动作加一两句话，短促一点。",
+  "attempt": null,
+  "seq": 64,
+  "scene_id": "s06"
+ }
+]

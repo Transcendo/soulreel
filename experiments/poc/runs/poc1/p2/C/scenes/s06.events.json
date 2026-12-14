@@ -1,0 +1,439 @@
+[
+ {
+  "kind": "inject",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "lantern_deck",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "offstage"
+  },
+  "truth": "19:00整，大厅木门被暴雨推开，阿铭的未婚妻收伞站在门口。门外是雾港码头的煤气灯，她整个人只剩一个背光剪影。同一刻，墙里七根铜管同时拔到副歌最高音，整栋灯塔像一只巨大的汽笛那样嗡嗡共振，立柱喇叭口和塔顶喇叭口里涌起越来越近的咕噜涨潮声。",
+  "perceived": {
+   "bistro_hall": "门轴吱呀一声，冷雨灌进大厅。门口站着一个撑伞的背光剪影，看不清脸，只看得见轮廓，是阿铭等的那个人。同一秒，立柱喇叭口里的《雾里的锚》猛地冲进副歌最高音，桌上的贝壳垫跟着嗡嗡发抖。喇叭口深处传来一阵越来越近的咕噜咕噜涨潮声，带着浓得化不开的骨汤鲜香。",
+   "galley_kitchen": "七根铜管一起尖啸，抖得像要从墙上挣脱，头顶的铸铁平底锅叮当乱撞。锅炉腔里咕嘟咕嘟响个不停，越来越急。压力表指针却纹丝不动，一直停在绿区。",
+   "lantern_deck": "脚下整座塔在嗡嗡吼，铁梯扶手跟着震。墙边的塔顶喇叭口里涌上来一阵咕噜咕噜的涨潮声，越来越近，带着骨汤香。卡着红纸的软木塞在窗框缝里一跳一跳地松动。透镜照常旋转。"
+  },
+  "changes": {
+   "positions": {
+    "fiancee_extra": "bistro_hall"
+   },
+   "props": {
+    "seven_pipes": {
+     "state": "七根同时尖啸进入副歌最高音，整栋塔共振，泡沫即将冲出喇叭口"
+    }
+   },
+   "facts_new": [
+    {
+     "id": "f_fiancee_arrives",
+     "text": "阿铭的未婚妻背光推门进了大厅。",
+     "known_by": [
+      "apu",
+      "old_zhou",
+      "dockhand_ming"
+     ]
+    },
+    {
+     "id": "f_tower_roar",
+     "text": "七根铜管同时冲上副歌最高音，整栋塔都在共振，两个喇叭口深处涌起咕噜涨潮声。",
+     "known_by": [
+      "apu",
+      "old_zhou",
+      "dockhand_ming",
+      "captain_hu",
+      "chef_lin"
+     ]
+    }
+   ],
+   "facts_learned": []
+  },
+  "seq": 46,
+  "scene_id": "s06"
+ },
+ {
+  "kind": "line",
+  "actor_id": "dockhand_ming",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "lantern_deck",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "bistro_hall"
+  },
+  "thought": "就是这一秒！管子吼得够响，她听不见我抖……别看戒指，看我，看光……红光扫过来了，跪！",
+  "action": "椅子哐当往后一倒，扑通单膝砸在3号桌旁的地板上，正好卡在红光扫过的那道缝里。右手哆嗦着伸进上衣内袋，掏了两次才抠出那枚弯船钉戒指，高高举过头顶，手抖得像在甩缆绳，左手在膝盖上死命搓。脖子梗着望向门口那个背光的影子，满头汗珠子直往下砸。",
+  "dialogue": "我……那个……锚……雾里的……你……你……",
+  "audience": "present",
+  "cover": "",
+  "cue": "她来了，就站在门口，背着光。喇叭口里《雾里的锚》正冲进副歌最高音，整张桌子都在抖。这就是你练了一个礼拜的那一秒，可你嗓子眼像被缆绳勒住了。扑通一声单膝跪下，从内袋掏出那枚船钉戒指，高高举起。嘴里只能挤出半截半截的词，比如『我……那个……锚……你……』，一句完整的话都别说出来。手抖得像在甩缆绳。",
+  "attempt": null,
+  "seq": 47,
+  "scene_id": "s06"
+ },
+ {
+  "kind": "attempt",
+  "actor_id": "apu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "lantern_deck",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "bistro_hall"
+  },
+  "thought": "副歌最高音！阿铭跪了，门口那个人来了，就差这一口气！管子抖成这样是和声过载，抱住它、箍死它，副歌就撑完了，首席轮机长当着周爷爷的面钉死！那咕噜咕噜声？低音声部加厚了，好事。阀？什么阀。",
+  "action": "扑到立柱前，嘴里的小扳手一吐攥进手心，胳膊上的备用铜管箍往喇叭口那根铜管上一套，张开双臂连人带箍死死抱住发烫的管身，脸贴着黄铜被烫得龇牙，护目镜磕得歪到一边，两只脚蹬住立柱底座往上使劲，围裙兜里又叮当掉出一只鱼骨卡扣。",
+  "dialogue": "周爷爷看好了！首席轮机长人肉稳压——副歌一个音都不许断！阿铭，跪稳了，顶上天！",
+  "audience": "present",
+  "cover": "",
+  "cue": "你在后厨听见了，副歌最高音！老大说过『加把劲，顶上去』，林姐也说过『顶上天』，这就是你的七号和声方案的实战时刻。可是墙上的铜管抖得像要挣脱，剩下那几只鱼骨卡扣在一只只崩飞。你抄起工具钩上的备用铜管箍撞出弹簧门，冲到大厅立柱那儿，张开双臂死死抱住喇叭口那根铜管，非把副歌撑完不可。管子一抖就把你甩得双脚离地，你还要大声喊一句给自己打气的热血台词。减压阀的事，一个字都不准漏。",
+  "attempt": {
+   "summary": "用备用铜管箍加全身体重死死抱住剧烈颤抖的喇叭口铜管，想压住共振、把副歌撑完",
+   "target": "黄铜传声管（大厅立柱喇叭口段）"
+  },
+  "seq": 48,
+  "scene_id": "s06"
+ },
+ {
+  "kind": "outcome",
+  "actor_id": "apu",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "lantern_deck",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "bistro_hall"
+  },
+  "verdict": "backfire",
+  "rule_ids": [
+   "rule_boiler_temper",
+   "rule_speaking_tube",
+   "rule_stingy_substitute",
+   "rule_cartoon_resilience"
+  ],
+  "truth": "阿噗把铜管箍套在立柱铜管上，又用全身体重去压。这等于在暗管出口前硬塞了一道异物卡死，锅腔里膨胀十倍的骨汤泡沫被逼得猛冲。后厨剩下那几只鱼骨卡扣同时崩飞，七根铜管一齐咆哮到副歌最高音。憋着的泡沫顺两条伴行暗管同时冲上来：一路从大厅立柱喇叭口喷出，一路冲到塔顶。塔顶喇叭口炸出奶白泡沫，把卡在窗框里的软木塞顶飞，红色焦糖玻璃纸像蝴蝶一样飘出窗外。透镜照常旋转，纯白光束一圈圈扫过漫天泡沫，泡沫闪闪发亮。立柱铜管被反冲甩得乱抖，阿噗连人带箍被甩得双脚离地，挂在管子上晃。铜管箍松了半圈，咣啷咣啷乱响。锅腔正在被喷空，减压阀已经在阀座上松动，还没冲出来。所有人毫发无伤。",
+  "perceived": {
+   "bistro_hall": "小师父刚扑上去抱住立柱铜管，喇叭口就爆出一记震塔的副歌最高音，七重音一齐冲上屋顶。紧接着一大团奶白、带浓郁鲜香的泡沫像雪崩一样从喇叭口轰出来，漫天飘落。铜管疯狂乱抖，戴护目镜的小水獭被甩得双脚离地，挂在管子上晃来晃去，管箍咣啷乱响。窗外那道一直扫过3号桌的红光变成了纯白，一圈圈扫过满屋泡沫，泡沫闪闪发亮，像下了一场会发光的雪。头顶深处传来同样的轰鸣和喷涌声，整栋塔都在吼。",
+   "lantern_deck": "墙边喇叭口突然吼出震耳的副歌高音，紧接着喷出一大团奶白骨汤泡沫，糊了老胡一脸一胡子，头发蓬成爆炸头。卡在窗框里的软木塞啵地被顶飞，那张红色焦糖玻璃纸像蝴蝶一样飘出窗外，消失在雾里。透镜照常转着，白光一圈圈切过满灯室的泡沫，亮得晃眼。脚下整座塔在轰鸣、共振。",
+   "galley_kitchen": "七根铜管同时尖啸到顶，剩下的鱼骨卡扣噼里啪啦全崩飞了，砸得头顶的平底锅叮当乱响。锅炉里传出一阵往上抽的咕噜轰鸣，腔里的东西正在被往暗管里狂抽。墙里的铜管一路震到楼上。压力表指针依旧死死停在绿区。"
+  },
+  "changes": {
+   "positions": {},
+   "props": {
+    "seven_pipes": {
+     "state": "鱼骨卡扣全部崩飞，七根管同时咆哮最高音，泡沫正从两个喇叭口狂喷"
+    },
+    "fishbone_clips": {
+     "state": "全部崩飞，散落后厨各处"
+    },
+    "pipe_clamp": {
+     "at": "bistro_hall",
+     "holder": "apu",
+     "state": "套在立柱喇叭口铜管上，松了半圈，咣啷乱响"
+    },
+    "speaking_tube": {
+     "state": "大厅和塔顶两个喇叭口同时狂喷奶白骨汤泡沫"
+    },
+    "top_cork": {
+     "state": "被泡沫顶飞，不知滚到哪去了"
+    },
+    "caramel_wrapper": {
+     "at": "offstage",
+     "state": "像蝴蝶一样飘出窗外，落进雾里"
+    },
+    "fresnel_lens": {
+     "state": "照常旋转，纯白光束扫过漫天泡沫，泡沫闪闪发亮；红光消失"
+    },
+    "boiler": {
+     "state": "腔内泡沫正被抽空往暗管喷，咕噜轰鸣"
+    },
+    "relief_valve": {
+     "state": "在阀座上松动，随时会被冲脱"
+    }
+   },
+   "facts_new": [
+    {
+     "id": "f_double_eruption",
+     "text": "大厅立柱喇叭口和塔顶喇叭口同时喷出奶白骨汤泡沫，副歌最高音震彻全塔。",
+     "known_by": [
+      "apu",
+      "old_zhou",
+      "dockhand_ming",
+      "captain_hu",
+      "chef_lin"
+     ]
+    },
+    {
+     "id": "f_apu_dangling",
+     "text": "阿噗抱着乱抖的立柱铜管，被甩得双脚离地挂在半空。",
+     "known_by": [
+      "apu",
+      "old_zhou",
+      "dockhand_ming",
+      "chef_lin"
+     ]
+    },
+    {
+     "id": "f_red_paper_gone",
+     "text": "塔顶软木塞被泡沫顶飞，红玻璃纸飘出窗外；光束变回纯白，扫过满室泡沫，闪闪发亮。",
+     "known_by": [
+      "captain_hu",
+      "old_zhou",
+      "dockhand_ming",
+      "apu"
+     ]
+    },
+    {
+     "id": "f_clips_all_gone",
+     "text": "后厨剩下的鱼骨卡扣全部崩飞，锅炉里传出往上抽的咕噜轰鸣。",
+     "known_by": [
+      "chef_lin"
+     ]
+    }
+   ],
+   "facts_learned": [
+    {
+     "fact_id": "f_foam_rising",
+     "by": [
+      "chef_lin"
+     ]
+    }
+   ]
+  },
+  "seq": 49,
+  "scene_id": "s06"
+ },
+ {
+  "kind": "inject",
+  "location": "galley_kitchen",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "lantern_deck",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "bistro_hall"
+  },
+  "truth": "锅腔被抽空的最后一股反冲把松动的减压铜阀从阀座上啵地冲脱。铜阀落进灶台下涌出的一层泡沫里，顺着地面滑向弹簧门，从门底缝滑进大厅，停在立柱下方。阀身上有一圈新鲜的钳口咬痕。锅炉咕噜一声泄了气，安静下来。弹簧门被气浪推得来回晃，露出缝隙，大厅的白光和泡沫在门缝里一闪一闪。",
+  "perceived": {
+   "galley_kitchen": "锅炉侧面啵的一声，有个铜疙瘩被冲飞，掉进地上的泡沫里，打着转一路滑出弹簧门底缝。锅炉长长吐了口气，咕噜声停了，压力表指针还是停在绿区。弹簧门被气浪推得一开一合，门缝里能看见大厅白光乱闪，奶白的东西像雪一样往下落，那边还在吼着副歌。",
+   "bistro_hall": "弹簧门底下咕噜涌出一摊泡沫，一只亮晶晶的铜疙瘩顺着泡沫滴溜溜滑进大厅，打了两个转，停在立柱底下、小师父晃荡的脚尖正下方。弹簧门被一股气浪顶得前后乱晃。",
+   "lantern_deck": "脚下传来一声闷响，塔身的共振弱了半拍，喇叭口还在往外吐泡沫。"
+  },
+  "changes": {
+   "positions": {},
+   "props": {
+    "relief_valve": {
+     "at": "bistro_hall",
+     "holder": null,
+     "state": "被冲脱，滑进大厅立柱底下的泡沫里，阀身有一圈钳口咬痕"
+    },
+    "boiler": {
+     "state": "腔里喷空了，咕噜声停了"
+    }
+   },
+   "facts_new": [
+    {
+     "id": "f_valve_out",
+     "text": "一只带钳口咬痕的减压铜阀顺着泡沫从弹簧门底下滑进大厅，停在立柱下。",
+     "known_by": [
+      "apu",
+      "old_zhou",
+      "dockhand_ming"
+     ]
+    },
+    {
+     "id": "f_boiler_empty",
+     "text": "锅炉侧面有个铜疙瘩被冲飞，滑出了弹簧门，锅炉泄了气安静下来；门缝里能看见大厅白光乱闪、泡沫像雪一样落。",
+     "known_by": [
+      "chef_lin"
+     ]
+    }
+   ],
+   "facts_learned": []
+  },
+  "seq": 50,
+  "scene_id": "s06"
+ },
+ {
+  "kind": "attempt",
+  "actor_id": "chef_lin",
+  "location": "galley_kitchen",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "lantern_deck",
+   "chef_lin": "galley_kitchen",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "bistro_hall"
+  },
+  "thought": "锅炉吐完气就哑了，表还卡在绿区，外头白光乱闪、雪往下落，副歌还在吼。这不是事故，是评审设的局，考我顶着乱子能不能稳稳出菜。传声管老抠门当面答应塞上了，现在两头都在喷，要么他骗我，要么这场面就是他配合评审安排的。手里这盅没有第二碗，现在不端出去，就永远端不出去了。剩几碗是我的事，谁也别想从我嘴里问出来。",
+  "action": "把汤盅死死护在胸口，左手捏耳柄，右手掌心虚盖住盅口挡泡沫。长柄铜汤勺横咬在牙间，弓背沉肩，一肩膀撞开弹簧门，侧身挤出去，脚尖踩着地上的泡沫一步不滑。",
+  "dialogue": "评审要看的是这盅汤，不是你们的烟花。谁都别挡我的路！",
+  "audience": "present",
+  "cover": "",
+  "cue": "锅炉刚吐完气就没声了，压力表还停在绿区，可门缝里白光乱闪，'雪'在往下落，副歌还在吼。你手里捏着唯一一盅深海皇冠浓汤，没有第二碗。评审就在外面，现在不端出去就永远端不出去了。用肩膀撞开弹簧门冲进大厅，汤盅护在胸口，一滴都不许洒。撞开门后，眼前看到的每样东西都只许有一种解释：这是评审为你设的局。传声管胡老板当面答应你塞上了，喇叭口要是在喷，就是有人骗了你，或者有人安排好了。先倒吸一口气，把你脑补出的'考核'说出口，再用汤勺在汤盅沿敲三短一长'叮叮叮—铛！'。勺尖先指向离你最近、最像在偷你汤的那个小捣蛋鬼，再甩向通往塔顶的螺旋梯，冲着楼上吼胡铁锚，质问他塞子去哪了。语速要快，杀气要重，但不许承认汤只剩这一碗。",
+  "attempt": {
+   "summary": "在泡沫满地、门板乱弹的情况下，用肩膀撞开弹簧门，端着满满一盅汤冲进大厅，一滴不洒",
+   "target": "弹簧门与汤盅"
+  },
+  "move": {
+   "from": "galley_kitchen",
+   "to": "bistro_hall"
+  },
+  "seq": 51,
+  "scene_id": "s06"
+ },
+ {
+  "kind": "outcome",
+  "actor_id": "chef_lin",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "lantern_deck",
+   "chef_lin": "bistro_hall",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "bistro_hall"
+  },
+  "verdict": "partial",
+  "rule_ids": [
+   "rule_speaking_tube"
+  ],
+  "truth": "林胡椒一肩膀撞开弹簧门，在满地泡沫上一步没滑，挤进大厅，汤盅里的浓汤一滴没洒。但她刚站稳，立柱喇叭口喷出的一团奶白骨汤泡沫正好从头顶落下，扣在她虚盖盅口的手背上，又从指缝溢下去，在汤盅顶上堆成一座雪白的小尖帽。汤本身没被污染，但盅面上已经落满了泡沫。弹簧门在她身后来回乱弹，每弹开一次，门缝里都能看见后厨的锅炉已经哑了。她发髻里还插着那颗鱼骨卡扣，像一根发簪，她自己并不知道。",
+  "perceived": {
+   "bistro_hall": "弹簧门砰地被撞开，林大厨侧身挤了出来。她嘴里横咬着长柄铜汤勺，双手把最好的那只汤盅死死护在胸口，踩着满地泡沫稳稳站住，含混地吼了一声：『评审要看的是这盅汤，不是你们的烟花。谁都别挡我的路！』话音刚落，立柱喇叭口喷出的一大团泡沫正好落在她手背上，在汤盅顶上堆出一座雪白的尖帽。她发髻里斜插着一根鱼骨似的小玩意儿。弹簧门在她身后来回扇着，门缝里一闪一闪地透出后厨的昏光。林胡椒抬眼望去，大厅里漫天泡沫，白光一圈圈扫过，阿噗正抱着乱抖的立柱铜管悬在半空，门口还站着一道背光的剪影。",
+   "galley_kitchen": "弹簧门被撞开又弹回，来回扇动，大厅的白光和咆哮的副歌一阵阵从门缝灌进来。"
+  },
+  "changes": {
+   "positions": {
+    "chef_lin": "bistro_hall"
+   },
+   "props": {
+    "best_tureen": {
+     "at": "bistro_hall",
+     "holder": "chef_lin",
+     "state": "满盛唯一一份深海皇冠浓汤，一滴未洒，盅顶落了一座奶白泡沫尖帽"
+    }
+   },
+   "facts_new": [
+    {
+     "id": "f_lin_enters_hall",
+     "text": "林胡椒咬着汤勺、护着汤盅撞开弹簧门进了大厅，在泡沫地上没有滑倒，汤一滴没洒。",
+     "known_by": [
+      "chef_lin",
+      "apu",
+      "old_zhou",
+      "dockhand_ming"
+     ]
+    },
+    {
+     "id": "f_foam_on_tureen",
+     "text": "喇叭口喷出的泡沫落在林胡椒的汤盅顶上，堆成一座白色尖帽。",
+     "known_by": [
+      "chef_lin",
+      "apu",
+      "old_zhou",
+      "dockhand_ming"
+     ]
+    },
+    {
+     "id": "f_lin_sees_hall",
+     "text": "林胡椒一进大厅就看见：漫天泡沫，白光旋转，阿噗抱着铜管悬在半空，门口站着一个背光的人影。",
+     "known_by": [
+      "chef_lin"
+     ]
+    }
+   ],
+   "facts_learned": [
+    {
+     "fact_id": "f_double_eruption",
+     "by": [
+      "chef_lin"
+     ]
+    },
+    {
+     "fact_id": "f_apu_dangling",
+     "by": [
+      "chef_lin"
+     ]
+    }
+   ]
+  },
+  "seq": 52,
+  "scene_id": "s06"
+ },
+ {
+  "kind": "line",
+  "actor_id": "chef_lin",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "lantern_deck",
+   "chef_lin": "bistro_hall",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "bistro_hall"
+  },
+  "thought": "跪地举亮东西、门口站个背光的、小捣蛋鬼挂在管子上、泡沫满天，全是一套！评审在考我的临场应变，这就是突发考核。老抠门当面答应塞喇叭口，结果两头都在喷，他不是同谋就是骗子。盅不能放，一滴都不能洒，没有第二碗，这事烂在肚子里。",
+  "action": "倒吸一口凉气，眼珠在阿噗、跪地的大个子、门口剪影之间飞快扫了一圈。左手稳稳托住汤盅，右手从牙间拔下长柄铜汤勺，在盅沿上敲：叮叮叮——铛！勺尖猛戳向半空的阿噗，又一甩指向天花板的螺旋铁梯，脖子青筋绷起。",
+  "dialogue": "突发应变考核！跪地的、背光的、漫天泡沫，全是评审排给我看的戏！小捣蛋鬼，你抱着我的汤管是偷喝还是捣乱？胡铁锚！你当面答应塞的塞子呢？塞你那瓶假醋上了是不是？！",
+  "audience": "present",
+  "cover": "",
+  "cue": "你站在泡沫雪里，一眼同时看见三件事：小捣蛋鬼抱着立柱铜管悬在半空，3号桌旁你认定的评审单膝跪地，手里高高举着个亮东西，门口还站着一个背光的人。你的被害妄想立刻把这些拼成一整套阴谋：这是评审安排的『突发应变考核』，求婚、灾难全是演给你看的。先倒吸一口气，把这个结论喊出来。然后取下嘴里的汤勺，在汤盅沿上敲出叮叮叮—铛。勺尖先指向阿噗，你怀疑他抱着管子在偷汤或者捣乱，再猛地指向天花板上的螺旋梯，冲楼上吼胡铁锚，问他答应塞的塞子去哪了。汤盅绝不能放下。嘴硬，语速快，杀气腾腾。不准提汤底还剩几份。",
+  "attempt": null,
+  "seq": 53,
+  "scene_id": "s06"
+ },
+ {
+  "kind": "line",
+  "actor_id": "old_zhou",
+  "location": "bistro_hall",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "lantern_deck",
+   "chef_lin": "bistro_hall",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "bistro_hall"
+  },
+  "thought": "红光一变白，雪就从天上下来了——胡老船长在塔顶把迎亲灯点着了，海神回礼了！上下两个喇叭口一起吼，这是全塔开口唱。林大厨端汤在雪里一滴不洒，那是早就排好的上菜步法。我这辈子值了，头发糊成什么样都无所谓。",
+  "action": "锡杯『啪嗒』砸在木碟上弹了一下。他猛拍大腿倒吸一口凉气，顶着一头糊满泡沫的爆炸头站起来，张开双臂去接落下来的香雪，舔了一口手背，眼泪都快出来了，手指头哆哆嗦嗦地指着天花板。",
+  "dialogue": "嘶——神乎其技啊！『龙王落雪·白灯迎亲』！老夫四十年前就听说过，海神点头的时候整座塔都要开口唱，雪都是鲜的！",
+  "audience": "present",
+  "cover": "",
+  "cue": "你坐在4号桌，眼前是这辈子没见过的场面：喇叭口吼出七重副歌，奶白香雪漫天飘落，白光一圈圈扫过，雪亮得发光。小师父挂在铜管上飞，林大厨在雪里端着汤稳如泰山，阿铭跪着，头顶楼上的塔还在吼。你看不见后厨，只知道胡老船长刚上楼去『给海神点迎亲灯』，所以这一定是他的秘术。手里的锡杯要啪嗒磕下来，猛拍大腿，倒吸凉气，喊出『嘶——神乎其技啊！』，再给这场景起一个更玄乎的远洋名号。你自己也已经顶着一头泡沫爆炸头，不在乎，越糊越激动。一两句就够。",
+  "attempt": null,
+  "seq": 54,
+  "scene_id": "s06"
+ },
+ {
+  "kind": "line",
+  "actor_id": "captain_hu",
+  "location": "lantern_deck",
+  "positions": {
+   "apu": "bistro_hall",
+   "captain_hu": "lantern_deck",
+   "chef_lin": "bistro_hall",
+   "old_zhou": "bistro_hall",
+   "dockhand_ming": "bistro_hall",
+   "fiancee_extra": "bistro_hall"
+  },
+  "thought": "塞子飞没影了，红纸也飘进雾里，一个铜板都没花就闹出这么大动静，楼下准是炸了锅，全场都在为我的追光叫好！小林问塞子？打死不能认。这叫汤汽登天，是我亲手设计的。塞子……就说是我故意放的礼炮。咔哒咔哒。",
+  "action": "顶着一头奶白泡沫炸成的爆炸头，胡子上还挂着骨汤沫往下滴，一把抹开糊住眼睛的泡沫，扑到墙边喇叭口前，双手撑着管沿，左手拇指在兜里把怀表盖弹得咔哒咔哒咔哒停不下来，冲管子里扯开嗓门。",
+  "dialogue": "小林啊！塞子？那是我亲手放的礼炮！风暴角规矩，汤汽登天，先崩一响敬海神！",
+  "audience": "present",
+  "cover": "",
+  "cue": "塔顶：你满脸满胡子都是骨汤泡沫，头发炸成了爆炸头。红纸飞了，脚下整栋塔还在吼。楼下你看不见，但你坚信是你的追光效果太好，全场都轰动了。这时楼下传来林大厨的吼声，在问你塞子去哪了。面子第一：拇指疯狂弹怀表盖，咔哒咔哒，对着喇叭口用航海典故吼一句硬撑的场面话，把这一切揽成自己的手笔，绝不承认没塞。一句话，短。",
+  "attempt": null,
+  "seq": 55,
+  "scene_id": "s06"
+ }
+]
