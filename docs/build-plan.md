@@ -174,10 +174,10 @@ tests/           单元测试、不变量测试、全流程测试与测试夹具
 
 ### M8 评测与实验
 
-- [ ] 新建 `eval/rubric.yaml`，写全每个维度的 1、3、5 三档描述（不设过线分数）。
-- [ ] 两两对比：每对正反各比一次；**只把正反一致的结论计为胜负，不一致的计为平局**，报告里同时列出原始胜场〔经验 4〕。
-- [ ] 盲评包：成稿匿名、乱序写入 `blind/`，答案单独存放；`soulreel eval blind` 读取人填的排序文件并对照答案。
-- [ ] `soulreel experiment`：复现 POC 的 A/B/C 对照，三条线共用同一轮打磨；`soulreel eval report` 输出与 POC 报告同口径的汇总。
+- [x] 新建 `eval/rubric.yaml`，写全每个维度的 1、3、5 三档描述（不设过线分数）。
+- [x] 两两对比：每对正反各比一次；**只把正反一致的结论计为胜负，不一致的计为平局**，报告里同时列出原始胜场〔经验 4〕。
+- [x] 盲评包：成稿匿名、乱序写入 `blind/`，答案单独存放；`soulreel eval blind` 读取人填的排序文件并对照答案。
+- [x] `soulreel experiment`：复现 POC 的 A/B/C 对照，三条线共用同一轮打磨；`soulreel eval report` 输出与 POC 报告同口径的汇总。
 
 **过关**：`--mock` 下 `experiment --premises 2 --auto` 跑通并生成报告。
 

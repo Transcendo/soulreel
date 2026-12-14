@@ -70,14 +70,15 @@ function needsNeutralDir(config: Config, mock: boolean): boolean {
 }
 
 /** 打开一个运行目录：加写锁，装好模型客户端（日志写进 calls.jsonl）。用完必须调用 release。 */
-export function openRun(base: BaseContext, io: CliIo, runDir: string, runId: string, init: ManifestInit): RunContext & { release: () => void } {
+export function openRun(base: BaseContext, io: CliIo, runDir: string, runId: string, init: ManifestInit, budgetScale = 1): RunContext & { release: () => void } {
   const release = acquireLock(runDir);
   try {
     const store = createFsStore(runDir, runId, path.relative(base.root, runDir) || '.');
     const b = base.config.budget;
+    // 对照实验一次跑"点子数 × 线数"集，请求数与 token 上限按这个倍数放大；每场回合上限与单次超时不变。
     const budget = new BudgetGuard({
-      maxRequests: b.max_requests_per_run,
-      maxTokens: b.max_tokens_per_run,
+      maxRequests: b.max_requests_per_run * budgetScale,
+      maxTokens: b.max_tokens_per_run * budgetScale,
       timeoutMs: b.request_timeout_ms,
       maxTurnsPerScene: b.max_turns_per_scene,
     });
@@ -121,10 +122,10 @@ export async function withEpisodeRun<T>(args: ParsedArgs, io: CliIo, fn: (ctx: E
 }
 
 /** 在对照实验的运行目录里执行 fn。 */
-export async function withExperimentRun<T>(args: ParsedArgs, io: CliIo, runId: string, fn: (ctx: RunContext) => Promise<T>): Promise<T> {
+export async function withExperimentRun<T>(args: ParsedArgs, io: CliIo, runId: string, fn: (ctx: RunContext) => Promise<T>, budgetScale = 1): Promise<T> {
   const base = baseContext(args, io);
   const dir = experimentRunDir(base.root, runId);
-  const ctx = openRun(base, io, dir, runId, { kind: 'experiment', worldId: base.worldId, budget: base.config.budget });
+  const ctx = openRun(base, io, dir, runId, { kind: 'experiment', worldId: base.worldId, budget: base.config.budget }, budgetScale);
   try {
     return await fn(ctx);
   } finally {

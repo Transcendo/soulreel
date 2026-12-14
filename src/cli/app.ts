@@ -3,6 +3,7 @@ import { BibleError } from '../bible/index.ts';
 import { parseCommand, UsageError, type CommandName, type ParsedArgs } from './args.ts';
 import { helpText } from './help.ts';
 import { cmdOutline, cmdPolish, cmdPremise, cmdWrite } from './commands/episode.ts';
+import { cmdEvalBlind, cmdEvalReport, cmdExperiment } from './commands/experiment.ts';
 import { cmdValidate } from './commands/validate.ts';
 import type { CliIo } from './io.ts';
 
@@ -16,6 +17,9 @@ const HANDLERS: Partial<Record<CommandName, Handler>> = {
   outline: cmdOutline,
   write: cmdWrite,
   polish: cmdPolish,
+  experiment: cmdExperiment,
+  'eval blind': cmdEvalBlind,
+  'eval report': cmdEvalReport,
 };
 
 export async function runCli(argv: string[], io: CliIo): Promise<number> {

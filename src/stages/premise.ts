@@ -122,9 +122,14 @@ export function selectPremise(candidates: PremiseCandidate[], opts: { pick?: str
   } else {
     return undefined;
   }
-  const { score: _s, scores: _sc, critic_note: _n, duplicate_of, ...rest } = chosen;
-  const premise = PremiseSchema.parse({ schema_version: SCHEMA_VERSION, ...rest });
-  return { premise, mode, ...(duplicate_of ? { warning: `注意：${chosen.id} 与已播的 ${duplicate_of} 戏核相近` } : {}) };
+  const premise = candidateToPremise(chosen);
+  return { premise, mode, ...(chosen.duplicate_of ? { warning: `注意：${chosen.id} 与已播的 ${chosen.duplicate_of} 戏核相近` } : {}) };
+}
+
+/** 候选点子去掉评分与雷同标记，成为可落盘的 premise。 */
+export function candidateToPremise(c: PremiseCandidate): Premise {
+  const { score: _s, scores: _sc, critic_note: _n, duplicate_of: _d, ...rest } = c;
+  return PremiseSchema.parse({ schema_version: SCHEMA_VERSION, ...rest });
 }
 
 /** 去掉版本号，给提示词用。 */
