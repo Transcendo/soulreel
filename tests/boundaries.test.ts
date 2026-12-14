@@ -67,6 +67,17 @@ describe('模块边界', () => {
     });
   }
 
+  it('src/cli 只做装配：自身不直接碰文件系统、子进程、网络（交给 store、bible、llm）', () => {
+    const found: string[] = [];
+    for (const file of tsFiles(path.join(REPO, 'src/cli'))) {
+      const src = stripComments(fs.readFileSync(file, 'utf8'));
+      const rel = path.relative(REPO, file);
+      if (FETCH.test(src)) found.push(`${rel} 使用了 fetch 或其他网络接口`);
+      for (const spec of specifiers(src)) if (FORBIDDEN_MODULES.some((re) => re.test(spec))) found.push(`${rel} 导入了 ${spec}`);
+    }
+    expect(found).toEqual([]);
+  });
+
   it('扫描器本身能发现违规（防止测试失效）', () => {
     const tmp = path.join(REPO, 'tests/fixtures/boundary-probe');
     fs.mkdirSync(tmp, { recursive: true });

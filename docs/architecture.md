@@ -1,6 +1,6 @@
 # SoulReel 技术架构（Architecture v0.4）
 
-> **状态**：`v0.4`。已按小型验证（[`../experiments/poc/REPORT.md`](../experiments/poc/REPORT.md)）的结果修订；正式代码未开始。
+> **状态**：`v0.4`。已按小型验证（[`../experiments/poc/REPORT.md`](../experiments/poc/REPORT.md)）的结果修订；正式代码已按 [`build-plan.md`](build-plan.md) 实现，假模型验证通过，真实模型验证未运行。
 > **上游**：[`../PLAN.md`](../PLAN.md)　**文件格式**：[`data-contracts.md`](data-contracts.md)
 
 本文说明一集剧本从无到有经过哪些阶段、每个阶段谁来做、产物是什么，以及代码怎么分模块。

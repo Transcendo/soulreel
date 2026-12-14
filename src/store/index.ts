@@ -9,3 +9,5 @@ export * from './config.ts';
 export * from './lock.ts';
 export * from './manifest.ts';
 export * from './paths.ts';
+export * from './accept.ts';
+export * from './user-files.ts';

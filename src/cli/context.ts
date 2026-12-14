@@ -1,5 +1,4 @@
 // 命令行的装配：读设定与配置、定位运行目录、加锁、接上模型与调用日志。
-import fs from 'node:fs';
 import path from 'node:path';
 import YAML from 'yaml';
 import { loadBible, type Bible } from '../bible/index.ts';
@@ -15,6 +14,7 @@ import {
   experimentRunDir,
   loadConfig,
   nextEpisodeId,
+  readUserText,
   updateManifest,
   worldDir,
   type ManifestInit,
@@ -62,7 +62,9 @@ export function baseContext(args: ParsedArgs, io: CliIo): BaseContext {
 function mockFixtures(io: CliIo): MockFixtures | undefined {
   const file = io.env.SOULREEL_MOCK_FIXTURES;
   if (!file) return undefined;
-  return YAML.parse(fs.readFileSync(path.resolve(io.cwd, file), 'utf8')) as MockFixtures;
+  const text = readUserText(io.cwd, file);
+  if (text === undefined) throw new UsageError(`找不到 SOULREEL_MOCK_FIXTURES 指定的文件 ${file}`);
+  return YAML.parse(text) as MockFixtures;
 }
 
 function needsNeutralDir(config: Config, mock: boolean): boolean {

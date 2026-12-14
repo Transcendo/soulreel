@@ -2,7 +2,8 @@
 import { BibleError } from '../bible/index.ts';
 import { parseCommand, UsageError, type CommandName, type ParsedArgs } from './args.ts';
 import { helpText } from './help.ts';
-import { cmdOutline, cmdPolish, cmdPremise, cmdWrite } from './commands/episode.ts';
+import { cmdAccept } from './commands/accept.ts';
+import { cmdOutline, cmdPolish, cmdPremise, cmdRun, cmdWrite } from './commands/episode.ts';
 import { cmdEvalBlind, cmdEvalReport, cmdExperiment } from './commands/experiment.ts';
 import { cmdValidate } from './commands/validate.ts';
 import type { CliIo } from './io.ts';
@@ -11,12 +12,14 @@ export type { CliIo } from './io.ts';
 
 type Handler = (args: ParsedArgs, io: CliIo) => Promise<number>;
 
-const HANDLERS: Partial<Record<CommandName, Handler>> = {
+const HANDLERS: Record<CommandName, Handler> = {
   validate: cmdValidate,
   premise: cmdPremise,
   outline: cmdOutline,
   write: cmdWrite,
   polish: cmdPolish,
+  accept: cmdAccept,
+  run: cmdRun,
   experiment: cmdExperiment,
   'eval blind': cmdEvalBlind,
   'eval report': cmdEvalReport,
@@ -39,10 +42,6 @@ export async function runCli(argv: string[], io: CliIo): Promise<number> {
     return 0;
   }
   const handler = HANDLERS[args.command];
-  if (!handler) {
-    io.err(`命令 ${args.command} 尚未实现。\n`);
-    return 1;
-  }
   try {
     return await handler(args, io);
   } catch (e) {

@@ -1,5 +1,4 @@
 // 对照实验与评测命令：experiment、eval blind、eval report。
-import fs from 'node:fs';
 import path from 'node:path';
 import YAML from 'yaml';
 import { loadBible } from '../../bible/index.ts';
@@ -25,7 +24,7 @@ import {
 } from '../../eval/index.ts';
 import { candidateToPremise, generatePremises, PREMISE_FILE } from '../../stages/premise.ts';
 import { countChars } from '../../stages/script-format.ts';
-import { acquireLock, createFsStore, experimentRunDir, loadRubric, readManifest, recordCheckpoint, worldDir, type RunStore } from '../../store/index.ts';
+import { acquireLock, createFsStore, experimentRunDir, loadRubric, pathExists, readManifest, readUserText, recordCheckpoint, worldDir, type RunStore } from '../../store/index.ts';
 import { UsageError, type ParsedArgs } from '../args.ts';
 import { DEFAULT_RUN_ID, withExperimentRun, type RunContext } from '../context.ts';
 import type { CliIo } from '../io.ts';
@@ -46,9 +45,10 @@ function parseLines(raw: unknown): Line[] {
 }
 
 /** --premises 指向的文件：一个点子、点子列表，或 {premises: [...]}。 */
-function readPremiseFile(file: string): Premise[] {
-  if (!fs.existsSync(file)) throw new UsageError(`--premises 既不是数字，也找不到文件 ${file}`);
-  const raw = YAML.parse(fs.readFileSync(file, 'utf8')) as unknown;
+function readPremiseFile(cwd: string, file: string): Premise[] {
+  const text = readUserText(cwd, file);
+  if (text === undefined) throw new UsageError(`--premises 既不是数字，也找不到文件 ${file}`);
+  const raw = YAML.parse(text) as unknown;
   const list = Array.isArray(raw) ? raw : raw && typeof raw === 'object' && Array.isArray((raw as { premises?: unknown }).premises) ? (raw as { premises: unknown[] }).premises : [raw];
   return list.map((p, i) => {
     const r = PremiseSchema.safeParse(p);
@@ -62,7 +62,7 @@ const pidOf = (i: number) => `p${i + 1}`;
 export async function cmdExperiment(args: ParsedArgs, io: CliIo): Promise<number> {
   const lines = parseLines(args.values.lines);
   const spec = String(args.values.premises ?? '2');
-  const filePremises = /^\d+$/.test(spec) ? undefined : readPremiseFile(path.resolve(io.cwd, spec));
+  const filePremises = /^\d+$/.test(spec) ? undefined : readPremiseFile(io.cwd, spec);
   const n = filePremises ? filePremises.length : Number(spec);
   if (n < 1) throw new UsageError('--premises 至少为 1');
   const auto = Boolean(args.values.auto);
@@ -216,7 +216,7 @@ interface EvalRun {
 function openEvalRun(args: ParsedArgs, io: CliIo): EvalRun {
   const runId = args.values.run ? String(args.values.run) : DEFAULT_RUN_ID;
   const dir = experimentRunDir(io.cwd, runId);
-  if (!fs.existsSync(dir)) throw new UsageError(`找不到对照实验 ${path.relative(io.cwd, dir)}；先运行 soulreel experiment --run ${runId}`);
+  if (!pathExists(dir)) throw new UsageError(`找不到对照实验 ${path.relative(io.cwd, dir)}；先运行 soulreel experiment --run ${runId}`);
   const release = acquireLock(dir);
   const store = createFsStore(dir, runId, path.relative(io.cwd, dir));
   const manifest = readManifest(store);
@@ -254,10 +254,9 @@ export async function cmdEvalBlind(args: ParsedArgs, io: CliIo): Promise<number>
     let rankingText: string | undefined;
     let rankingWhere: string;
     if (args.values.file) {
-      const f = path.resolve(io.cwd, String(args.values.file));
-      if (!fs.existsSync(f)) throw new UsageError(`找不到排序文件 ${String(args.values.file)}`);
-      rankingText = fs.readFileSync(f, 'utf8');
       rankingWhere = String(args.values.file);
+      rankingText = readUserText(io.cwd, rankingWhere);
+      if (rankingText === undefined) throw new UsageError(`找不到排序文件 ${rankingWhere}`);
     } else {
       rankingText = run.store.readText(BLIND_RANKING_FILE);
       rankingWhere = run.store.describe(BLIND_RANKING_FILE);
