@@ -88,6 +88,16 @@ export interface ParsedScript {
 const HEADER = /^##\s*第\s*([0-9一二三四五六七八九十百]+)\s*场(?:[\s　]+(.*))?$/;
 const DIALOGUE = /^\*\*([^*\n]+?)\*\*\s*(?:[（(]([^）)\n]*)[）)])?\s*[：:]\s*([\s\S]*)$/;
 
+/** 场景标题里"地点　时间"的切分：有全角空格就按全角空格分，否则只切出第一个词作地点（时间里可以有半角空格）。 */
+function splitHeader(rest: string): { locationName: string; time: string } {
+  if (rest.includes('\u3000')) {
+    const parts = rest.split(/\u3000+/).map((x) => x.trim()).filter(Boolean);
+    return { locationName: parts[0] ?? '', time: parts.slice(1).join('\u3000') };
+  }
+  const m = rest.match(/^(\S+)\s*(.*)$/);
+  return { locationName: m?.[1] ?? '', time: m?.[2]?.trim() ?? '' };
+}
+
 export function parseScriptMd(md: string, names: NameBook): ParsedScript {
   const out: ParsedScript = { title: '', scenes: [], stray: [] };
   let cur: ParsedScene | undefined;
@@ -101,8 +111,7 @@ export function parseScriptMd(md: string, names: NameBook): ParsedScript {
     }
     const h = line.match(HEADER);
     if (h) {
-      const rest = (h[2] ?? '').trim().split(/[\s　]+/).filter(Boolean);
-      cur = { locationName: rest[0] ?? '', time: rest.slice(1).join('　'), elements: [] };
+      cur = { ...splitHeader((h[2] ?? '').trim()), elements: [] };
       out.scenes.push(cur);
       continue;
     }

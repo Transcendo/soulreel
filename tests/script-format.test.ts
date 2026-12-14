@@ -73,6 +73,13 @@ describe('script.md ↔ script.json', () => {
     });
   });
 
+  it('场景标题：时间里可以带半角空格', () => {
+    const a = parseScriptMd('# T\n## 第 1 场　小屋　傍晚 7 点\n', names);
+    const b = parseScriptMd('# T\n## 第 1 场 小屋 傍晚 7 点\n', names);
+    expect(a.scenes[0]).toMatchObject({ locationName: '小屋', time: '傍晚 7 点' });
+    expect(b.scenes[0]).toMatchObject({ locationName: '小屋', time: '傍晚 7 点' });
+  });
+
   it('往返：md → json → md 内容等价（json 通过校验、再解析结果相同、字数不变）', () => {
     const p = parseScriptMd(SAMPLE, names);
     const json = ScriptSchema.parse(toScriptJson(p, names, META));

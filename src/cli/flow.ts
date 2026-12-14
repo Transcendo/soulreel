@@ -5,7 +5,8 @@ import { checkLength } from '../stages/script-format.ts';
 import { DRAFT_FILE, needsOutline, writeDirect, writeScenes } from '../stages/write.ts';
 import { OUTLINE_FILE, checkOutline, outlineStage } from '../stages/outline.ts';
 import { PREMISE_FILE, generatePremises, selectPremise } from '../stages/premise.ts';
-import { recordCheckpoint } from '../store/index.ts';
+import { SCRIPT_JSON, SCRIPT_MD, polishStage } from '../stages/polish.ts';
+import { loadRubric, recordCheckpoint } from '../store/index.ts';
 import { UsageError } from './args.ts';
 import { nextCommand, type EpisodeContext } from './context.ts';
 import type { CliIo } from './io.ts';
@@ -100,4 +101,33 @@ export async function writeStep(ctx: EpisodeContext, io: CliIo, opts: { strategy
 async function writeWithOutline(ctx: EpisodeContext, _io: CliIo, strategy: Strategy, outline: import('../contracts/index.ts').Outline): Promise<string> {
   if (strategy === 'writer') return writeScenes({ llm: ctx.llm, store: ctx.store, bible: ctx.bible, outline });
   throw new UsageError(`写法 ${strategy} 尚未实现`);
+}
+
+export async function polishStep(ctx: EpisodeContext, io: CliIo, opts: { maxRounds?: number }): Promise<StepStatus> {
+  const premise = ctx.store.readYaml(PREMISE_FILE, PremiseSchema);
+  if (!premise) throw new UsageError(`还没有选定点子。先运行：${nextCommand(ctx, 'premise')}`);
+  if (!ctx.store.exists(DRAFT_FILE)) throw new UsageError(`还没有初稿。先运行：${nextCommand(ctx, 'write')}`);
+  const manifest = ctx.manifest(() => {});
+  const strategy = manifest.strategy ?? ctx.config.scene_strategy;
+  const outline = needsOutline(strategy) ? ctx.store.readYaml(OUTLINE_FILE, OutlineSchema) : undefined;
+  const r = await polishStage({
+    llm: ctx.llm,
+    store: ctx.store,
+    bible: ctx.bible,
+    rubric: loadRubric(ctx.root),
+    premise,
+    outline,
+    strategy,
+    maxRounds: opts.maxRounds ?? ctx.config.budget.max_polish_rounds,
+    tolerance: ctx.config.budget.script_chars_tolerance,
+    meta: { worldId: ctx.worldId, episodeId: ctx.episodeId, runId: ctx.runId },
+  });
+  for (const c of r.critiques) {
+    const scores = Object.entries(c.scores).map(([k, v]) => `${k} ${v}`).join('，');
+    io.out(`第 ${c.round} 轮批评（分数只留档）：${scores}；穿帮 ${c.continuity_errors.length} 条，意见 ${c.notes.length} 条\n`);
+  }
+  if (r.compressed) io.out('定稿超出字数上限，已追加一次只压缩不改事实的改写。\n');
+  io.out(`定稿：${ctx.store.describe(SCRIPT_MD)}、${ctx.store.describe(SCRIPT_JSON)}（${r.length.chars} 字，上限 ${r.length.limit}，${r.script.scenes.length} 场）\n`);
+  io.out(`\n读完定稿后由人签收：\n  ${nextCommand(ctx, 'accept')}\n`);
+  return 'done';
 }
