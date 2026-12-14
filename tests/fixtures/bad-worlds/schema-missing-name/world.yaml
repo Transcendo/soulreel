@@ -1,0 +1,24 @@
+schema_version: "0.4"
+id: "mini"
+logline: "两个人守着一间漏风的小屋，总想瞒住自己闯的小祸。"
+tone:
+  genre: ["测试用单元剧"]
+  dialogue_style: "短促"
+locations:
+  - id: "room"
+    name: "小屋"
+    description: "一间漏风的小屋，墙上挂着一口钟。"
+    connected_to: ["yard"]
+    sees_into: []
+  - id: "yard"
+    name: "院子"
+    description: "屋外的院子，有一口井。"
+    connected_to: ["room"]
+    sees_into: []
+rules:
+  - id: "rule_bell"
+    name: "钟会乱响"
+    when: "有人用土办法修钟"
+    then: "钟必定在最安静的时候乱响。"
+lore:
+  - "小屋里只有一盏油灯。"

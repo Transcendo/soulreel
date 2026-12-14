@@ -1,23 +1,51 @@
-// 命令分发。M0 阶段只有帮助信息，各命令在后续里程碑接入。
-import { COMMANDS, helpText } from './help.ts';
+// 命令分发：解析参数、装配依赖、调用各命令，并把错误转成退出码。
+import { BibleError } from '../bible/index.ts';
+import { parseCommand, UsageError, type CommandName, type ParsedArgs } from './args.ts';
+import { helpText } from './help.ts';
+import { cmdValidate } from './commands/validate.ts';
+import type { CliIo } from './io.ts';
 
-export interface CliIo {
-  cwd: string;
-  env: NodeJS.ProcessEnv;
-  out: (s: string) => void;
-  err: (s: string) => void;
-}
+export type { CliIo } from './io.ts';
+
+type Handler = (args: ParsedArgs, io: CliIo) => Promise<number>;
+
+const HANDLERS: Partial<Record<CommandName, Handler>> = {
+  validate: cmdValidate,
+};
 
 export async function runCli(argv: string[], io: CliIo): Promise<number> {
   if (argv.length === 0 || argv[0] === '--help' || argv[0] === '-h' || argv[0] === 'help') {
     io.out(helpText());
     return 0;
   }
-  const name = argv[0] === 'eval' && argv[1] ? `eval ${argv[1]}` : argv[0];
-  if (!COMMANDS.some((c) => c.name === name)) {
-    io.err(`未知命令：${argv.join(' ')}\n\n${helpText()}`);
+  let args: ParsedArgs;
+  try {
+    args = parseCommand(argv);
+  } catch (e) {
+    io.err(`${(e as Error).message}\n\n${helpText()}`);
     return 2;
   }
-  io.err(`命令 ${name} 尚未实现。\n`);
-  return 1;
+  if (args.values.help) {
+    io.out(helpText());
+    return 0;
+  }
+  const handler = HANDLERS[args.command];
+  if (!handler) {
+    io.err(`命令 ${args.command} 尚未实现。\n`);
+    return 1;
+  }
+  try {
+    return await handler(args, io);
+  } catch (e) {
+    if (e instanceof UsageError) {
+      io.err(`参数错误：${e.message}\n`);
+      return 2;
+    }
+    if (e instanceof BibleError) {
+      io.err(`${e.message}\n`);
+      return 1;
+    }
+    io.err(`失败：${(e as Error).message}\n`);
+    return 1;
+  }
 }

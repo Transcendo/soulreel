@@ -97,10 +97,10 @@ tests/           单元测试、不变量测试、全流程测试与测试夹具
 
 ### M1 契约与设定加载
 
-- [ ] `src/contracts/` 覆盖 `data-contracts.md` 的全部结构：world、cast 档案头、playbook、episode-log、premise、outline、StageEvent、WorldState、CharacterTurn、StageManagerStep、AttemptRuling、critique、Script、rubric、config。
-- [ ] `src/bible/`：加载设定，检查引用完整性（地点相邻关系互相存在、角色关系指向存在的角色、固定梗与引擎 id 唯一）。
-- [ ] `soulreel validate` 对 `worlds/lighthouse-bistro` 通过；对 `tests/fixtures/bad-worlds/` 下至少 5 种坏设定各报出明确的错误信息。
-- [ ] 一条"模块边界"测试：扫描第 4 节列出的目录，断言没有被禁止的导入。
+- [x] `src/contracts/` 覆盖 `data-contracts.md` 的全部结构：world、cast 档案头、playbook、episode-log、premise、outline、StageEvent、WorldState、CharacterTurn、StageManagerStep、AttemptRuling、critique、Script、rubric、config。
+- [x] `src/bible/`：加载设定，检查引用完整性（地点相邻关系互相存在、角色关系指向存在的角色、固定梗与引擎 id 唯一）。
+- [x] `soulreel validate` 对 `worlds/lighthouse-bistro` 通过；对 `tests/fixtures/bad-worlds/` 下至少 5 种坏设定各报出明确的错误信息。
+- [x] 一条"模块边界"测试：扫描第 4 节列出的目录，断言没有被禁止的导入。
 
 **过关**：上述测试通过；`soulreel validate` 输出包含 `OK`。
 

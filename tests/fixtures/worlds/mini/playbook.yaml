@@ -1,0 +1,20 @@
+schema_version: "0.4"
+format:
+  target_runtime_min: 5
+  scene_count: [3, 4]
+  script_chars: [600, 1200]
+  max_locations: 2
+  max_speaking_roles: 3
+  max_guests: 1
+structure:
+  - { id: "setup", desc: "一件小事打破日常" }
+  - { id: "escalate", desc: "越捂越大" }
+  - { id: "payoff", desc: "荒诞收场" }
+  - { id: "reset", desc: "一切复位" }
+engines:
+  - { id: "snowball_secret", desc: "各自瞒着的小事滚成大事" }
+  - { id: "literal_order", desc: "随口的话被字面执行" }
+running_gags:
+  - { id: "bell", desc: "钟一响就有人摔跤" }
+never:
+  - "真实伤亡"
