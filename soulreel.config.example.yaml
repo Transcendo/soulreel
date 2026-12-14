@@ -1,0 +1,33 @@
+# SoulReel 配置示例。复制为 soulreel.config.yaml 后按需修改（soulreel.config.yaml 不进 Git 之外的地方也不要贴密钥）。
+# 一个连接 = 一个地址 + 一种协议 + 一个密钥变量。这里只写环境变量的名字，绝不写密钥本身。
+# 每个角色只走配置给它的那一个连接；连接之间不会自动回退。
+
+connections:
+  local_claude:
+    protocol: "claude-cli"        # 调用本机的 claude 命令行，不需要密钥（POC 已验证）
+    command: "claude"
+  main:
+    protocol: "openai-compatible" # 任何兼容 /chat/completions 的服务
+    base_url: "https://example.invalid/v1"
+    api_key_env: "SOULREEL_MAIN_API_KEY"   # 只写环境变量名
+  mock:
+    protocol: "mock"              # 离线假模型，只用于测试
+
+roles:                            # 贵的模型用在点子、大纲、打磨；便宜的模型演角色
+  showrunner:    { connection: "local_claude", model: "opus" }
+  writer:        { connection: "local_claude", model: "opus" }
+  critic:        { connection: "local_claude", model: "opus" }
+  judge:         { connection: "local_claude", model: "fable" }
+  stage_manager: { connection: "local_claude", model: "opus", effort: "low" }
+  scribe:        { connection: "local_claude", model: "opus" }
+  character:     { connection: "local_claude", model: "opus", effort: "low" }
+
+scene_strategy: "writer"          # writer（默认）| direct | staged（实验性）| mixed（实验性）
+
+budget:
+  max_turns_per_scene: 14
+  max_requests_per_run: 200
+  max_tokens_per_run: 600000
+  request_timeout_ms: 420000      # claude 命令行单次调用较慢，POC 用的是 7 分钟
+  max_polish_rounds: 1
+  script_chars_tolerance: 0.1     # 成稿字数允许超出 playbook 上限的比例，超过则要求压缩

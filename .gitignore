@@ -42,3 +42,6 @@ experiments/poc/runs/sb1/
 
 # 对照实验的运行目录（过程产物，不进仓库）
 experiments/runs/
+
+# 本机的模型配置（可能含有个人的连接地址）；示例见 soulreel.config.example.yaml
+soulreel.config.yaml
