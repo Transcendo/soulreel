@@ -2,6 +2,7 @@
 import { BibleError } from '../bible/index.ts';
 import { parseCommand, UsageError, type CommandName, type ParsedArgs } from './args.ts';
 import { helpText } from './help.ts';
+import { cmdOutline, cmdPremise } from './commands/episode.ts';
 import { cmdValidate } from './commands/validate.ts';
 import type { CliIo } from './io.ts';
 
@@ -11,6 +12,8 @@ type Handler = (args: ParsedArgs, io: CliIo) => Promise<number>;
 
 const HANDLERS: Partial<Record<CommandName, Handler>> = {
   validate: cmdValidate,
+  premise: cmdPremise,
+  outline: cmdOutline,
 };
 
 export async function runCli(argv: string[], io: CliIo): Promise<number> {

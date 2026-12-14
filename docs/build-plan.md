@@ -126,9 +126,9 @@ tests/           单元测试、不变量测试、全流程测试与测试夹具
 
 ### M4 编剧室：点子与大纲
 
-- [ ] 点子：出题种子（角色缺陷 × 喜剧引擎的确定性组合）、生成、与已播记录去重、评分、`--pick` / `--auto`。排序和"首选"由代码按各项分数之和计算，不采用模型自己填的首选〔经验 6〕。
-- [ ] 大纲：生成、结构校验（场数范围、id 合法、每场有 `change`）、批评、**最多一次修订**〔经验 9〕、`--approve`。
-- [ ] 提示词从 `experiments/poc/lib/pipeline.mjs` 原样移植到 `src/prompts/`。
+- [x] 点子：出题种子（角色缺陷 × 喜剧引擎的确定性组合）、生成、与已播记录去重、评分、`--pick` / `--auto`。排序和"首选"由代码按各项分数之和计算，不采用模型自己填的首选〔经验 6〕。
+- [x] 大纲：生成、结构校验（场数范围、id 合法、每场有 `change`）、批评、**最多一次修订**〔经验 9〕、`--approve`。
+- [x] 提示词从 `experiments/poc/lib/pipeline.mjs` 原样移植到 `src/prompts/`。
 
 **过关**：`--mock` 下 `premise --auto` 与 `outline --approve` 产出通过校验的 `premise.yaml`、`outline.yaml`。
 

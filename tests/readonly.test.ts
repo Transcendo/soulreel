@@ -15,7 +15,13 @@ function fingerprint(dir: string): Record<string, string> {
 }
 
 /** 除 accept 以外的全部命令（随里程碑补全）。 */
-export const NON_ACCEPT_COMMANDS: string[][] = [['validate']];
+export const NON_ACCEPT_COMMANDS: string[][] = [
+  ['validate'],
+  ['premise', '--n', '4'],
+  ['premise', '--auto'],
+  ['outline'],
+  ['outline', '--approve'],
+];
 
 describe('设定只读', () => {
   it('除 accept 外的命令不改动世界目录（runs/ 除外）', async () => {
