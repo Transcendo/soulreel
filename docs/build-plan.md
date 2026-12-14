@@ -134,10 +134,10 @@ tests/           单元测试、不变量测试、全流程测试与测试夹具
 
 ### M5 场戏（`writer` 策略）与成稿格式
 
-- [ ] 逐场写作：每场拿到设定、完整大纲、前面已写的场戏，以及按"全集目标字数 ÷ 场数"算出的本场字数预算〔经验 1〕。
-- [ ] 剧本格式：`script.md` 的固定写法，以及 `script.md` ↔ `script.json` 的解析与生成；往返测试（md → json → md 内容等价）。
-- [ ] `direct` 写法：设定 + 点子，一次写完整集，不需要大纲。
-- [ ] 字数统计函数（不计空白）与字数检查：成稿超过 `playbook.format.script_chars` 上限乘以 `(1 + script_chars_tolerance)` 时判为不合格〔经验 1〕。
+- [x] 逐场写作：每场拿到设定、完整大纲、前面已写的场戏，以及按"全集目标字数 ÷ 场数"算出的本场字数预算〔经验 1〕。
+- [x] 剧本格式：`script.md` 的固定写法，以及 `script.md` ↔ `script.json` 的解析与生成；往返测试（md → json → md 内容等价）。
+- [x] `direct` 写法：设定 + 点子，一次写完整集，不需要大纲。
+- [x] 字数统计函数（不计空白）与字数检查：成稿超过 `playbook.format.script_chars` 上限乘以 `(1 + script_chars_tolerance)` 时判为不合格〔经验 1〕。
 
 **过关**：`--mock` 下 `write --strategy writer` 产出各场文件与初稿；往返测试通过。
 

@@ -1,6 +1,8 @@
 // 一集的各个阶段在命令行里的执行步骤。单独的命令和 soulreel run 共用这里。
 // 每一步返回 'done'（可以继续）或 'waiting'（停在人工确认点，已提示下一条命令）。
-import { PremiseSchema } from '../contracts/index.ts';
+import { EXPERIMENTAL_STRATEGIES, OutlineSchema, PremiseSchema, StrategySchema, type Strategy } from '../contracts/index.ts';
+import { checkLength } from '../stages/script-format.ts';
+import { DRAFT_FILE, needsOutline, writeDirect, writeScenes } from '../stages/write.ts';
 import { OUTLINE_FILE, checkOutline, outlineStage } from '../stages/outline.ts';
 import { PREMISE_FILE, generatePremises, selectPremise } from '../stages/premise.ts';
 import { recordCheckpoint } from '../store/index.ts';
@@ -57,4 +59,45 @@ export async function outlineStep(ctx: EpisodeContext, io: CliIo, opts: { approv
   }
   io.out(`\n请审阅 ${ctx.store.describe(OUTLINE_FILE)}（可以直接手改），确认后运行：\n  ${nextCommand(ctx, 'outline', '--approve')}\n`);
   return 'waiting';
+}
+
+export function resolveStrategy(ctx: EpisodeContext, flag: unknown): Strategy {
+  const raw = flag === undefined ? ctx.config.scene_strategy : String(flag);
+  const r = StrategySchema.safeParse(raw);
+  if (!r.success) throw new UsageError(`--strategy 只能是 writer、direct、staged、mixed，收到 "${raw}"`);
+  return r.data;
+}
+
+export async function writeStep(ctx: EpisodeContext, io: CliIo, opts: { strategy: Strategy }): Promise<StepStatus> {
+  const { strategy } = opts;
+  const before = ctx.manifest(() => {});
+  if (before.strategy && before.strategy !== strategy) {
+    throw new UsageError(`本运行已用 ${before.strategy} 写法开写；想换写法请另开一个 --run`);
+  }
+  if (EXPERIMENTAL_STRATEGIES.includes(strategy)) io.out(`注意：${strategy} 是实验性写法（默认关闭），成本高，质量优势尚未被盲评证明。\n`);
+  if (ctx.store.exists(DRAFT_FILE)) {
+    io.out(`初稿：已存在 ${ctx.store.describe(DRAFT_FILE)}\n`);
+    return 'done';
+  }
+  const premise = ctx.store.readYaml(PREMISE_FILE, PremiseSchema);
+  if (!premise) throw new UsageError(`还没有选定点子。先运行：${nextCommand(ctx, 'premise')}`);
+  ctx.manifest((m) => (m.strategy = strategy));
+  let draft: string;
+  if (needsOutline(strategy)) {
+    const outline = ctx.store.readYaml(OUTLINE_FILE, OutlineSchema);
+    if (!outline || !before.checkpoints.outline_approve) {
+      throw new UsageError(`大纲尚未批准。先运行：${nextCommand(ctx, 'outline', '--approve')}`);
+    }
+    draft = await writeWithOutline(ctx, io, strategy, outline);
+  } else {
+    draft = await writeDirect({ llm: ctx.llm, store: ctx.store, bible: ctx.bible, premise });
+  }
+  const len = checkLength(draft, ctx.bible, ctx.config.budget.script_chars_tolerance);
+  io.out(`初稿：${ctx.store.describe(DRAFT_FILE)}（${len.chars} 字，上限 ${len.limit}${len.ok ? '' : '，超出部分将在打磨时压缩'}）\n`);
+  return 'done';
+}
+
+async function writeWithOutline(ctx: EpisodeContext, _io: CliIo, strategy: Strategy, outline: import('../contracts/index.ts').Outline): Promise<string> {
+  if (strategy === 'writer') return writeScenes({ llm: ctx.llm, store: ctx.store, bible: ctx.bible, outline });
+  throw new UsageError(`写法 ${strategy} 尚未实现`);
 }

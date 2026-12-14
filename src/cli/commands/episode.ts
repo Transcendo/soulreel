@@ -1,7 +1,7 @@
 // 一集的分阶段命令：premise、outline（后续里程碑补上 write、polish、run）。
 import { intOption, type ParsedArgs } from '../args.ts';
 import { withEpisodeRun } from '../context.ts';
-import { outlineStep, premiseStep } from '../flow.ts';
+import { outlineStep, premiseStep, resolveStrategy, writeStep } from '../flow.ts';
 import type { CliIo } from '../io.ts';
 
 export async function cmdPremise(args: ParsedArgs, io: CliIo): Promise<number> {
@@ -14,6 +14,13 @@ export async function cmdPremise(args: ParsedArgs, io: CliIo): Promise<number> {
 export async function cmdOutline(args: ParsedArgs, io: CliIo): Promise<number> {
   return withEpisodeRun(args, io, async (ctx) => {
     await outlineStep(ctx, io, { approve: Boolean(args.values.approve), auto: false });
+    return 0;
+  });
+}
+
+export async function cmdWrite(args: ParsedArgs, io: CliIo): Promise<number> {
+  return withEpisodeRun(args, io, async (ctx) => {
+    await writeStep(ctx, io, { strategy: resolveStrategy(ctx, args.values.strategy) });
     return 0;
   });
 }
