@@ -1,6 +1,7 @@
 // 一集的各个阶段在命令行里的执行步骤。单独的命令和 soulreel run 共用这里。
 // 每一步返回 'done'（可以继续）或 'waiting'（停在人工确认点，已提示下一条命令）。
-import { EXPERIMENTAL_STRATEGIES, OutlineSchema, PremiseSchema, StrategySchema, type Strategy } from '../contracts/index.ts';
+import { EXPERIMENTAL_STRATEGIES, OutlineSchema, PremiseSchema, StrategySchema, type Outline, type Strategy } from '../contracts/index.ts';
+import { AUDIT_FILE, writeStaged } from '../staging/index.ts';
 import { checkLength } from '../stages/script-format.ts';
 import { DRAFT_FILE, needsOutline, writeDirect, writeScenes } from '../stages/write.ts';
 import { OUTLINE_FILE, checkOutline, outlineStage } from '../stages/outline.ts';
@@ -98,9 +99,24 @@ export async function writeStep(ctx: EpisodeContext, io: CliIo, opts: { strategy
   return 'done';
 }
 
-async function writeWithOutline(ctx: EpisodeContext, _io: CliIo, strategy: Strategy, outline: import('../contracts/index.ts').Outline): Promise<string> {
+async function writeWithOutline(ctx: EpisodeContext, io: CliIo, strategy: Strategy, outline: Outline): Promise<string> {
   if (strategy === 'writer') return writeScenes({ llm: ctx.llm, store: ctx.store, bible: ctx.bible, outline });
-  throw new UsageError(`写法 ${strategy} 尚未实现`);
+  if (strategy === 'mixed') {
+    const staged = outline.scenes.filter((s) => s.strategy === 'staged').map((s) => s.id);
+    io.out(`mixed 写法：${staged.length ? `${staged.join('、')} 用角色扮演` : '大纲里没有标记 strategy: staged 的场'}，其余按 writer 写。\n`);
+  }
+  const r = await writeStaged({
+    llm: ctx.llm,
+    store: ctx.store,
+    bible: ctx.bible,
+    outline,
+    mode: strategy === 'mixed' ? 'mixed' : 'staged',
+    maxTurns: ctx.config.budget.max_turns_per_scene,
+  });
+  const t = r.audit.totals;
+  io.out(`知情审计：${r.audit.scenes.length} 场、${t.turns} 个角色回合，检查 ${t.checks} 处，泄露 ${t.leaks} 处，警告 ${t.warnings} 条 → ${ctx.store.describe(AUDIT_FILE)}\n`);
+  if (t.leaks > 0) io.err(`警告：知情审计发现 ${t.leaks} 处泄露，详见 ${ctx.store.describe(AUDIT_FILE)}\n`);
+  return r.draft;
 }
 
 export async function polishStep(ctx: EpisodeContext, io: CliIo, opts: { maxRounds?: number }): Promise<StepStatus> {

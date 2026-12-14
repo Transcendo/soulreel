@@ -2,9 +2,17 @@
 import { z } from 'zod';
 import { FactSchema, PropStateSchema } from './outline.ts';
 
+/** 道具的部分更新：只含写到的字段，不填默认值，以免把没提到的字段（如 holder）冲掉。 */
+export const PropChangeSchema = z.object({
+  name: z.string().optional(),
+  at: z.string().optional(),
+  holder: z.string().nullable().optional(),
+  state: z.string().optional(),
+});
+
 export const StateChangesSchema = z.object({
   positions: z.record(z.string(), z.string()).optional(),
-  props: z.record(z.string(), PropStateSchema.partial()).optional(),
+  props: z.record(z.string(), PropChangeSchema).optional(),
   facts_new: z
     .array(z.object({ id: z.string().default(''), text: z.string().default(''), known_by: z.array(z.string()).default([]) }))
     .optional(),

@@ -26,6 +26,10 @@ export const NON_ACCEPT_COMMANDS: string[][] = [
   ['write', '--strategy', 'direct', '--run', 'direct'],
   ['polish'],
   ['polish', '--run', 'direct', '--max-rounds', '2'],
+  ['premise', '--auto', '--run', 'staged'],
+  ['outline', '--approve', '--run', 'staged'],
+  ['write', '--strategy', 'staged', '--run', 'staged'],
+  ['polish', '--run', 'staged'],
 ];
 
 describe('设定只读', () => {
