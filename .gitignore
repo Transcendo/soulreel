@@ -39,3 +39,6 @@ Thumbs.db
 # 内部校准用的版权作品世界及其产物：只在本机测试用，不进仓库、不发布
 worlds/bikini-bottom/
 experiments/poc/runs/sb1/
+
+# 对照实验的运行目录（过程产物，不进仓库）
+experiments/runs/

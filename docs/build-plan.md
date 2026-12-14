@@ -89,9 +89,9 @@ tests/           单元测试、不变量测试、全流程测试与测试夹具
 
 ### M0 脚手架
 
-- [ ] `package.json`、`tsconfig.json`（`noEmit`、`strict`、`allowImportingTsExtensions`）、`vitest` 配置、`.gitignore` 补充。
-- [ ] `npm run typecheck`、`npm test`、`npm run verify` 三个脚本。`verify` 依次执行类型检查、全部测试，全部通过后打印一行 `VERIFY OK`，任一步失败则以非零码退出且不打印该行。
-- [ ] `soulreel --help` 列出第 5 节的全部命令。
+- [x] `package.json`、`tsconfig.json`（`noEmit`、`strict`、`allowImportingTsExtensions`）、`vitest` 配置、`.gitignore` 补充。
+- [x] `npm run typecheck`、`npm test`、`npm run verify` 三个脚本。`verify` 依次执行类型检查、全部测试，全部通过后打印一行 `VERIFY OK`，任一步失败则以非零码退出且不打印该行。
+- [x] `soulreel --help` 列出第 5 节的全部命令。
 
 **过关**：`npm run verify` 打印 `VERIFY OK`；`node src/cli/main.ts --help` 正常输出。
 
